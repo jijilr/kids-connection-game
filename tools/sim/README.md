@@ -82,6 +82,15 @@ The owner: "use both and fix the 37 they agree on". `fix_agreed.py` fixed 23 and
 reason. Dealt again from the fixed data (round 1, free), the sets holding a thing both checkers flag went
 from 18% to 3%. Birds and Vegetable plants closed: each lost the fourth thing of a kind.
 
+## The weekly audit (29 Nov 2026)
+
+`audit.py`: every fact checked as the job now checks a new one (`tools/job/second_opinion.py`): DeepSeek v4
+pro answers blind, OpenAI breaks ties, two of three decide; told the game's meanings, each thing's page and
+other facts, and `tools/content/rulings.json`. Answers are kept in `out/audit/cache.json`, so a week pays only
+for what is new. It changes only a plain swap of one answer for another; taking a fact away, a deliberate
+"fits more than one", and the owner's own word are reported for a look. Reports in `rounds/audit_<date>/`.
+The weekly job runs it first, under Rs 50 and inside the week's Rs 200.
+
 ## Next
 
 - The owner marks the fifty facts: how far the checker can be trusted.

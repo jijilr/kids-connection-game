@@ -1216,6 +1216,128 @@ def test_a_question_is_proposed_with_the_clues_of_each_of_its_groups():
     assert kind["clues"] == ["Many legs.", "Count them: eight.", "Eight legs and no wings."]
 
 
+# ------------------------------------------------------------------ the second opinion (the owner's loop, 29 Nov 2026)
+
+def opinion_world() -> dict:
+    return {"version": 1, "fields": {
+        "kind_of_thing": {"wording": "What kind of thing is it?", "meaning": "everyday", "expected_on": "everything",
+                          "values": {"animal": "Animals", "plant": "Plants"}},
+        "pet_farm_or_wild": {"wording": "Is it mostly a pet, a farm animal or a wild animal?", "meaning": "everyday",
+                             "expected_on": {"kind_of_thing": "animal"},
+                             "values": {"pet": "Pets", "farm": "Farm animals", "wild_land": "Wild on land",
+                                        "wild_water": "Wild in water"},
+                             "clues": {"wild_water": ["It lives free, in the sea, a river or a pond, or right beside one."]}},
+        "kind_of_plant": {"wording": "What kind of plant is it?", "meaning": "everyday", "expected_on": {"kind_of_thing": "plant"},
+                          "values": {"tree": "Trees", "grass_grain": "Grasses and grains", "vegetable": "Vegetable plants"}},
+        "kind_of_plant_academic": {"wording": "What kind of plant is it to a scientist?", "meaning": "academic",
+                                   "expected_on": {"kind_of_thing": "plant"},
+                                   "values": {"tree": "Trees", "grass_grain": "Grasses and grains", "vegetable": "Vegetable plants"}},
+    }}
+
+
+def opinion_models(blind: dict, ties: dict, seen: list = None):
+    """Stand-ins: the blind answers by id, and the tie-break's pick by id. `seen` collects what the blind
+    model was shown, to prove it never saw a draft."""
+    def blind_answers(items, dictionary, rules, spend, config):
+        if seen is not None:
+            seen.append(job.second_opinion.prompt(items, dictionary, rules))
+        return {f["id"]: blind[f["id"]] for f in items if f["id"] in blind}
+
+    def tie_breaks(items, dictionary, rules, spend, config, seed=0):
+        return {f["id"]: (ties[f["id"]], "because") for f in items if f["id"] in ties}
+    return blind_answers, tie_breaks
+
+
+def test_two_answers_of_three_decide_a_fact_and_the_second_model_never_sees_the_draft():
+    so, d = job.second_opinion, opinion_world()
+    items = [so.fact(n, n, "pet_farm_or_wild", v, {"kind_of_thing": "animal"}, [t] if t else [])
+             for n, v, t in (("Dog", "pet", ""), ("Peacock", "farm", "Peafowl"), ("Duck", "farm", ""),
+                             ("Crane", "wild_water", "Crane (bird)"), ("Pigeon", "pet", ""), ("Myna", "wild_land", ""))]
+    seen = []
+    blind, tie = opinion_models({"Dog": "pet", "Peacock": "wild_land", "Duck": "wild_water", "Crane": "wild_land",
+                                 "Pigeon": "wild_land"},
+                                {"Peacock": "second", "Duck": "draft", "Crane": "draft", "Pigeon": "both"}, seen)
+    got = so.review(items, d, None, {}, blind=blind, tie=tie)
+    verdicts = {k: r["verdict"] for k, r in got.items()}
+    assert verdicts == {"Dog": "agree", "Peacock": "second", "Duck": "draft kept", "Crane": "draft kept",
+                        "Pigeon": "unsettled", "Myna": "unsettled"}, verdicts
+    assert got["Myna"]["why"] == "the second opinion could not be had"
+    # blind: the prompt holds the question, the game's meaning of each answer and each thing's page, never the draft
+    shown = seen[0]
+    assert "right beside one" in shown and "Crane (bird)" in shown and "Peafowl" in shown
+    items_part = shown.split("The items:")[1].lower()
+    assert "draft" not in shown.lower() and "farm animals" not in items_part and "pets" not in items_part
+    # a thing's other facts tell what it is, but never the fact asked, nor its scientist's twin
+    known = {f["field"]: f["known"] for f in so.facts_of_thing("maize", "Maize", {
+        "kind_of_thing": "plant", "kind_of_plant": "vegetable", "kind_of_plant_academic": "grass_grain"})}
+    assert known["kind_of_plant"] == {"kind_of_thing": "plant"}, known
+    assert known["kind_of_plant_academic"] == {"kind_of_thing": "plant"}, known
+
+
+def test_a_new_thing_takes_what_two_answers_of_three_say_and_is_held_where_they_cannot_settle():
+    so, d = job.second_opinion, opinion_world()
+    old = so.blind_answers, so.tie_breaks
+    try:
+        # its group's own fact overturned: it belongs elsewhere, and does not go in
+        so.blind_answers, so.tie_breaks = opinion_models(
+            {"peacock|kind_of_thing": "animal", "peacock|pet_farm_or_wild": "wild_land"}, {"peacock|pet_farm_or_wild": "second"})
+        reasons, elsewhere, counts = job.second_opinion_on_thing(
+            {}, None, d, {"fixed": {"kind_of_thing": "animal", "pet_farm_or_wild": "farm"}},
+            "Peacock", {"kind_of_thing": "animal", "pet_farm_or_wild": "farm"}, {})
+        assert elsewhere and reasons and "Wild on land" in reasons[0], reasons
+        # another fact overturned: taken, with a note saying what it was
+        so.blind_answers, so.tie_breaks = opinion_models(
+            {"maize_plant|kind_of_thing": "plant", "maize_plant|kind_of_plant": "grass_grain"}, {"maize_plant|kind_of_plant": "second"})
+        fields, notes = {"kind_of_thing": "plant", "kind_of_plant": "vegetable"}, {}
+        reasons, elsewhere, counts = job.second_opinion_on_thing({}, None, d, {"fixed": {"kind_of_thing": "plant"}},
+                                                                 "Maize plant", fields, notes)
+        assert not reasons and fields["kind_of_plant"] == "grass_grain", (reasons, fields)
+        assert "Vegetable plants" in notes["kind_of_plant"] and counts == {"agree": 1, "second": 1}, (notes, counts)
+        # not settled: held by the rules, with the reason
+        so.blind_answers, so.tie_breaks = opinion_models(
+            {"pigeon|kind_of_thing": "animal", "pigeon|pet_farm_or_wild": "wild_land"}, {"pigeon|pet_farm_or_wild": "both"})
+        reasons, _, _ = job.second_opinion_on_thing({}, None, d, {"fixed": {"kind_of_thing": "animal"}},
+                                                    "Pigeon", {"kind_of_thing": "animal", "pet_farm_or_wild": "pet"}, {})
+        assert reasons and reasons[0].startswith("uncertain:"), reasons
+    finally:
+        so.blind_answers, so.tie_breaks = old
+
+
+def test_a_new_questions_answers_get_a_second_opinion_and_the_unsettled_stay_off_the_sets():
+    so, d = job.second_opinion, opinion_world()
+    definition = d["fields"].pop("pet_farm_or_wild")
+    things = {k: {"name": k.title(), "fields": {"kind_of_thing": "animal"}} for k in ("dog", "peacock", "pigeon", "heron")}
+    result = {"field": "pet_farm_or_wild", "definition": definition,
+              "placed": {"dog": "pet", "peacock": "farm", "pigeon": "pet", "heron": "wild_water"}}
+    old = so.blind_answers, so.tie_breaks
+    try:
+        so.blind_answers, so.tie_breaks = opinion_models(
+            {"dog": "pet", "peacock": "wild_land", "pigeon": "wild_land", "heron": "n/a"},
+            {"peacock": "second", "pigeon": "both", "heron": "second"})
+        job.second_opinion_on_field({}, None, d, things, result)
+    finally:
+        so.blind_answers, so.tie_breaks = old
+    assert result["placed"] == {"dog": "pet", "peacock": "wild_land"}, result["placed"]
+    assert result["several"] == {"pigeon": ["pet", "wild_land"]}, result      # both fair: it stays off these sets
+    assert result["held_off"] == {"heron": "depends"}, result                 # "does not apply" is no answer it may take
+    assert set(result["opinion_notes"]) == {"peacock", "pigeon", "heron"}
+    assert "pet_farm_or_wild" not in d["fields"], "the trial dictionary is a copy"
+
+
+def test_the_second_opinion_is_paid_from_the_same_hard_cap():
+    config = {"inr_per_usd": 96.38}
+    run = job.reslib.Spend(config, 0.01, prices={"input_cache_hit": 0, "input_cache_miss": 1.0, "output": 1.0})
+    other = job.reslib.Spend(config, run.left(), prices={"input_cache_hit": 0, "input_cache_miss": 2.5, "output": 10.0})
+    other.out = 800       # 800 tokens written at $10 a million: $0.008
+    run.absorb(other)
+    assert abs(run.usd - 0.008) < 1e-9 and abs(run.left() - 0.002) < 1e-9
+    try:
+        run.reserve(30_000, 1_000)
+        raise AssertionError("the cap let a call through that could take it past")
+    except SystemExit:
+        pass
+
+
 def main():
     tests = [value for name, value in globals().items() if name.startswith("test_")]
     for test in tests:

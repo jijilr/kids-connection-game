@@ -216,5 +216,27 @@
     "every field whose meaning is everyday": "any value",
     "extinct": "only 'still living'; a thing judged extinct with no sentence to show it goes to the owner",
     "every field whose meaning is academic": "never judged: it needs its sentence"
+  },
+  "second_opinion": {
+    "about": "The owner, 29 Nov 2026: flash drafts, DeepSeek v4 pro answers every fact again without seeing the draft, and where the two differ OpenAI is shown both and says which is right (tools/job/second_opinion.py). Pro runs with its thinking off: the owner's choice, as with it on a full check was over his cap. Prices at peak for DeepSeek; OpenAI's set a little above its list, so the money counted is the most it can have been.",
+    "blind": {
+      "provider": "deepseek",
+      "model": "deepseek-v4-pro",
+      "thinking": "disabled",
+      "usd_per_million_tokens": {
+        "input_cache_hit": 0.044,
+        "input_cache_miss": 1.32,
+        "output": 3.96
+      }
+    },
+    "tie_break": {
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "usd_per_million_tokens": {
+        "input_cache_hit": 2.5,
+        "input_cache_miss": 2.5,
+        "output": 10.0
+      }
+    }
   }
 }

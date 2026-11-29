@@ -121,6 +121,7 @@ import reslib                                # noqa: E402  DeepSeek, with a hard
 import fields as field_rules                 # noqa: E402  the four tests a new field must pass
 import ends                                  # noqa: E402  the end of a branch: counted, not judged
 import widen                                 # noqa: E402  a new kind beside the kinds a set already has
+import second_opinion                        # noqa: E402  every fact answered again, blind, by another model
 import places as place_map                   # noqa: E402  the map of every place: the one statement of what a place is
 from boards import GROUPS, PER_GROUP, make_board, members, second_solution_rate, split   # noqa: E402
 from expand import AMBIGUITY_LIMIT, HELD_BY_RULES, build_circles, in_order   # noqa: E402
@@ -650,6 +651,9 @@ def settle_field(client, config, deepseek_step, run: dict, entry: dict) -> bool:
             result["source"] = source
             tried.append(result)
             say(f'  "{result["wording"]}": ' + ("passed the four tests" if not result["why"] else "refused - " + "; ".join(result["why"])))
+            if not result["why"]:
+                deepseek_step(lambda spend: second_opinion_on_field(config, spend, dictionary, catalogue["things"], result))
+                say(f"  second opinion on its answers: {result['second_opinion']}")
             if not result["why"] and add_field(run, entry, result, before):
                 if source == "the model":
                     field_rules.add_to_library(candidate, result["values"], cid,
@@ -726,10 +730,12 @@ def add_field(run: dict, entry: dict, result: dict, before: dict) -> bool:
         "field": key, "wording": result["wording"], "values": values,
         "library": result.get("library"), "source": result.get("source"),
         # a thing that fits more than one group lists them, and stays off boards sorted by the field
-        "assign": dict(result.get("several", {})),
-        "notes": {thing: {key: "Two checks could not give it one group: " + " and ".join(label[v] for v in fits)
-                          + f". It stays off boards sorted by this field. Job run {run['id']}."}
-                  for thing, fits in result.get("several", {}).items()},
+        "assign": {**dict(result.get("several", {})), **result.get("held_off", {})},
+        "notes": {**{thing: {key: "Two checks could not give it one group: " + " and ".join(label[v] for v in fits)
+                             + f". It stays off boards sorted by this field. Job run {run['id']}."}
+                     for thing, fits in result.get("several", {}).items()},
+                  # what the second opinion changed, upheld against a disagreement, or could not settle
+                  **{thing: {key: f"{text} Job run {run['id']}."} for thing, text in result.get("opinion_notes", {}).items()}},
         "familiar": {n: o["familiar"] for n, o in result["new"].items()},
         "tests": {"four familiar things in at least four values": result["counts"],
                   "one value for each thing": f"{len(result['placed'])} things already in the circle placed alike by two "
@@ -824,6 +830,74 @@ def suggest(client, config, spend, catalogue: dict, ask: dict, tried: list = ())
 
 
 # ------------------------------------------------------------------ 4. facts  5. boards
+
+def page_titles(name: str) -> list:
+    return [s.get("title") for s in reslib.saved_sources(name) if s.get("title")]
+
+
+def second_opinion_on_thing(config, spend, dictionary: dict, ask: dict, name: str, fields: dict, notes: dict) -> tuple:
+    """Every fact of a new thing answered again, blind, by another model; a tie-break where they differ
+    (tools/job/second_opinion.py, the owner's loop of 29 Nov 2026). Changes `fields` and `notes` where two
+    answers of three say so. Returns (reasons it cannot go in, whether it belongs elsewhere, the counts)."""
+    got = second_opinion.review(second_opinion.facts_of_thing(cat.slug(name), name, fields, page_titles(name)),
+                                dictionary, spend, config)
+    reasons, elsewhere = [], False
+    for fid, r in got.items():
+        field = fid.split("|", 1)[1]
+        definition = dictionary["fields"][field]
+        label = lambda c: definition["values"].get(c, second_opinion.OTHER.get(c, c))
+        if r["verdict"] == "second" and r["second"] != "several":
+            if field in ask["fixed"]:
+                reasons.append(f"the second opinion and the tie-break put it in '{label(r['second'])}', "
+                               f"not '{label(r['draft'])}': {r['why']}")
+                elsewhere = True
+                continue
+            value = second_opinion.stored(r["second"])
+            if value is None:
+                fields.pop(field, None)
+                notes.pop(field, None)
+            else:
+                fields[field] = value
+                notes[field] = second_opinion.note(r, dictionary, field)
+        elif r["verdict"] in ("second", "unsettled"):
+            reasons.append(f"uncertain: '{definition.get('wording')}' could not be settled: the draft said "
+                           f"'{label(r['draft'])}', the second opinion '{label(r['second']) if r['second'] else 'nothing'}'"
+                           + (f" ({r['why']})" if r.get("why") else ""))
+        elif r["verdict"] == "draft kept":
+            notes[field] = second_opinion.note(r, dictionary, field)
+    return reasons, elsewhere, second_opinion.summary(got)
+
+
+def second_opinion_on_field(config, spend, dictionary: dict, things: dict, result: dict):
+    """A new question's answers for the things already there, answered again, blind, with a tie-break where
+    they differ. Where two of three say another answer, it is taken; where it cannot be settled, the thing is
+    given 'depends' with a note, and stays off sets sorted by the question (the dictionary's rule)."""
+    trial = dict(dictionary, fields=dict(dictionary["fields"], **{result["field"]: result["definition"]}))
+    field, values = result["field"], result["definition"]["values"]
+    titles = lambda key: [p.get("title") for p in (things[key].get("sources") or {}).get("pages", [])]
+    items = [second_opinion.fact(key, things[key]["name"], field, value, things[key]["fields"], titles(key))
+             for key, value in result["placed"].items()]
+    got = second_opinion.review(items, trial, spend, config)
+    held, notes = result.setdefault("held_off", {}), result.setdefault("opinion_notes", {})
+    for key, r in got.items():
+        if r["verdict"] == "second" and r["second"] in values:
+            result["placed"][key] = r["second"]
+            notes[key] = second_opinion.note(r, trial, field)
+        elif r["verdict"] == "draft kept":
+            notes[key] = second_opinion.note(r, trial, field)
+        elif r["verdict"] != "agree":
+            fits = sorted({c for c in (r["draft"], r["second"]) if c in values})
+            result["placed"].pop(key)
+            if len(fits) > 1:
+                result.setdefault("several", {})[key] = fits
+            else:
+                held[key] = "depends"
+            label = lambda c: values.get(c, second_opinion.OTHER.get(c, c)) if c else "nothing"
+            notes[key] = (f"Not settled: the draft said '{label(r['draft'])}', the second opinion (answered blind) "
+                          f"'{label(r['second'])}'" + (f", and the tie-break: {r['why']}" if r.get("why") else "")
+                          + ". It stays off sets sorted by this question.")
+    result["second_opinion"] = second_opinion.summary(got)
+
 
 def game_sense(client, config, spend, dictionary: dict, things: dict, ask: dict, field: str, name: str) -> tuple:
     """Where a parent would put the card, asked twice in different words, with a few of
@@ -939,9 +1013,19 @@ def ground_thing(client, config, spend, dictionary: dict, ask: dict, offer: dict
              "source": "job:grounded+checked", "drafted_in": run_id}
     if notes:
         thing["notes"] = notes
+    opinion = None
+    if not reasons:
+        # every fact answered again, blind, by another model; a tie-break where they differ (the owner's loop)
+        notes = thing.setdefault("notes", {})
+        more, other_group, opinion = second_opinion_on_thing(config, spend, dictionary, ask, name, fields, notes)
+        reasons += more
+        elsewhere = elsewhere or other_group
+        if not notes:
+            thing.pop("notes")
+        thing["source"] = "job:grounded+checked+second opinion"
     if not reasons:
         reasons += cat.dictionary_guard.problems(dictionary, {"things": {cat.slug(name): thing}})
-    return {"name": name, "passed": not reasons, "why": reasons, "thing": thing,
+    return {"name": name, "passed": not reasons, "why": reasons, "thing": thing, "second_opinion": opinion,
             # what the queue shows: what the pages gave, and the group it was proposed for
             "fields": fields if not reasons else {**fields, **ask["fixed"]}, "familiar": offer["familiar"],
             # it is a sound thing, but of another group: not what this run needs, and not a doubt for the owner

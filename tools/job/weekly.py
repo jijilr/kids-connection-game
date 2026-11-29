@@ -4,7 +4,12 @@ The owner's ruling of 23 Nov 2026: the job runs in the background; it may spend 
 Rs 200 a week without asking; his results reach this machine as the file a grown-up saves
 from the game (tools/job/progress.json); and nothing goes to the live site without his
 yes. So this does no more than run `prepare_next.py` once, under what is left of the
-week's Rs 200, and leave the digest where he will find it:
+week's Rs 200, and leave the digest where he will find it.
+
+Before the job, the weekly audit (tools/sim/audit.py, the owner's loop of 29 Nov 2026: "as we won't have
+these kind of opportunity to sit and fix in the future"): every fact answered again, blind, by another model,
+two answers of three deciding; under its own hard cap of Rs 50 a round, and inside the week's money. The
+job then has what is left.
 
     tools/job/weekly/LATEST.md      the digest of the last weekly run, or why it did not run
     tools/job/weekly/ledger.json    what each weekly run spent, to keep the week's cap
@@ -32,6 +37,7 @@ LATEST = HERE / "LATEST.md"
 RUNS = ROOT / "tools/job/runs"
 WEEK_CAP_INR = 200          # the owner's cap for the background job, per seven days
 SMALLEST_RUN_INR = 10       # below this, a run could not finish even one thing
+AUDIT_CAP_INR = 50          # the owner's cap for one round of checking the facts (29 Nov 2026)
 WORK_BRANCH = "fresh-start"
 TASK = "Connections game - prepare the next level (weekly)"
 
@@ -119,6 +125,18 @@ def main():
         print("did not run:", reason)
         return
     cap = WEEK_CAP_INR - spent_this_week(ledger, today)
+    audit_line, audit_spent = "", 0.0
+    if not dry and cap >= SMALLEST_RUN_INR:
+        audit = subprocess.run([sys.executable, str(ROOT / "tools/sim/audit.py"), "--cap", f"{min(AUDIT_CAP_INR, cap):.0f}"],
+                               cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        audit_line = "\n".join(line for line in (audit.stdout or "").splitlines() if line.startswith(("audit:", "report:")))
+        found = re.search(r"spent Rs ([0-9.]+)", audit.stdout or "")
+        audit_spent = float(found.group(1)) if found else 0.0
+        if audit.returncode:
+            audit_line += f"\nThe audit failed: {(audit.stderr or '').strip()[-300:]}"
+        ledger.append({"date": today.isoformat(), "run": "audit", "spent_inr": audit_spent,
+                       "cap_inr": round(min(AUDIT_CAP_INR, cap))})
+        cap -= audit_spent
     before = newest_run()
     command = [sys.executable, str(ROOT / "tools/prepare_next.py"), "--cap", f"{cap:.0f}"] + (["--dry-run"] if dry else [])
     done = subprocess.run(command, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
@@ -134,7 +152,9 @@ def main():
     LEDGER.write_text(json.dumps(ledger, indent=1) + "\n", encoding="utf-8")
     digest = output[output.find("DIGEST"):] if "DIGEST" in output else output[-3000:]
     write_latest([f"# Weekly run of {stamp}", "",
-                  f"Spent Rs {spent:.1f} of the week's Rs {WEEK_CAP_INR} (this run's cap was Rs {cap:.0f}).",
+                  f"The audit of the facts: " + (audit_line.replace("\n", "; ") or "did not run (too little of the week's money left)"),
+                  f"Spent Rs {spent + audit_spent:.1f} of the week's Rs {WEEK_CAP_INR} (the audit Rs {audit_spent:.1f}, "
+                  f"the job Rs {spent:.1f}; the job's cap was Rs {cap:.0f}).",
                   "Nothing was pushed or put on the live site; that waits for the owner's yes.", "",
                   "```", digest.strip(), "```"])
     print(f"spent Rs {spent:.1f}; digest in {LATEST.relative_to(ROOT)}")

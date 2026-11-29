@@ -92,13 +92,26 @@ class Spend:
         self.inr = config["inr_per_usd"]
         self.hit = self.miss = self.out = self.calls = 0
         self.set_aside = 0.0
+        # money spent by other models at their own prices (the second opinion: DeepSeek pro, OpenAI),
+        # counted here so that one cap holds them all
+        self.elsewhere = 0.0
         self.lock = threading.Lock()
 
     @property
     def usd(self) -> float:
         p = self.prices
         return (self.hit * p["input_cache_hit"] + self.miss * p["input_cache_miss"]
-                + self.out * p["output"]) / 1_000_000
+                + self.out * p["output"]) / 1_000_000 + self.elsewhere
+
+    def left(self) -> float:
+        """What may still be spent under this cap, with what is set aside for calls under way."""
+        with self.lock:
+            return max(0.0, self.cap - self.usd - self.set_aside)
+
+    def absorb(self, other: "Spend"):
+        """Count what another Spend (another model, its own prices) spent against this cap."""
+        with self.lock:
+            self.elsewhere += other.usd
 
     def reserve(self, letters_read: int, most_written: int) -> float:
         """Set aside the most one call could cost: every three letters counted as a

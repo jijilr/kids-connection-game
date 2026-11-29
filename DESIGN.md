@@ -675,6 +675,41 @@ recorded clips and the device's own voice alike. Its rules:
 
 Tests: `test/one_voice_test.dart` (8), with a stand-in player.
 
+## 8e. Every fact gets a second opinion
+
+Owner, 29 Nov 2026, after the text simulation found Peacock stored as a farm animal and eleven trees nobody
+eats stored as "we eat the leaves": "do you think a nested loop of deepseek flash generating the data (as it
+is now), and deepseek v4 pro approving, alone can mitigate the situation, as we won't have these kind of
+opportunity to sit and fix in the future?" Then: "yes, build the loop into the job".
+
+The rule: **two answers of three decide every fact.**
+
+1. **Flash drafts** the fact, as before (from the pages, judged twice where no page says it).
+2. **DeepSeek v4 pro answers it again, blind.** It is never shown the draft: a checker that sees the answer
+   agrees with it, which is how Peacock got in. Its thinking is off (the owner's choice: with it on a full
+   check was over his cap).
+3. **Where the two differ, OpenAI is shown both** and names the one that is right, with its reason first.
+   OpenAI is of another maker, so the two DeepSeek models' shared blind spots are not the last word.
+4. **What two of three say is kept.** What cannot be settled is held by the rules with the reason (a new
+   thing), or stays off the sets of that question as "depends" (a question filled in on things already
+   there), as the dictionary's rules already say.
+
+Every check is told what the game means, because both checkers once failed only for want of it (Gumbo
+read as the stew, Subway as the metro, Crane judged without the game's meaning of "wild animals in
+water"): each answer's meaning in this game (the clues of its kind), what the thing is in the game (its
+page's title and its other facts), and the rulings in `tools/content/rulings.json`. With that, the same
+checker agreed with 1,307 of 1,320 stored facts, where without it it had differed on 67.
+
+**The weekly audit** (`tools/sim/audit.py`, run by the weekly job before it makes anything) checks every
+fact already there the same way, paying only for facts that are new or whose context changed. It changes a
+fact only by a plain swap of one answer for another that two of three gave; it never takes a fact away,
+never replaces a "fits more than one" set on purpose, and never touches the owner's own word: those are
+reported for a look. Its report says how many facts were found wrong: the number to watch.
+
+The money: about Rs 0.25 a new thing; the first full audit Rs 27, a quiet week a rupee or two. Each model is
+counted at its own prices under the run's one hard cap; the audit has the owner's Rs 50 a round, inside the
+week's Rs 200.
+
 ## 9. The measures, and the audience
 
 **Breadth and depth** (built). Counted on the player's own web, not on a list of subjects of
@@ -744,3 +779,4 @@ With general use decided, that wording is the next thing to turn into a setting.
 | 24 Nov 2026, late | The concentric-circles paradigm itself: a thing belongs to more than one circle. "Yes, build the small proof" (section 8a). |
 | 24 Nov 2026, night | One record for each place, integrated: "the nerve system of the whole thing". "Yes, start with step 1" (section 8b). |
 | 26 Nov 2026 | One voice: a new sound stops all before it; when a set moves on, nothing of it is heard (section 8d). |
+| 29 Nov 2026 | Three tries a set (the third wrong guess ends it); built only once the facts are right. Fix the 37 facts both checkers found wrong. Every fact gets a second opinion: flash drafts, pro answers blind, OpenAI breaks ties, two of three decide (section 8e). |

@@ -51,6 +51,7 @@ import catalogue as cat                         # noqa: E402
 import reslib                                   # noqa: E402
 import fields as field_rules                    # noqa: E402  the two sortings
 import expand                                   # noqa: E402
+import second_opinion                           # noqa: E402  every answer again, blind, by another model
 
 LIBRARY = ROOT / "tools/content/field_library.json"
 DEFAULT_CAP_INR = 5
@@ -228,6 +229,32 @@ def main():
         more, more_several, nowhere = sort_them(client, config, spend, chain, definition, such_as, nowhere)
         placed.update(more)
         several.update(more_several)
+    # every answer given now is answered again, blind, by another model, with a tie-break where they differ
+    # (tools/job/second_opinion.py, the owner's loop of 29 Nov 2026); what cannot be settled stays off the sets
+    opinion_notes = {}
+    if placed:
+        key_of = {things[k]["name"]: k for k in todo["to_sort"]}
+        entries = catalogue["things"]
+        got = second_opinion.review(
+            [second_opinion.fact(name, name, field, value, things[key_of[name]]["fields"],
+                                 [p.get("title") for p in (entries[key_of[name]].get("sources") or {}).get("pages", [])])
+             for name, value in placed.items()], dictionary, spend, config)
+        values = definition["values"]
+        label = lambda c: values.get(c, second_opinion.OTHER.get(c, c)) if c else "nothing"
+        for name, r in got.items():
+            if r["verdict"] == "second" and r["second"] in values:
+                placed[name] = r["second"]
+                opinion_notes[name] = second_opinion.note(r, dictionary, field)
+            elif r["verdict"] == "draft kept":
+                opinion_notes[name] = second_opinion.note(r, dictionary, field)
+            elif r["verdict"] != "agree":
+                fits = sorted({c for c in (r["draft"], r["second"]) if c in values})
+                placed.pop(name)
+                several[name] = fits if len(fits) > 1 else "depends"
+                opinion_notes[name] = (f"Not settled: the draft said '{label(r['draft'])}', the second opinion "
+                                       f"(answered blind) '{label(r['second'])}'" + (f", and the tie-break: {r['why']}" if r.get("why") else "")
+                                       + ". It stays off sets sorted by this question.")
+        print(f"  second opinion: {second_opinion.summary(got)}")
     spent = f"Spent: Rs {spend.usd * config['inr_per_usd']:.2f}."
 
     saved = {p: p.read_text(encoding="utf-8") for p in (cat.DICTIONARY, LIBRARY)}
@@ -253,9 +280,11 @@ def main():
                     continue        # the question is not about it
                 if name in placed:
                     changed["things"][key]["fields"][field] = placed[name]
+                    if name in opinion_notes:
+                        changed["things"][key].setdefault("notes", {})[field] = opinion_notes[name]
                 else:
                     changed["things"][key]["fields"][field] = several[name]
-                    changed["things"][key].setdefault("notes", {})[field] = (
+                    changed["things"][key].setdefault("notes", {})[field] = opinion_notes.get(name) or (
                         "Two checks could not give it one group: " + " and ".join(labels[v] for v in several[name])
                         + f". It stays off sets sorted by this question. Asked of all of {circles[cid]['label']} on {reslib.today()}.")
     except SystemExit:

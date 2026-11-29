@@ -391,6 +391,26 @@ of it is in `DESIGN.md`, section 8c.
   the banana plant join the tomato under "the fruit".
 - The helper now runs in the owner's Terminal panel, where the app does not stop it.
 
+### Every fact gets a second opinion: the loop in the job (29 Nov)
+The owner: "yes, build the loop into the job". `tools/job/second_opinion.py`; `DESIGN.md` section 8e.
+- Wherever the job writes a fact (a new thing, a new question filled in on things there, a question widened
+  to more things), DeepSeek v4 pro answers it again without seeing the draft; where they differ, OpenAI is
+  shown both and names the right one; two of three decide; the unsettled are held, as before.
+- Every check is told the game's meaning of each answer, the thing's page title and other facts, and the
+  rulings in `tools/content/rulings.json` (new: the dictionary's rules, the game's own meanings, and the two
+  questions not yet ruled, saying how the game counts them until he rules).
+- One hard cap holds every model at its own prices (`reslib.Spend.absorb`). Four new self-tests; all 50 pass.
+- Tried live on the ten cases that had fooled both checkers: all ten right (Peacock and Maize overturned;
+  Crane, Stork, Gumbo, Subway, Sponge, Sitar and Mosasaurus judged as the game means them). Rs 0.72.
+- The weekly audit (`tools/sim/audit.py`), run by the weekly job before it makes anything: every fact
+  checked the same way, answers kept so a week pays only for what is new. Its first dry run found that the
+  tie-break, picking by letter, once gave a reason for one answer and the letter of the other (Kronosaurus),
+  and that a fact with no page can still be misread (Gumbo): so the tie-break now names the answer it picks,
+  and the audit changes only a plain swap of one answer for another, reporting the rest for a look.
+- The first audit: 1,307 of 1,320 facts agreed; 11 differed and were upheld; Broom would become a tool;
+  the coconut palm, "a true tree to a scientist", is reported, not changed. Rs 26.9 in all.
+- The weekly job itself is still switched off in Windows, as it was; it waits for the owner to switch it on.
+
 ### The facts both checkers found wrong, fixed (29 Nov)
 The owner: "use both and fix the 37 they agree on". Read one by one, 23 were fixed and 14 held
 (`tools/sim/fix_agreed.py`, which lists each held one with its reason). Every change went through the

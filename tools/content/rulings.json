@@ -1,0 +1,22 @@
+{
+  "about": "What a checker must know to judge a fact as the game means it (tools/job/second_opinion.py reads this, for the job and for the weekly audit). Written 29 Nov 2026, after the text simulation showed checkers flagging the game's own choices as mistakes. Each entry says where it comes from: the owner's word, the dictionary's rules, or the game's own meaning (its clues and the pages it chose). An entry marked 'not yet ruled' says how the game counts it today; when the owner rules, it is changed to his words.",
+  "general": [
+    "From the dictionary's rules: every question asks the everyday meaning unless it says 'to a scientist': what most families in India would say the thing MOSTLY is, not everything it sometimes is or does.",
+    "From the dictionary's rules: where science disagrees with the everyday answer, the game keeps the scientist's answer in its own question ('Is it a dinosaur to a scientist?'); the everyday question still gets the everyday answer.",
+    "From the pages the game chose: a thing is the thing a family knows by that name, as its page title says: a subway is the walkway under a road (Subway (crossing)), a sponge the one in the kitchen (Sponge (tool)), a crane the bird (Crane (bird))."
+  ],
+  "fields": {
+    "kind_of_animal": [
+      "Not yet ruled by the owner (29 Nov 2026); until then the game counts the big reptiles of long ago that swam (Mosasaurus, Plesiosaurus) or flew (Pteranodon) among the 'Dinosaurs' in the everyday meaning, as children do, and keeps the scientist's 'not a dinosaur' in its own question."
+    ],
+    "kind_of_made_thing": [
+      "Not yet ruled by the owner (29 Nov 2026); until then the game counts musical instruments a child can play (drum, recorder, violin, sitar) under 'Toys', where 'Make music with it' is a kind of toy."
+    ],
+    "pet_farm_or_wild": [
+      "The game's own meaning (its clue): 'Wild animals in water' includes animals that live free right beside water and find their food in it, such as cranes, storks and herons."
+    ],
+    "pet_farm_or_wild_of_bird": [
+      "The game's own meaning (its clue): 'Wild animals in water' includes birds that live free right beside water and find their food in it, such as cranes, storks and herons."
+    ]
+  }
+}
