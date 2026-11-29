@@ -211,15 +211,15 @@ void main() {
     }
   });
 
-  test('Vegetable plants, Vehicles, Things in the house, Mammals, Birds, Toys and Buildings each open into a board of pictures', () {
+  // Birds and Vegetable plants were here until 29 Nov 2026, when two wrong facts were fixed (Peacock is not a
+  // farm bird; Maize is not a vegetable plant) and each lost the fourth thing of one of its kinds. The map now
+  // says the job can make them again.
+  test('Vehicles, Things in the house, Mammals, Toys and Buildings each open into a board of pictures', () {
     const circles = <(List<PathFilter>, String)>[
-      ([('kind_of_thing', 'plant'), ('kind_of_plant', 'vegetable')], 'part_we_eat'),
       ([('kind_of_thing', 'made_by_people'), ('kind_of_made_thing', 'vehicle')], 'where_it_travels'),
       ([('kind_of_thing', 'made_by_people'), ('kind_of_made_thing', 'household')], 'kind_of_house_thing'),
       // the first field chosen from the field library by the rules, not approved by hand
       ([('kind_of_thing', 'animal'), ('kind_of_animal', 'mammal')], 'pet_farm_or_wild'),
-      // since 24 Nov 2026 one question for both: it is asked of every animal it fits
-      ([('kind_of_thing', 'animal'), ('kind_of_animal', 'bird')], 'pet_farm_or_wild'),
       ([('kind_of_thing', 'made_by_people'), ('kind_of_made_thing', 'toy')], 'how_we_play_with_it'),
       ([('kind_of_thing', 'made_by_people'), ('kind_of_made_thing', 'building')], 'what_people_do_there'),
     ];
@@ -239,9 +239,11 @@ void main() {
         expect(repo.assembler.secondSolution(board.tiles, board.dimension), isNull, reason: field);
       }
     }
-    // the scientist's answer for maize is kept, and sorts nothing
-    expect(thing('maize_plant').valueFor('kind_of_plant'), 'vegetable');
-    expect(thing('maize_plant').valueFor('kind_of_plant_academic'), 'grass_grain');
+    // Maize was stored as a vegetable plant, with the scientist's "a grass" kept beside it. Both checkers of
+    // the text simulation found the everyday answer wrong (29 Nov 2026): it is a grass now, and the
+    // scientist's answer, the same, is no longer kept. A scientist's answer never sorts a set.
+    expect(thing('maize_plant').valueFor('kind_of_plant'), 'grass_grain');
+    expect(thing('maize_plant').valueFor('kind_of_plant_academic'), isNull);
     expect(
         repoWithSeed(1)
             .assembler

@@ -62,7 +62,8 @@ void main() {
         sets++;
       }
     }
-    expect(sets, greaterThanOrEqualTo(17), reason: 'sixteen places and more, one of them by two questions');
+    // 17 until 29 Nov 2026, when fixing two wrong facts closed Birds and Vegetable plants until more is made
+    expect(sets, greaterThanOrEqualTo(15), reason: 'fourteen places and more, one of them by two questions');
   });
 
   test('every place holds the things the map counts, under the name the map gives it', () {

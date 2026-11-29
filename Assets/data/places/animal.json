@@ -1,6 +1,6 @@
 {
  "place": "animal",
- "stamp": "27dbf636b31f",
+ "stamp": "45657736229f",
  "things": {
   "dog": {
    "name": "Dog",
@@ -219,45 +219,6 @@
    "source": "deepseek:drafted+checked",
    "drafted_in": "seed_and_animals"
   },
-  "seagull": {
-   "name": "Seagull",
-   "fields": {
-    "kind_of_thing": "animal",
-    "kind_of_animal": "bird",
-    "extinct": false,
-    "pet_farm_or_wild": "wild_water"
-   },
-   "familiar": 0.8,
-   "reviewed": 13,
-   "source": "job:grounded+checked",
-   "drafted_in": "2026-10-07-03"
-  },
-  "sparrow": {
-   "name": "Sparrow",
-   "fields": {
-    "kind_of_thing": "animal",
-    "kind_of_animal": "bird",
-    "extinct": false,
-    "pet_farm_or_wild": "wild_land"
-   },
-   "familiar": 0.85,
-   "reviewed": 13,
-   "source": "deepseek:drafted+checked",
-   "drafted_in": "seed_and_animals"
-  },
-  "budgie": {
-   "name": "Budgie",
-   "fields": {
-    "kind_of_thing": "animal",
-    "kind_of_animal": "bird",
-    "extinct": false,
-    "pet_farm_or_wild": "pet"
-   },
-   "familiar": 0.8,
-   "reviewed": 13,
-   "source": "job:grounded+checked",
-   "drafted_in": "2026-10-07-03"
-  },
   "duck": {
    "name": "Duck",
    "fields": {
@@ -271,15 +232,47 @@
    "source": "deepseek:drafted+checked",
    "drafted_in": "seed_and_animals"
   },
-  "penguin": {
-   "name": "Penguin",
+  "peacock": {
+   "name": "Peacock",
    "fields": {
     "kind_of_thing": "animal",
     "kind_of_animal": "bird",
     "extinct": false,
-    "pet_farm_or_wild": "wild_water"
+    "pet_farm_or_wild": "wild_land"
    },
-   "familiar": 0.75,
+   "familiar": 0.9,
+   "reviewed": 13,
+   "source": "deepseek:drafted+checked",
+   "drafted_in": "seed_and_animals",
+   "notes": {
+    "pet_farm_or_wild": "Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'Farm animals' wrong and gave 'Wild animals on land'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+   }
+  },
+  "turkey": {
+   "name": "Turkey",
+   "fields": {
+    "kind_of_thing": "animal",
+    "kind_of_animal": "bird",
+    "extinct": false,
+    "pet_farm_or_wild": "farm"
+   },
+   "familiar": 0.9,
+   "reviewed": 13,
+   "source": "job:grounded+checked",
+   "drafted_in": "2026-10-07-05",
+   "notes": {
+    "pet_farm_or_wild": "The pages point to 'Wild animals on land'. Two checks, sorting it as a parent would, both put it in 'Farm animals'."
+   }
+  },
+  "sparrow": {
+   "name": "Sparrow",
+   "fields": {
+    "kind_of_thing": "animal",
+    "kind_of_animal": "bird",
+    "extinct": false,
+    "pet_farm_or_wild": "wild_land"
+   },
+   "familiar": 0.85,
    "reviewed": 13,
    "source": "deepseek:drafted+checked",
    "drafted_in": "seed_and_animals"
@@ -297,6 +290,32 @@
    "source": "deepseek:drafted+checked",
    "drafted_in": "seed_and_animals"
   },
+  "owl": {
+   "name": "Owl",
+   "fields": {
+    "kind_of_thing": "animal",
+    "kind_of_animal": "bird",
+    "extinct": false,
+    "pet_farm_or_wild": "wild_land"
+   },
+   "familiar": 0.8,
+   "reviewed": 13,
+   "source": "deepseek:drafted+checked",
+   "drafted_in": "seed_and_animals"
+  },
+  "budgie": {
+   "name": "Budgie",
+   "fields": {
+    "kind_of_thing": "animal",
+    "kind_of_animal": "bird",
+    "extinct": false,
+    "pet_farm_or_wild": "pet"
+   },
+   "familiar": 0.8,
+   "reviewed": 13,
+   "source": "job:grounded+checked",
+   "drafted_in": "2026-10-07-03"
+  },
   "canary": {
    "name": "Canary",
    "fields": {
@@ -310,36 +329,20 @@
    "source": "job:grounded+checked",
    "drafted_in": "2026-10-07-03"
   },
-  "peacock": {
-   "name": "Peacock",
-   "fields": {
-    "kind_of_thing": "animal",
-    "kind_of_animal": "bird",
-    "extinct": false,
-    "pet_farm_or_wild": "farm"
-   },
-   "familiar": 0.9,
-   "reviewed": 13,
-   "source": "deepseek:drafted+checked",
-   "drafted_in": "seed_and_animals"
-  },
   "goldfish": {
    "name": "Goldfish",
    "fields": {
     "kind_of_thing": "animal",
     "kind_of_animal": "fish",
     "extinct": false,
-    "pet_farm_or_wild": [
-     "pet",
-     "wild_water"
-    ]
+    "pet_farm_or_wild": "pet"
    },
    "familiar": 0.9,
    "reviewed": 13,
    "source": "deepseek:drafted+checked",
    "drafted_in": "seed_and_animals",
    "notes": {
-    "pet_farm_or_wild": "Two checks could not give it one group: Pets at home and Wild animals in water. It stays off sets sorted by this question. Asked of all of Animals on 2026-11-24."
+    "pet_farm_or_wild": "Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'Pets at home or Wild animals in water' wrong and gave 'Pets at home'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
    }
   },
   "rohu_fish": {
@@ -668,6 +671,22 @@
    "source": "owner:list",
    "shown_as": "T. rex"
   },
+  "spinosaurus": {
+   "name": "Spinosaurus",
+   "fields": {
+    "kind_of_thing": "animal",
+    "kind_of_animal": "dinosaur",
+    "dinosaur_academic": true,
+    "kind_of_dinosaur": "swimmer",
+    "extinct": true
+   },
+   "familiar": 1.0,
+   "reviewed": 13,
+   "source": "owner:list",
+   "notes": {
+    "kind_of_dinosaur": "Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'Land hunters' wrong and gave 'Swimmers'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+   }
+  },
   "brachiosaurus": {
    "name": "Brachiosaurus",
    "fields": {
@@ -677,19 +696,6 @@
     "kind_of_dinosaur": "land_grazer",
     "extinct": true,
     "dinosaur_group": "long_necked"
-   },
-   "familiar": 1.0,
-   "reviewed": 13,
-   "source": "owner:list"
-  },
-  "mosasaurus": {
-   "name": "Mosasaurus",
-   "fields": {
-    "kind_of_thing": "animal",
-    "kind_of_animal": "dinosaur",
-    "dinosaur_academic": false,
-    "kind_of_dinosaur": "swimmer",
-    "extinct": true
    },
    "familiar": 1.0,
    "reviewed": 13,
@@ -722,6 +728,19 @@
    "reviewed": 13,
    "source": "owner:list"
   },
+  "mosasaurus": {
+   "name": "Mosasaurus",
+   "fields": {
+    "kind_of_thing": "animal",
+    "kind_of_animal": "dinosaur",
+    "dinosaur_academic": false,
+    "kind_of_dinosaur": "swimmer",
+    "extinct": true
+   },
+   "familiar": 1.0,
+   "reviewed": 13,
+   "source": "owner:list"
+  },
   "brontosaurus": {
    "name": "Brontosaurus",
    "fields": {
@@ -731,19 +750,6 @@
     "kind_of_dinosaur": "land_grazer",
     "extinct": true,
     "dinosaur_group": "long_necked"
-   },
-   "familiar": 1.0,
-   "reviewed": 13,
-   "source": "owner:list"
-  },
-  "kronosaurus": {
-   "name": "Kronosaurus",
-   "fields": {
-    "kind_of_thing": "animal",
-    "kind_of_animal": "dinosaur",
-    "dinosaur_academic": false,
-    "kind_of_dinosaur": "swimmer",
-    "extinct": true
    },
    "familiar": 1.0,
    "reviewed": 13,
@@ -775,6 +781,19 @@
    "reviewed": 13,
    "source": "owner:list"
   },
+  "kronosaurus": {
+   "name": "Kronosaurus",
+   "fields": {
+    "kind_of_thing": "animal",
+    "kind_of_animal": "dinosaur",
+    "dinosaur_academic": false,
+    "kind_of_dinosaur": "swimmer",
+    "extinct": true
+   },
+   "familiar": 1.0,
+   "reviewed": 13,
+   "source": "owner:list"
+  },
   "diplodocus": {
    "name": "Diplodocus",
    "fields": {
@@ -784,19 +803,6 @@
     "kind_of_dinosaur": "land_grazer",
     "extinct": true,
     "dinosaur_group": "long_necked"
-   },
-   "familiar": 1.0,
-   "reviewed": 13,
-   "source": "owner:list"
-  },
-  "mixosaurus": {
-   "name": "Mixosaurus",
-   "fields": {
-    "kind_of_thing": "animal",
-    "kind_of_animal": "dinosaur",
-    "dinosaur_academic": false,
-    "kind_of_dinosaur": "swimmer",
-    "extinct": true
    },
    "familiar": 1.0,
    "reviewed": 13,
@@ -883,22 +889,6 @@
    "source": "job:grounded+checked",
    "drafted_in": "2026-10-07-03"
   },
-  "turkey": {
-   "name": "Turkey",
-   "fields": {
-    "kind_of_thing": "animal",
-    "kind_of_animal": "bird",
-    "extinct": false,
-    "pet_farm_or_wild": "farm"
-   },
-   "familiar": 0.9,
-   "reviewed": 13,
-   "source": "job:grounded+checked",
-   "drafted_in": "2026-10-07-05",
-   "notes": {
-    "pet_farm_or_wild": "The pages point to 'Wild animals on land'. Two checks, sorting it as a parent would, both put it in 'Farm animals'."
-   }
-  },
   "scorpion": {
    "name": "Scorpion",
    "fields": {
@@ -924,6 +914,32 @@
    "reviewed": 13,
    "source": "job:grounded+checked",
    "drafted_in": "2026-11-24-23"
+  },
+  "seagull": {
+   "name": "Seagull",
+   "fields": {
+    "kind_of_thing": "animal",
+    "kind_of_animal": "bird",
+    "extinct": false,
+    "pet_farm_or_wild": "wild_water"
+   },
+   "familiar": 0.8,
+   "reviewed": 13,
+   "source": "job:grounded+checked",
+   "drafted_in": "2026-10-07-03"
+  },
+  "penguin": {
+   "name": "Penguin",
+   "fields": {
+    "kind_of_thing": "animal",
+    "kind_of_animal": "bird",
+    "extinct": false,
+    "pet_farm_or_wild": "wild_water"
+   },
+   "familiar": 0.75,
+   "reviewed": 13,
+   "source": "deepseek:drafted+checked",
+   "drafted_in": "seed_and_animals"
   },
   "walrus": {
    "name": "Walrus",

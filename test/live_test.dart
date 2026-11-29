@@ -19,8 +19,9 @@ Set<String> filesOnDisk() => Directory('Assets')
     .map((f) => f.path.replaceAll('\\', '/'))
     .toSet();
 
-/// The helper, as the game sees it. Before the set of birds "is made" its things lack
-/// the field that sorts them, exactly as a set not yet in the data.
+/// The helper, as the game sees it. Before the set of mammals "is made" its things lack
+/// the field that sorts them, exactly as a set not yet in the data. (Birds was the example until 29 Nov
+/// 2026, when a fixed fact left the real Birds one farm bird short of a set.)
 class FakeHelper implements LiveLink {
   bool birdsMade = false;
   bool there = true;
@@ -42,9 +43,9 @@ class FakeHelper implements LiveLink {
   Future<String?> read(String asset) async {
     final text = readText(asset.replaceFirst('Assets/data/', ''));
     if (!birdsMade && asset.endsWith('places.json')) {
-      // the map as it stood before the set of birds was made: Birds asks nothing yet
+      // the map as it stood before the set of mammals was made: Mammals asks nothing yet
       final map = jsonDecode(text) as Map<String, dynamic>;
-      final birds = (map['places'] as Map)['animal/bird'] as Map;
+      final birds = (map['places'] as Map)['animal/mammal'] as Map;
       birds['asks'] = [];
       birds['state'] = 'can be made';
       return jsonEncode(map);
@@ -53,7 +54,7 @@ class FakeHelper implements LiveLink {
     final data = jsonDecode(text) as Map<String, dynamic>;
     for (final thing in (data['things'] as Map).values) {
       final fields = (thing as Map)['fields'] as Map;
-      if (fields['kind_of_animal'] == 'bird') fields.remove('pet_farm_or_wild');
+      if (fields['kind_of_animal'] == 'mammal') fields.remove('pet_farm_or_wild');
     }
     return jsonEncode(data);
   }
@@ -98,33 +99,33 @@ void main() {
     solve(g, ['animal']);
     await g.goNext();
     expect(g.pathLabels.last, 'Animals');
-    for (int tries = 0; tries < 60 && !g.board!.groups.any((x) => x.value == 'bird'); tries++) {
+    for (int tries = 0; tries < 60 && !g.board!.groups.any((x) => x.value == 'mammal'); tries++) {
       g.newBoard();
     }
-    solve(g, ['bird']);
+    solve(g, ['mammal']);
     await g.syncLive();
     // six kinds of animal, four on a set: the set of animals comes once more, then his best line
-    expect(g.progress.lines.take(2), ['animal', 'animal/bird']);
+    expect(g.progress.lines.take(2), ['animal', 'animal/mammal']);
     await g.goNext();
     expect(g.pathLabels.last, 'Animals');
-    for (int tries = 0; tries < 60 && !g.board!.groups.any((x) => x.value == 'bird'); tries++) {
+    for (int tries = 0; tries < 60 && !g.board!.groups.any((x) => x.value == 'mammal'); tries++) {
       g.newBoard();
     }
-    solve(g, ['bird']);
+    solve(g, ['mammal']);
     await g.syncLive();
-    expect(g.progress.lines.first, 'animal/bird');
+    expect(g.progress.lines.first, 'animal/mammal');
     expect(g.progress.lines.indexOf('animal'), greaterThan(0),
         reason: 'every kind of animal is tested; it waits, after his new lines, for its second question');
     expect(helper.sent.last['lines'], g.progress.lines, reason: 'the helper is told the lines he follows');
-    expect(g.nextStep!.id, isNot('animal/bird'), reason: 'the set of birds is not made yet: he plays another');
+    expect(g.nextStep!.id, isNot('animal/mammal'), reason: 'the set of mammals is not made yet: he plays another');
 
     // the helper finishes the set while he is still on this screen
     helper.birdsMade = true;
     await g.syncLive();
-    expect(g.nextStep!.id, 'animal/bird');
+    expect(g.nextStep!.id, 'animal/mammal');
     expect(g.nextStep!.proven, isTrue);
     await g.goNext();
-    expect(g.pathLabels, ['Everything', 'Animals', 'Birds']);
+    expect(g.pathLabels, ['Everything', 'Animals', 'Mammals']);
     expect(g.board!.tiles, hasLength(16));
   });
 

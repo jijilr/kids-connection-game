@@ -39,17 +39,14 @@
         "extinct": false,
         "kind_of_plant": "tree",
         "tree_academic": "depends",
-        "part_we_eat": [
-          "fruit",
-          "seeds_or_pods"
-        ]
+        "part_we_eat": "fruit"
       },
       "familiar": 0.9,
       "reviewed": 13,
       "source": "deepseek:drafted+checked",
       "notes": {
         "tree_academic": "A palm has a tall woody trunk but does not grow wood in rings as other trees do, so botanists differ on whether to call it a true tree.",
-        "part_we_eat": "Two checks could not give it one group: The fruit and The seeds. It stays off sets sorted by this question. Asked of all of Plants on 2026-11-24."
+        "part_we_eat": "Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'The fruit or The seeds' wrong and gave 'The fruit'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
       },
       "drafted_in": "seed_and_animals"
     },
@@ -616,12 +613,15 @@
         "kind_of_thing": "animal",
         "kind_of_animal": "bird",
         "extinct": false,
-        "pet_farm_or_wild": "farm"
+        "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.9,
       "reviewed": 13,
       "source": "deepseek:drafted+checked",
-      "drafted_in": "seed_and_animals"
+      "drafted_in": "seed_and_animals",
+      "notes": {
+        "pet_farm_or_wild": "Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'Farm animals' wrong and gave 'Wild animals on land'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+      }
     },
     "sparrow": {
       "name": "Sparrow",
@@ -681,17 +681,14 @@
         "kind_of_thing": "animal",
         "kind_of_animal": "fish",
         "extinct": false,
-        "pet_farm_or_wild": [
-          "pet",
-          "wild_water"
-        ]
+        "pet_farm_or_wild": "pet"
       },
       "familiar": 0.9,
       "reviewed": 13,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "notes": {
-        "pet_farm_or_wild": "Two checks could not give it one group: Pets at home and Wild animals in water. It stays off sets sorted by this question. Asked of all of Animals on 2026-11-24."
+        "pet_farm_or_wild": "Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'Pets at home or Wild animals in water' wrong and gave 'Pets at home'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
       }
     },
     "rohu_fish": {
@@ -1052,14 +1049,14 @@
         "kind_of_thing": "animal",
         "kind_of_animal": "dinosaur",
         "dinosaur_academic": true,
-        "kind_of_dinosaur": "land_hunter",
+        "kind_of_dinosaur": "swimmer",
         "extinct": true
       },
       "familiar": 1.0,
       "reviewed": 13,
       "source": "owner:list",
       "notes": {
-        "kind_of_dinosaur": "Scientists debate how much time Spinosaurus spent in water."
+        "kind_of_dinosaur": "Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'Land hunters' wrong and gave 'Swimmers'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
       }
     },
     "brachiosaurus": {
@@ -2040,17 +2037,16 @@
       "fields": {
         "kind_of_thing": "plant",
         "extinct": false,
-        "kind_of_plant": "vegetable",
-        "part_we_eat": "seeds_or_pods",
-        "kind_of_plant_academic": "grass_grain"
+        "kind_of_plant": "grass_grain",
+        "part_we_eat": "seeds_or_pods"
       },
       "familiar": 0.9,
       "reviewed": 13,
       "source": "job:grounded+checked, approved by the owner",
       "drafted_in": "2026-10-06-09",
       "notes": {
-        "general": "Held at first: uncertain: the approved proposal lists it in this group; the pages and the judgements point to 'Grasses and grains', not 'Vegetable plants'; it could not be settled that it belongs in 'The seeds or pods'",
-        "kind_of_plant_academic": "To a scientist maize is a tall grass, and its seeds are a cereal grain. In this game it is a vegetable plant whose seeds we eat."
+        "general": "Held at first: uncertain: the approved proposal lists it in this group; the pages and the judgements point to 'Grasses and grains', not 'Vegetable plants'; it could not be settled that it belongs in 'The seeds or pods' (Its earlier note on the scientist's answer: To a scientist maize is a tall grass, and its seeds are a cereal grain. In this game it is a vegetable plant whose seeds we eat.) 'What kind of plant is it to a scientist?': taken away on 29 Nov 2026, as the everyday answer now agrees with the scientist's, which is kept only where the two differ.",
+        "kind_of_plant": "Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'Vegetable plants' wrong and gave 'Grasses and grains'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
       }
     },
     "auto_rickshaw": {

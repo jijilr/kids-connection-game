@@ -1,6 +1,6 @@
 {
  "place": "animal/wild_land",
- "stamp": "27dbf636b31f",
+ "stamp": "45657736229f",
  "things": {
   "elephant": {
    "name": "Elephant",
@@ -182,6 +182,22 @@
    "reviewed": 13,
    "source": "deepseek:drafted+checked",
    "drafted_in": "seed_and_animals"
+  },
+  "peacock": {
+   "name": "Peacock",
+   "fields": {
+    "kind_of_thing": "animal",
+    "kind_of_animal": "bird",
+    "extinct": false,
+    "pet_farm_or_wild": "wild_land"
+   },
+   "familiar": 0.9,
+   "reviewed": 13,
+   "source": "deepseek:drafted+checked",
+   "drafted_in": "seed_and_animals",
+   "notes": {
+    "pet_farm_or_wild": "Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'Farm animals' wrong and gave 'Wild animals on land'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+   }
   },
   "sparrow": {
    "name": "Sparrow",

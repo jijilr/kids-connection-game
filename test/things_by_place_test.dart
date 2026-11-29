@@ -170,12 +170,14 @@ void main() {
         }
         for (final kind in asked.kinds.entries.where((k) => k.value.ready)) {
           final here = things.where((e) => e.valueFor(asked.question) == kind.key).length;
-          // twelve of a kind for each question asked there: a thing chosen for one question may
-          // also be of a kind of the other
-          expect(here, inInclusiveRange(4, 12 * place.asks.length),
-              reason: '${place.id}: ${kind.key} has enough, and the file stays small');
+          expect(here, greaterThanOrEqualTo(4), reason: '${place.id}: ${kind.key} has enough');
         }
       }
+      // twelve of each kind for each question asked there, at most. A thing chosen for one question also
+      // has a kind of the other, so one kind may hold more than twelve (wild animals on land at Animals:
+      // 26 since Peacock joined them on 29 Nov 2026); the file as a whole stays small.
+      final kinds = place.asks.where((a) => a.makesASet).fold<int>(0, (n, a) => n + a.kinds.length);
+      expect(things.length, lessThanOrEqualTo(12 * kinds), reason: '${place.id}: the file stays small');
       files++;
     }
     expect(files, map.ready.length + 1, reason: 'one file for each place that can make a set, the first included');

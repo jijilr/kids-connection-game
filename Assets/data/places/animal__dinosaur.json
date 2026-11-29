@@ -1,6 +1,6 @@
 {
  "place": "animal/dinosaur",
- "stamp": "27dbf636b31f",
+ "stamp": "45657736229f",
  "things": {
   "tyrannosaurus_rex": {
    "name": "Tyrannosaurus rex",
@@ -54,22 +54,6 @@
    "familiar": 1.0,
    "reviewed": 13,
    "source": "owner:list"
-  },
-  "spinosaurus": {
-   "name": "Spinosaurus",
-   "fields": {
-    "kind_of_thing": "animal",
-    "kind_of_animal": "dinosaur",
-    "dinosaur_academic": true,
-    "kind_of_dinosaur": "land_hunter",
-    "extinct": true
-   },
-   "familiar": 1.0,
-   "reviewed": 13,
-   "source": "owner:list",
-   "notes": {
-    "kind_of_dinosaur": "Scientists debate how much time Spinosaurus spent in water."
-   }
   },
   "brachiosaurus": {
    "name": "Brachiosaurus",
@@ -306,6 +290,22 @@
    "familiar": 1.0,
    "reviewed": 13,
    "source": "owner:list"
+  },
+  "spinosaurus": {
+   "name": "Spinosaurus",
+   "fields": {
+    "kind_of_thing": "animal",
+    "kind_of_animal": "dinosaur",
+    "dinosaur_academic": true,
+    "kind_of_dinosaur": "swimmer",
+    "extinct": true
+   },
+   "familiar": 1.0,
+   "reviewed": 13,
+   "source": "owner:list",
+   "notes": {
+    "kind_of_dinosaur": "Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'Land hunters' wrong and gave 'Swimmers'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+   }
   },
   "mosasaurus": {
    "name": "Mosasaurus",

@@ -305,8 +305,9 @@ void main() {
       expect(asked(const []), ['kind_of_thing'],
           reason: 'every thing that answers it is an animal: it is not a question about Everything');
       expect(r.registry.byId('pet_farm_or_wild_of_bird'), isNull, reason: 'the second copy is gone from the game');
-      expect(asked(const [...animals, ('kind_of_animal', 'bird')]), ['pet_farm_or_wild'],
-          reason: 'Birds is sorted by the same question as Mammals now');
+      expect(asked(const [...animals, ('kind_of_animal', 'mammal')]), ['pet_farm_or_wild'],
+          reason: 'Mammals is sorted by the one question asked of every animal');
+      // Birds was sorted by it too, until 29 Nov 2026: Peacock is not a farm bird, so it lacks a fourth
     });
 
     test('"Pets at home" holds a dog and a parrot, and no set by this question shows a dinosaur', () {
@@ -327,8 +328,8 @@ void main() {
       final r = real(3);
       final ids = [for (final place in r.places.ready) place.id];
       expect(ids.toSet(), hasLength(ids.length), reason: 'no two places share a name');
-      expect(ids, containsAll(['animal', 'animal/mammal', 'animal/bird', 'animal/dinosaur', 'animal/mammal/wild_land',
-        'made_by_people/toy/music', 'plant/vegetable']));
+      expect(ids, containsAll(['animal', 'animal/mammal', 'animal/dinosaur', 'animal/mammal/wild_land',
+        'made_by_people/toy/music']));
       // a place reached by the new road has the name the old road gave it
       expect(r.places.idOf(const [...animals, ('pet_farm_or_wild', 'wild_land'), ('kind_of_animal', 'mammal')]),
           'animal/mammal/wild_land');

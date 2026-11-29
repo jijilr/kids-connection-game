@@ -391,6 +391,24 @@ of it is in `DESIGN.md`, section 8c.
   the banana plant join the tomato under "the fruit".
 - The helper now runs in the owner's Terminal panel, where the app does not stop it.
 
+### The facts both checkers found wrong, fixed (29 Nov)
+The owner: "use both and fix the 37 they agree on". Read one by one, 23 were fixed and 14 held
+(`tools/sim/fix_agreed.py`, which lists each held one with its reason). Every change went through the
+catalogue's guard, and each fact keeps a note of what it was and why it changed.
+- Fixed: Peacock is a wild animal on land, not a farm animal (both questions); Goldfish a pet; Coconut's
+  fruit is what we eat; Khus grass's root; Maize a grass and grain (its scientist's answer, now the same,
+  taken away); Spinosaurus a swimmer; Bay, Backwater, Waterfall, Runoff and Sewage are water; eleven trees
+  and flowers nobody eats no longer say "we eat the leaves".
+- Held: the four sea reptiles (the owner's open ruling, and the Dinosaurs set would lose its Swimmers);
+  Crane, Stork and Ibis (the game's own meaning of "wild animals in water" includes animals right beside
+  water); Organ, Pan pipes and Sitar (the checkers disagree on what is right; the instruments ruling is
+  open); Gumbo and Subway (both checkers misread the name); Paddy field (they disagree on what is right).
+- What it cost the game: Birds and Vegetable plants can no longer make a set. Peacock was one of four farm
+  birds, and Maize the fourth vegetable whose seeds we eat. The map calls both "can be made": the job can
+  add a fourth when the helper runs. Six tests that named them were brought up to date.
+- Measured again for free, by dealing from the fixed data: sets holding a thing both checkers flag went from
+  18% to 3%; by DeepSeek pro's flags from 20% to 5%; by OpenAI's from 31% to 23% (mostly the instruments).
+
 ### The text simulation, round 0 (29 Nov)
 The owner: "Can we run it without images (some lite version) such that we can test the underlying assumptions
 like peacock among domestic animals etc... let another ai check... re-run to see how accurate the second

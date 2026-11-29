@@ -76,6 +76,12 @@ round `0-pro`, report in `rounds/round_0-pro/`). Rs 9.2 in all, the test call in
   what each name means in the game.
 - Sets with a flagged member: 20% by pro's flags, 31% by OpenAI's; the difference is mostly the toys.
 
+## The 37 both found wrong, fixed (29 Nov 2026)
+
+The owner: "use both and fix the 37 they agree on". `fix_agreed.py` fixed 23 and holds 14, each with its
+reason. Dealt again from the fixed data (round 1, free), the sets holding a thing both checkers flag went
+from 18% to 3%. Birds and Vegetable plants closed: each lost the fourth thing of a kind.
+
 ## Next
 
 - The owner marks the fifty facts: how far the checker can be trusted.
