@@ -391,6 +391,15 @@ of it is in `DESIGN.md`, section 8c.
   the banana plant join the tomato under "the fruit".
 - The helper now runs in the owner's Terminal panel, where the app does not stop it.
 
+### Two of the fixes put back: they were the owner's own decisions (29 Nov)
+Found while switching on the weekly job: two of the 23 facts fixed that day had been the owner's own
+decisions, which no checker overturns. Maize is a vegetable plant whose seeds we eat (his ruling of 6 Oct;
+the scientist's "a grass" kept in its own question), and Spinosaurus a land hunter (his own list). Both put
+back; both written into tools/content/rulings.json, so every check follows them; and the audit now never
+changes a fact of a thing he listed or approved, only reports it. Vegetable plants plays again; Birds stays
+closed until a fourth farm bird is made. The tests were put back to match. The weekly job was switched on
+(Sundays at 11:00; next run 6 Dec 2026).
+
 ### Every fact gets a second opinion: the loop in the job (29 Nov)
 The owner: "yes, build the loop into the job". `tools/job/second_opinion.py`; `DESIGN.md` section 8e.
 - Wherever the job writes a fact (a new thing, a new question filled in on things there, a question widened

@@ -1,6 +1,6 @@
 {
  "place": "animal",
- "stamp": "45657736229f",
+ "stamp": "d363c5b03fba",
  "things": {
   "dog": {
    "name": "Dog",
@@ -671,22 +671,6 @@
    "source": "owner:list",
    "shown_as": "T. rex"
   },
-  "spinosaurus": {
-   "name": "Spinosaurus",
-   "fields": {
-    "kind_of_thing": "animal",
-    "kind_of_animal": "dinosaur",
-    "dinosaur_academic": true,
-    "kind_of_dinosaur": "swimmer",
-    "extinct": true
-   },
-   "familiar": 1.0,
-   "reviewed": 13,
-   "source": "owner:list",
-   "notes": {
-    "kind_of_dinosaur": "Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'Land hunters' wrong and gave 'Swimmers'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
-   }
-  },
   "brachiosaurus": {
    "name": "Brachiosaurus",
    "fields": {
@@ -696,6 +680,19 @@
     "kind_of_dinosaur": "land_grazer",
     "extinct": true,
     "dinosaur_group": "long_necked"
+   },
+   "familiar": 1.0,
+   "reviewed": 13,
+   "source": "owner:list"
+  },
+  "mosasaurus": {
+   "name": "Mosasaurus",
+   "fields": {
+    "kind_of_thing": "animal",
+    "kind_of_animal": "dinosaur",
+    "dinosaur_academic": false,
+    "kind_of_dinosaur": "swimmer",
+    "extinct": true
    },
    "familiar": 1.0,
    "reviewed": 13,
@@ -728,19 +725,6 @@
    "reviewed": 13,
    "source": "owner:list"
   },
-  "mosasaurus": {
-   "name": "Mosasaurus",
-   "fields": {
-    "kind_of_thing": "animal",
-    "kind_of_animal": "dinosaur",
-    "dinosaur_academic": false,
-    "kind_of_dinosaur": "swimmer",
-    "extinct": true
-   },
-   "familiar": 1.0,
-   "reviewed": 13,
-   "source": "owner:list"
-  },
   "brontosaurus": {
    "name": "Brontosaurus",
    "fields": {
@@ -750,6 +734,19 @@
     "kind_of_dinosaur": "land_grazer",
     "extinct": true,
     "dinosaur_group": "long_necked"
+   },
+   "familiar": 1.0,
+   "reviewed": 13,
+   "source": "owner:list"
+  },
+  "kronosaurus": {
+   "name": "Kronosaurus",
+   "fields": {
+    "kind_of_thing": "animal",
+    "kind_of_animal": "dinosaur",
+    "dinosaur_academic": false,
+    "kind_of_dinosaur": "swimmer",
+    "extinct": true
    },
    "familiar": 1.0,
    "reviewed": 13,
@@ -781,19 +778,6 @@
    "reviewed": 13,
    "source": "owner:list"
   },
-  "kronosaurus": {
-   "name": "Kronosaurus",
-   "fields": {
-    "kind_of_thing": "animal",
-    "kind_of_animal": "dinosaur",
-    "dinosaur_academic": false,
-    "kind_of_dinosaur": "swimmer",
-    "extinct": true
-   },
-   "familiar": 1.0,
-   "reviewed": 13,
-   "source": "owner:list"
-  },
   "diplodocus": {
    "name": "Diplodocus",
    "fields": {
@@ -803,6 +787,19 @@
     "kind_of_dinosaur": "land_grazer",
     "extinct": true,
     "dinosaur_group": "long_necked"
+   },
+   "familiar": 1.0,
+   "reviewed": 13,
+   "source": "owner:list"
+  },
+  "mixosaurus": {
+   "name": "Mixosaurus",
+   "fields": {
+    "kind_of_thing": "animal",
+    "kind_of_animal": "dinosaur",
+    "dinosaur_academic": false,
+    "kind_of_dinosaur": "swimmer",
+    "extinct": true
    },
    "familiar": 1.0,
    "reviewed": 13,

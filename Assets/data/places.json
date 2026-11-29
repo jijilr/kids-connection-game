@@ -1,14 +1,14 @@
 {
- "stamp": "45657736229f",
+ "stamp": "d363c5b03fba",
  "about": "The map: one record for each place of the game. Built by tools/catalogue/places.py from the things, the dictionary, the settings and the decisions on record, whenever any of them changes. Nobody edits it. A place is where circles overlap; its name is the answers that define it, in the dictionary's order.",
  "built_on": "2026-11-29",
  "dictionary_version": 13,
  "things": 276,
  "start": "seed",
  "places_by_state": {
-  "ready": 14,
-  "can be made": 14,
-  "held": 46,
+  "ready": 15,
+  "can be made": 13,
+  "held": 50,
   "a group only": 4
  },
  "places": {
@@ -286,8 +286,8 @@
       },
       "grass_grain": {
        "name": "Grasses and grains",
-       "things": 6,
-       "with_pictures": 6,
+       "things": 5,
+       "with_pictures": 5,
        "ready": true,
        "place": "plant/grass_grain",
        "clues": 3,
@@ -295,8 +295,8 @@
       },
       "vegetable": {
        "name": "Vegetable plants",
-       "things": 18,
-       "with_pictures": 18,
+       "things": 19,
+       "with_pictures": 19,
        "ready": true,
        "place": "plant/vegetable",
        "clues": 3,
@@ -1077,8 +1077,8 @@
      "kinds": {
       "land_hunter": {
        "name": "Land hunters",
-       "things": 4,
-       "with_pictures": 4,
+       "things": 5,
+       "with_pictures": 5,
        "ready": true,
        "place": "animal/dinosaur/land_hunter",
        "clues": 3,
@@ -1104,8 +1104,8 @@
       },
       "swimmer": {
        "name": "Swimmers",
-       "things": 7,
-       "with_pictures": 7,
+       "things": 6,
+       "with_pictures": 6,
        "ready": true,
        "place": "animal/dinosaur/swimmer",
        "clues": 3,
@@ -1676,8 +1676,8 @@
    "reached_from": [
     "plant"
    ],
-   "things": 6,
-   "with_pictures": 6,
+   "things": 5,
+   "with_pictures": 5,
    "asks": [],
    "could_ask": [],
    "state": "held",
@@ -1768,21 +1768,60 @@
    "reached_from": [
     "plant"
    ],
-   "things": 18,
-   "with_pictures": 18,
-   "asks": [],
-   "could_ask": [
+   "things": 19,
+   "with_pictures": 19,
+   "asks": [
     {
      "question": "part_we_eat",
      "wording": "Which part of the plant do we eat?",
-     "fill": {
-      "seeds_or_pods": 1
+     "asked_because": "every thing here answers it",
+     "makes_a_set": true,
+     "kinds": {
+      "fruit": {
+       "name": "The fruit",
+       "things": 5,
+       "with_pictures": 5,
+       "ready": true,
+       "place": "plant/vegetable/fruit",
+       "clues": 3,
+       "explanation": true
+      },
+      "under_the_ground": {
+       "name": "What grows under the ground",
+       "things": 5,
+       "with_pictures": 5,
+       "ready": true,
+       "place": "plant/vegetable/under_the_ground",
+       "clues": 3,
+       "explanation": true
+      },
+      "leaves": {
+       "name": "The leaves",
+       "things": 5,
+       "with_pictures": 5,
+       "ready": true,
+       "place": "plant/vegetable/leaves",
+       "clues": 3,
+       "explanation": true
+      },
+      "seeds_or_pods": {
+       "name": "The seeds",
+       "things": 4,
+       "with_pictures": 4,
+       "ready": true,
+       "place": "plant/vegetable/seeds_or_pods",
+       "clues": 3,
+       "explanation": true
+      }
      },
-     "more_things_needed": 1
+     "in_between": 0,
+     "in_between_ready": false,
+     "in_between_place": "plant/vegetable/in_between"
     }
    ],
-   "state": "can be made",
-   "why": "the job may prepare it: open",
+   "could_ask": [],
+   "state": "ready",
+   "why": "",
    "known_to_the_job": true,
    "history": [
     {
@@ -1813,7 +1852,8 @@
      "status": "released"
     }
    ],
-   "picture": "tomato_plant"
+   "picture": "tomato_plant",
+   "things_file": "places/plant__vegetable.json"
   },
   "plant/fruit": {
    "name": "The fruit",
@@ -1983,8 +2023,7 @@
      "question": "kind_of_plant",
      "wording": "What kind of plant is it?",
      "fill": {
-      "grass_grain": 1,
-      "vegetable": 1,
+      "grass_grain": 2,
       "flower": 3,
       "tree": 4
      },
@@ -3182,8 +3221,8 @@
    "reached_from": [
     "animal/dinosaur"
    ],
-   "things": 4,
-   "with_pictures": 4,
+   "things": 5,
+   "with_pictures": 5,
    "asks": [],
    "could_ask": [],
    "state": "held",
@@ -3336,15 +3375,15 @@
    "reached_from": [
     "animal/dinosaur"
    ],
-   "things": 7,
-   "with_pictures": 7,
+   "things": 6,
+   "with_pictures": 6,
    "asks": [],
    "could_ask": [],
    "state": "held",
    "why": "depth gap: its branch would be 3 levels deep while the shallowest branch is at 1",
    "known_to_the_job": true,
    "history": [],
-   "picture": "spinosaurus"
+   "picture": "mosasaurus"
   },
   "animal/bird/wild_land": {
    "name": "Wild animals on land",
@@ -3505,6 +3544,166 @@
    "known_to_the_job": false,
    "history": [],
    "picture": "scorpion"
+  },
+  "plant/vegetable/fruit": {
+   "name": "The fruit",
+   "circles": [
+    [
+     "kind_of_thing",
+     "plant"
+    ],
+    [
+     "kind_of_plant",
+     "vegetable"
+    ],
+    [
+     "part_we_eat",
+     "fruit"
+    ]
+   ],
+   "depth": 3,
+   "lies_in": {
+    "plant/fruit": [
+     "kind_of_plant",
+     "vegetable"
+    ],
+    "plant/vegetable": [
+     "part_we_eat",
+     "fruit"
+    ]
+   },
+   "reached_from": [
+    "plant/vegetable"
+   ],
+   "things": 5,
+   "with_pictures": 5,
+   "asks": [],
+   "could_ask": [],
+   "state": "held",
+   "why": "depth gap: its branch would be 3 levels deep while the shallowest branch is at 1",
+   "known_to_the_job": true,
+   "history": [],
+   "picture": "tomato_plant"
+  },
+  "plant/vegetable/under_the_ground": {
+   "name": "What grows under the ground",
+   "circles": [
+    [
+     "kind_of_thing",
+     "plant"
+    ],
+    [
+     "kind_of_plant",
+     "vegetable"
+    ],
+    [
+     "part_we_eat",
+     "under_the_ground"
+    ]
+   ],
+   "depth": 3,
+   "lies_in": {
+    "plant/under_the_ground": [
+     "kind_of_plant",
+     "vegetable"
+    ],
+    "plant/vegetable": [
+     "part_we_eat",
+     "under_the_ground"
+    ]
+   },
+   "reached_from": [
+    "plant/vegetable"
+   ],
+   "things": 5,
+   "with_pictures": 5,
+   "asks": [],
+   "could_ask": [],
+   "state": "held",
+   "why": "depth gap: its branch would be 3 levels deep while the shallowest branch is at 1",
+   "known_to_the_job": true,
+   "history": [],
+   "picture": "carrot_plant"
+  },
+  "plant/vegetable/leaves": {
+   "name": "The leaves",
+   "circles": [
+    [
+     "kind_of_thing",
+     "plant"
+    ],
+    [
+     "kind_of_plant",
+     "vegetable"
+    ],
+    [
+     "part_we_eat",
+     "leaves"
+    ]
+   ],
+   "depth": 3,
+   "lies_in": {
+    "plant/leaves": [
+     "kind_of_plant",
+     "vegetable"
+    ],
+    "plant/vegetable": [
+     "part_we_eat",
+     "leaves"
+    ]
+   },
+   "reached_from": [
+    "plant/vegetable"
+   ],
+   "things": 5,
+   "with_pictures": 5,
+   "asks": [],
+   "could_ask": [],
+   "state": "held",
+   "why": "depth gap: its branch would be 3 levels deep while the shallowest branch is at 1",
+   "known_to_the_job": true,
+   "history": [],
+   "picture": "coriander_plant"
+  },
+  "plant/vegetable/seeds_or_pods": {
+   "name": "The seeds",
+   "circles": [
+    [
+     "kind_of_thing",
+     "plant"
+    ],
+    [
+     "kind_of_plant",
+     "vegetable"
+    ],
+    [
+     "part_we_eat",
+     "seeds_or_pods"
+    ]
+   ],
+   "depth": 3,
+   "lies_in": {
+    "plant/seeds_or_pods": [
+     "kind_of_plant",
+     "vegetable"
+    ],
+    "plant/vegetable": [
+     "part_we_eat",
+     "seeds_or_pods"
+    ]
+   },
+   "reached_from": [
+    "plant/vegetable"
+   ],
+   "things": 4,
+   "with_pictures": 4,
+   "asks": [],
+   "could_ask": [],
+   "state": "held",
+   "why": "depth gap: its branch would be 3 levels deep while the shallowest branch is at 1",
+   "known_to_the_job": true,
+   "history": [],
+   "picture": "pea_plant"
   },
   "made_by_people/vehicle/road": {
    "name": "On the road",

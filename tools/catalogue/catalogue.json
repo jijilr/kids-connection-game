@@ -7664,14 +7664,15 @@
         "kind_of_thing": "animal",
         "kind_of_animal": "dinosaur",
         "dinosaur_academic": true,
-        "kind_of_dinosaur": "swimmer",
+        "kind_of_dinosaur": "land_hunter",
         "extinct": true
       },
       "familiar": 1.0,
       "reviewed": 13,
       "source": "owner:list",
       "notes": {
-        "kind_of_dinosaur": "Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'Land hunters' wrong and gave 'Swimmers'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+        "kind_of_dinosaur": "Scientists debate how much time Spinosaurus spent in water.",
+        "general": "Put back on 29 Nov 2026: the fix of that day had changed it because two checkers called it wrong, but it was the owner's own decision (his own list of dinosaurs), which a checker does not overturn."
       },
       "picture": {
         "tile": "dinosaurs_4_01_c1",
@@ -7735,7 +7736,7 @@
           "seed",
           "animal",
           "animal/dinosaur",
-          "animal/dinosaur/swimmer"
+          "animal/dinosaur/land_hunter"
         ],
         "boards": [
           {
@@ -7753,7 +7754,7 @@
           {
             "circle": "animal/dinosaur",
             "sorted_by": "kind_of_dinosaur",
-            "group": "swimmer",
+            "group": "land_hunter",
             "open_now": true
           }
         ]
@@ -10221,7 +10222,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/fruit"
         ],
         "boards": [
           {
@@ -10234,6 +10236,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "fruit",
             "open_now": true
           }
         ]
@@ -10308,7 +10316,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/fruit"
         ],
         "boards": [
           {
@@ -10321,6 +10330,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "fruit",
             "open_now": true
           }
         ]
@@ -10391,7 +10406,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/fruit"
         ],
         "boards": [
           {
@@ -10404,6 +10420,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "fruit",
             "open_now": true
           }
         ]
@@ -10483,7 +10505,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/fruit"
         ],
         "boards": [
           {
@@ -10496,6 +10519,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "fruit",
             "open_now": true
           }
         ]
@@ -13827,7 +13856,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/under_the_ground"
         ],
         "boards": [
           {
@@ -13840,6 +13870,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "under_the_ground",
             "open_now": true
           }
         ]
@@ -13927,7 +13963,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/under_the_ground"
         ],
         "boards": [
           {
@@ -13940,6 +13977,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "under_the_ground",
             "open_now": true
           }
         ]
@@ -14026,7 +14069,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/under_the_ground"
         ],
         "boards": [
           {
@@ -14039,6 +14083,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "under_the_ground",
             "open_now": true
           }
         ]
@@ -14125,7 +14175,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/under_the_ground"
         ],
         "boards": [
           {
@@ -14138,6 +14189,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "under_the_ground",
             "open_now": true
           }
         ]
@@ -14224,7 +14281,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/under_the_ground"
         ],
         "boards": [
           {
@@ -14237,6 +14295,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "under_the_ground",
             "open_now": true
           }
         ]
@@ -14322,7 +14386,8 @@
         "would_join": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/under_the_ground"
         ]
       },
       "voice": {
@@ -14349,7 +14414,8 @@
         "would_join": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/under_the_ground"
         ]
       },
       "voice": {
@@ -14376,7 +14442,8 @@
         "would_join": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/under_the_ground"
         ]
       },
       "voice": {
@@ -14403,7 +14470,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/leaves"
         ],
         "boards": [
           {
@@ -14416,6 +14484,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "leaves",
             "open_now": true
           }
         ]
@@ -14502,7 +14576,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/leaves"
         ],
         "boards": [
           {
@@ -14515,6 +14590,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "leaves",
             "open_now": true
           }
         ]
@@ -14648,7 +14729,8 @@
         "would_join": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/leaves"
         ]
       }
     },
@@ -14713,7 +14795,8 @@
         "would_join": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/leaves"
         ]
       }
     },
@@ -14734,7 +14817,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/leaves"
         ],
         "boards": [
           {
@@ -14747,6 +14831,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "leaves",
             "open_now": true
           }
         ]
@@ -14834,7 +14924,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/leaves"
         ],
         "boards": [
           {
@@ -14847,6 +14938,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "leaves",
             "open_now": true
           }
         ]
@@ -14931,7 +15028,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/leaves"
         ],
         "boards": [
           {
@@ -14944,6 +15042,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "leaves",
             "open_now": true
           }
         ]
@@ -15085,7 +15189,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/seeds_or_pods"
         ],
         "boards": [
           {
@@ -15098,6 +15203,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "seeds_or_pods",
             "open_now": true
           }
         ]
@@ -15131,7 +15242,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/seeds_or_pods"
         ],
         "boards": [
           {
@@ -15144,6 +15256,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "seeds_or_pods",
             "open_now": true
           }
         ]
@@ -15231,7 +15349,8 @@
         "would_join": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/seeds_or_pods"
         ]
       },
       "sources": {
@@ -15300,7 +15419,8 @@
         "would_join": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/seeds_or_pods"
         ]
       },
       "sources": {
@@ -15390,7 +15510,8 @@
         "would_join": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/seeds_or_pods"
         ]
       }
     },
@@ -15414,7 +15535,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/fruit"
         ],
         "boards": [
           {
@@ -15427,6 +15549,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "fruit",
             "open_now": true
           }
         ]
@@ -15502,7 +15630,8 @@
         "would_join": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/seeds_or_pods"
         ]
       },
       "sources": {
@@ -15563,7 +15692,8 @@
         "would_join": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/seeds_or_pods"
         ]
       },
       "sources": {
@@ -15622,7 +15752,8 @@
         "would_join": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/seeds_or_pods"
         ]
       },
       "sources": {
@@ -15740,7 +15871,8 @@
         "would_join": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/seeds_or_pods"
         ]
       }
     },
@@ -15803,7 +15935,8 @@
         "would_join": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/seeds_or_pods"
         ]
       }
     },
@@ -15832,7 +15965,8 @@
         "circles": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/seeds_or_pods"
         ],
         "boards": [
           {
@@ -15845,6 +15979,12 @@
             "circle": "plant",
             "sorted_by": "kind_of_plant",
             "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "seeds_or_pods",
             "open_now": true
           }
         ]
@@ -15930,7 +16070,8 @@
         "would_join": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/seeds_or_pods"
         ]
       }
     },
@@ -15957,7 +16098,8 @@
         "would_join": [
           "seed",
           "plant",
-          "plant/vegetable"
+          "plant/vegetable",
+          "plant/vegetable/seeds_or_pods"
         ]
       }
     },
@@ -15967,22 +16109,24 @@
       "fields": {
         "kind_of_thing": "plant",
         "extinct": false,
-        "kind_of_plant": "grass_grain",
-        "part_we_eat": "seeds_or_pods"
+        "kind_of_plant": "vegetable",
+        "part_we_eat": "seeds_or_pods",
+        "kind_of_plant_academic": "grass_grain"
       },
       "familiar": 0.9,
       "reviewed": 13,
       "source": "job:grounded+checked, approved by the owner",
       "drafted_in": "2026-10-06-09",
       "notes": {
-        "general": "Held at first: uncertain: the approved proposal lists it in this group; the pages and the judgements point to 'Grasses and grains', not 'Vegetable plants'; it could not be settled that it belongs in 'The seeds or pods' (Its earlier note on the scientist's answer: To a scientist maize is a tall grass, and its seeds are a cereal grain. In this game it is a vegetable plant whose seeds we eat.) 'What kind of plant is it to a scientist?': taken away on 29 Nov 2026, as the everyday answer now agrees with the scientist's, which is kept only where the two differ.",
-        "kind_of_plant": "Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'Vegetable plants' wrong and gave 'Grasses and grains'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+        "general": "Held at first: uncertain: the approved proposal lists it in this group; the pages and the judgements point to 'Grasses and grains', not 'Vegetable plants'; it could not be settled that it belongs in 'The seeds or pods' (Its earlier note on the scientist's answer: To a scientist maize is a tall grass, and its seeds are a cereal grain. In this game it is a vegetable plant whose seeds we eat.) 'What kind of plant is it to a scientist?': was taken away on 29 Nov 2026 and put back the same day. Put back on 29 Nov 2026: the fix of that day had changed it because two checkers called it wrong, but it was the owner's own decision (his ruling of 6 Oct 2026), which a checker does not overturn.",
+        "kind_of_plant_academic": "To a scientist maize is a tall grass, and its seeds are a cereal grain. In this game it is a vegetable plant whose seeds we eat."
       },
       "worked_out": {
         "circles": [
           "seed",
           "plant",
-          "plant/grass_grain"
+          "plant/vegetable",
+          "plant/vegetable/seeds_or_pods"
         ],
         "boards": [
           {
@@ -15994,7 +16138,13 @@
           {
             "circle": "plant",
             "sorted_by": "kind_of_plant",
-            "group": "grass_grain",
+            "group": "vegetable",
+            "open_now": true
+          },
+          {
+            "circle": "plant/vegetable",
+            "sorted_by": "part_we_eat",
+            "group": "seeds_or_pods",
             "open_now": true
           }
         ]
@@ -32836,6 +32986,7 @@
       "animal/mammal/wild_land",
       "animal/dinosaur",
       "plant",
+      "plant/vegetable",
       "nature_not_alive",
       "made_by_people",
       "made_by_people/vehicle",
@@ -33202,8 +33353,8 @@
         "groups": {
           "land_hunter": {
             "label": "Land hunters",
-            "things": 4,
-            "with_picture": 4
+            "things": 5,
+            "with_picture": 5
           },
           "land_grazer": {
             "label": "Land grazers",
@@ -33217,8 +33368,8 @@
           },
           "swimmer": {
             "label": "Swimmers",
-            "things": 7,
-            "with_picture": 7
+            "things": 6,
+            "with_picture": 6
           }
         },
         "open_by_its_things": true,
@@ -33227,12 +33378,12 @@
       },
       "animal/dinosaur/land_hunter": {
         "label": "Land hunters",
-        "things": 4,
+        "things": 5,
         "steps_from_seed": 3,
         "open_by_its_things": false,
         "can_open_now": false,
         "needs": [
-          "a field to sort it by: no field in the dictionary splits it four ways, and about 12 more things"
+          "a field to sort it by: no field in the dictionary splits it four ways, and about 11 more things"
         ]
       },
       "animal/dinosaur/land_grazer": {
@@ -33327,12 +33478,12 @@
       },
       "animal/dinosaur/swimmer": {
         "label": "Swimmers",
-        "things": 7,
+        "things": 6,
         "steps_from_seed": 3,
         "open_by_its_things": false,
         "can_open_now": false,
         "needs": [
-          "a field to sort it by: no field in the dictionary splits it four ways, and about 9 more things"
+          "a field to sort it by: no field in the dictionary splits it four ways, and about 10 more things"
         ]
       },
       "animal/arachnids": {
@@ -33381,13 +33532,13 @@
           },
           "grass_grain": {
             "label": "Grasses and grains",
-            "things": 6,
-            "with_picture": 6
+            "things": 5,
+            "with_picture": 5
           },
           "vegetable": {
             "label": "Vegetable plants",
-            "things": 18,
-            "with_picture": 18
+            "things": 19,
+            "with_picture": 19
           }
         },
         "open_by_its_things": true,
@@ -33464,7 +33615,7 @@
       },
       "plant/grass_grain": {
         "label": "Grasses and grains",
-        "things": 6,
+        "things": 5,
         "steps_from_seed": 2,
         "could_be_filled_by": [
           {
@@ -33483,12 +33634,12 @@
         "open_by_its_things": false,
         "can_open_now": false,
         "needs": [
-          "a field to sort it by: no field in the dictionary splits it four ways, and about 10 more things"
+          "a field to sort it by: no field in the dictionary splits it four ways, and about 11 more things"
         ]
       },
       "plant/vegetable": {
         "label": "Vegetable plants",
-        "things": 18,
+        "things": 19,
         "steps_from_seed": 2,
         "sorted_by": "part_we_eat",
         "groups": {
@@ -33509,36 +33660,72 @@
           },
           "seeds_or_pods": {
             "label": "The seeds",
-            "things": 3,
-            "with_picture": 3
+            "things": 4,
+            "with_picture": 4
           }
         },
+        "open_by_its_things": true,
+        "can_open_now": true,
+        "needs": []
+      },
+      "plant/vegetable/fruit": {
+        "label": "The fruit",
+        "things": 5,
+        "steps_from_seed": 3,
+        "open_by_its_things": false,
+        "can_open_now": false,
+        "needs": [
+          "a field to sort it by: no field in the dictionary splits it four ways, and about 11 more things"
+        ]
+      },
+      "plant/vegetable/under_the_ground": {
+        "label": "What grows under the ground",
+        "things": 5,
+        "steps_from_seed": 3,
+        "open_by_its_things": false,
+        "can_open_now": false,
+        "needs": [
+          "a field to sort it by: no field in the dictionary splits it four ways, and about 11 more things"
+        ]
+      },
+      "plant/vegetable/leaves": {
+        "label": "The leaves",
+        "things": 5,
+        "steps_from_seed": 3,
         "could_be_filled_by": [
           {
             "name": "Mint plant",
-            "status": "held by the rules",
-            "group": "leaves"
+            "status": "held by the rules"
           },
           {
             "name": "Curry leaf plant",
-            "status": "held by the rules",
-            "group": "leaves"
-          },
-          {
-            "name": "Drumstick plant",
-            "status": "held by the rules",
-            "group": "seeds_or_pods"
-          },
-          {
-            "name": "Cluster bean plant",
-            "status": "held by the rules",
-            "group": "seeds_or_pods"
+            "status": "held by the rules"
           }
         ],
         "open_by_its_things": false,
         "can_open_now": false,
         "needs": [
-          "1 more thing(s) in 'The seeds'"
+          "a field to sort it by: no field in the dictionary splits it four ways, and about 11 more things"
+        ]
+      },
+      "plant/vegetable/seeds_or_pods": {
+        "label": "The seeds",
+        "things": 4,
+        "steps_from_seed": 3,
+        "could_be_filled_by": [
+          {
+            "name": "Drumstick plant",
+            "status": "held by the rules"
+          },
+          {
+            "name": "Cluster bean plant",
+            "status": "held by the rules"
+          }
+        ],
+        "open_by_its_things": false,
+        "can_open_now": false,
+        "needs": [
+          "a field to sort it by: no field in the dictionary splits it four ways, and about 12 more things"
         ]
       },
       "nature_not_alive": {
@@ -34351,7 +34538,7 @@
     "from": "things.json, the review queue, the owner's lists, the tile records, the pronunciation list and the research results"
   },
   "last_change": {
-    "by": "tools/sim/fix_agreed.py",
+    "by": "restore the owner's decisions (29 Nov 2026)",
     "on": "2026-11-29"
   },
   "groups": {

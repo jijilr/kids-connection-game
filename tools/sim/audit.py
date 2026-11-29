@@ -11,7 +11,8 @@ What it does with what it finds (the owner's rule: the system runs itself and re
     a "fits more than one" that was set on purpose, is reported for a look and never done by machine: the
     first dry run (29 Nov 2026) would have taken Gumbo, the clay, for a food, and made the coconut palm a
     true tree to a scientist;
-  - a fact the owner set himself is never changed: a disagreement with it is only reported;
+  - a fact the owner set himself, or of a thing he listed or approved, is never changed: a disagreement with
+    it is only reported;
   - what cannot be settled is reported, and left as it is;
   - the report goes to tools/sim/rounds/audit_<date>/, and one commit holds it all. Never a push.
 
@@ -56,8 +57,11 @@ def facts_now(catalogue: dict, dictionary: dict) -> list:
         fields = {f: v for f, v in (entry.get("fields") or {}).items()
                   if f in dictionary["fields"] and not dictionary["fields"][f].get("withdrawn")}
         titles = [p.get("title") for p in (entry.get("sources") or {}).get("pages", [])]
+        # the owner's own word on a fact, or a thing he listed or approved himself: a disagreement is reported,
+        # never acted on (the fix of 29 Nov 2026 changed his ruling on maize, and his list's Spinosaurus)
+        his = "owner" in str(entry.get("source", ""))
         for f in so.facts_of_thing(key, entry["name"], fields, titles):
-            f["owner_set"] = str((entry.get("notes") or {}).get(f["field"], "")).startswith(OWNER_SAID)
+            f["owner_set"] = his or str((entry.get("notes") or {}).get(f["field"], "")).startswith(OWNER_SAID)
             out.append(f)
     return out
 
