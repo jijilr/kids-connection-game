@@ -26,7 +26,10 @@ jobs:
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.27.0'
+          # 3.27.0 could not compile this branch: Matrix4.translateByDouble and
+          # scaleByDouble do not exist that far back, and the engine screen uses
+          # both. The pin was written for the June seed app and outlived it.
+          flutter-version: '3.50.1'
           channel: 'stable'
       
       - name: Get dependencies
