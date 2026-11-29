@@ -1,0 +1,19 @@
+{
+ "round": "0-pro",
+ "checker": "deepseek-v4-pro",
+ "solver": "gpt-4.1-mini",
+ "facts_checked": 1332,
+ "facts_agreed_blind": 1265,
+ "facts_wrong": 51,
+ "facts_unclear": 2,
+ "facts_wrong_share": 0.0383,
+ "sets_dealt": 680,
+ "sets_different": 569,
+ "sets_with_a_wrong_member": 135,
+ "sets_with_a_wrong_member_share": 0.1985,
+ "sets_played_by_solver": 0,
+ "sets_solved": 0,
+ "sets_solved_share": 0.0,
+ "spent_inr_at_most": 9.24,
+ "cap_inr": 50.0
+}

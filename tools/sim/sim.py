@@ -46,8 +46,17 @@ CAP_INR = 50.0            # the owner's cap for one round, 29 Nov 2026
 
 # Prices set a little above OpenAI's list as last known ($2 / $8 and $0.40 / $1.60 a million
 # tokens), so the money counted here is the most it can have been.
-CHECKER = {"model": "gpt-4.1", "usd_per_million_tokens": {"input_cache_hit": 2.5, "input_cache_miss": 2.5, "output": 10.0}}
-SOLVER = {"model": "gpt-4.1-mini", "usd_per_million_tokens": {"input_cache_hit": 0.5, "input_cache_miss": 0.5, "output": 2.0}}
+# The checkers that can be chosen (--checker). The owner asked on 29 Nov 2026 to see how many DeepSeek v4 pro
+# catches compared to OpenAI; with its long thinking a full run was over the cap, and he chose "Now, without
+# thinking". DeepSeek's prices are those of tools/research/config.json, at peak.
+CHECKERS = {
+    "gpt-4.1": {"provider": "openai", "model": "gpt-4.1",
+                "usd_per_million_tokens": {"input_cache_hit": 2.5, "input_cache_miss": 2.5, "output": 10.0}},
+    "deepseek-pro": {"provider": "deepseek", "model": "deepseek-v4-pro", "thinking": "disabled",
+                     "usd_per_million_tokens": {"input_cache_hit": 0.044, "input_cache_miss": 1.32, "output": 3.96}},
+}
+CHECKER = CHECKERS["gpt-4.1"]
+SOLVER = {"provider": "openai", "model": "gpt-4.1-mini", "usd_per_million_tokens": {"input_cache_hit": 0.5, "input_cache_miss": 0.5, "output": 2.0}}
 
 CHECKED_STATUSES = {"in the game", "held by the rules", "kept for later"}
 BATCH = 30
@@ -101,19 +110,33 @@ class Purse:
         write(self.file, self.before)
 
 
-def ask(client, purse: Purse, who: dict, system: str, user: str, most_written: int, schema: dict) -> dict:
+def client_for(who: dict):
+    return reslib.deepseek() if who["provider"] == "deepseek" else reslib.openai_client()
+
+
+def ask(client, purse: Purse, who: dict, system: str, user: str, most_written: int, schema: dict, shape: str = "") -> dict:
     """One call, answered in a strict shape. In plain JSON mode the checker sometimes fell into a loop
     (writing "1.1" over and over to its length limit: round 0, 29 Nov 2026), which cost money and broke
-    the answer; a strict schema cannot loop like that, and each answer can only be one it allows."""
+    the answer; a strict schema cannot loop like that, and each answer can only be one it allows.
+    DeepSeek has no strict shape: it is told the shape in words ([shape]), its answer is held to a short
+    length, and the caller checks every answer is one the question allows."""
     spend = purse.spend_for(who)
     # every call is held to what is left of the whole round's cap
     spend.cap = max(0.0, CAP_INR - (purse.total_inr() - spend.usd * INR_PER_USD)) / INR_PER_USD
+    if who["provider"] == "deepseek":
+        system = system + "\n" + shape
     worst = spend.reserve(len(system) + len(user), most_written)
+    messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
     try:
-        reply = client.chat.completions.create(
-            model=who["model"], temperature=0, max_completion_tokens=most_written,
-            response_format={"type": "json_schema", "json_schema": {"name": "reply", "strict": True, "schema": schema}},
-            messages=[{"role": "system", "content": system}, {"role": "user", "content": user}])
+        if who["provider"] == "deepseek":
+            reply = client.chat.completions.create(
+                model=who["model"], temperature=0, max_tokens=most_written, response_format={"type": "json_object"},
+                extra_body={"thinking": {"type": who["thinking"]}}, messages=messages)
+        else:
+            reply = client.chat.completions.create(
+                model=who["model"], temperature=0, max_completion_tokens=most_written,
+                response_format={"type": "json_schema", "json_schema": {"name": "reply", "strict": True, "schema": schema}},
+                messages=messages)
     except Exception:
         spend.add(None, worst)
         raise
@@ -198,7 +221,7 @@ def check_facts(rnd: str):
     by_field = facts_to_check(catalogue, dictionary)
     saved = read(out / "facts.json", {"facts": {}})
     facts = saved["facts"]
-    client, purse = reslib.openai_client(), Purse(rnd)
+    client, purse = client_for(CHECKER), Purse(rnd)
 
     # 1. every fact answered again, blind
     jobs = []
@@ -213,10 +236,13 @@ def check_facts(rnd: str):
         names = "\n".join(f"{n + 1}. {name}" for n, (_, name, _) in enumerate(items))
         codes = list(definition["values"]) + ["several", "n/a"]
         each = {"type": "string", "enum": codes + [c + "?" for c in codes]}
+        shape = ('Reply as JSON with one key per thing, by its number: {"1": code, "2": code, ...}. The codes '
+                 "allowed: " + ", ".join(codes) + ' (each may end in "?").')
         got = ask(client, purse, CHECKER, CHECK_SYSTEM, question_text(field, definition) + "\nThe things:\n" + names,
-                  most_written=14 * len(items) + 40, schema=numbered(len(items), each))
+                  most_written=14 * len(items) + 40, schema=numbered(len(items), each), shape=shape)
         answers = [got.get(str(i + 1)) for i in range(len(items))]
-        return field, items, answers if all(answers) else None
+        ok = all(isinstance(a, str) and a in each["enum"] for a in answers)
+        return field, items, answers if ok else None
 
     try:
         with futures.ThreadPoolExecutor(8) as pool:
@@ -253,10 +279,13 @@ def check_facts(rnd: str):
             lens = "scientist's answer" if definition.get("meaning") == "academic" else "everyday answer, what it MOSTLY is"
             lines.append(f'{n + 1}. {f["name"]}. Question: "{definition.get("wording", f["field"])}" ({lens}).\n'
                          f'   A: {label(pair[0][1])}   B: {label(pair[1][1])}')
+        shape = ('Reply as JSON with one key per item, by its number: {"1": {"pick": "A"|"B"|"both"|"neither", '
+                 '"why": "..."}, ...}.')
         got = ask(client, purse, CHECKER, JUDGE_SYSTEM, "\n".join(lines), most_written=45 * len(batch) + 40,
-                  schema=numbered(len(batch), VERDICT))
+                  schema=numbered(len(batch), VERDICT), shape=shape)
         verdicts = [got.get(str(i + 1)) for i in range(len(batch))]
-        return batch, order, verdicts if all(verdicts) else None
+        ok = all(isinstance(v, dict) and v.get("pick") in ("A", "B", "both", "neither") for v in verdicts)
+        return batch, order, verdicts if ok else None
 
     try:
         with futures.ThreadPoolExecutor(8) as pool:
@@ -300,7 +329,7 @@ def solve(rnd: str):
     saved = read(out / "solved.json", {"solved": []})
     done = {json.dumps(x["set"]["groups"]) for x in saved["solved"]}
     todo = [s for s in chosen if json.dumps(s["groups"]) not in done]
-    client, purse = reslib.openai_client(), Purse(rnd)
+    client, purse = client_for(SOLVER), Purse(rnd)
 
     def play(s):
         tiles = [t for g in s["groups"] for t in g["things"]]
@@ -425,7 +454,10 @@ def main():
     ap.add_argument("step", choices=["deal", "facts", "solve", "report", "all"])
     ap.add_argument("--round", default="0")
     ap.add_argument("--data", default="Assets/data", help="where the round's things, dictionary and places are")
+    ap.add_argument("--checker", default="gpt-4.1", choices=sorted(CHECKERS), help="the model that checks the facts")
     args = ap.parse_args()
+    global CHECKER
+    CHECKER = CHECKERS[args.checker]
     if args.step in ("deal", "all"):
         deal(args.round, args.data)
     if args.step in ("facts", "all"):

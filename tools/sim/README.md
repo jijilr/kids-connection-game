@@ -59,6 +59,23 @@ Not every flag is a wrong fact. Read by hand, they fall into three kinds:
    and Ibis wild land animals, while the game's own meaning of "wild animals in water" includes animals that
    live right beside water. It was shown the names and the question, not the game's meaning of each answer.
 
+## DeepSeek v4 pro as the checker (29 Nov 2026)
+
+The owner: "can you do that with deepseek v4 pro? i want to see how many that will catch compared to
+OpenAi". With its thinking on, one call took a minute and Rs 1.44 for 22 facts (3,442 tokens of thinking),
+so all 1,332 would have cost about Rs 80-90; he chose to run it without thinking (`--checker deepseek-pro`,
+round `0-pro`, report in `rounds/round_0-pro/`). Rs 9.2 in all, the test call included.
+
+- OpenAI flagged 57 facts; pro 51; **37 by both**: Peacock, the trees nobody eats, Bay, Waterfall, Sewage,
+  Maize, the sea reptiles, Crane, Stork, Ibis. These are the surest to fix.
+- Only pro (14): broom, mop and dustpan as tools; marsh, mire and slush as water; curry leaf and drumstick
+  as trees; pigeon and heron wild on land.
+- Only OpenAI (20): the musical instruments (pro kept them as toys, as the game means them), Elasmosaurus
+  and Pteranodon (pro kept them as everyday dinosaurs), Banana plant, Finch, Balloon.
+- Both misread names the same way (Gumbo as the stew; Sponge as the animal), so a checker needs to know
+  what each name means in the game.
+- Sets with a flagged member: 20% by pro's flags, 31% by OpenAI's; the difference is mostly the toys.
+
 ## Next
 
 - The owner marks the fifty facts: how far the checker can be trusted.
