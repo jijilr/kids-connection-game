@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "status": "version 13. Versions 1 to 4 were approved by the owner. Since 7 Oct 2026 a field is added by the rules when it passes the four tests, and the digest of the run that added it says so. The game reads this file.",
+  "version": 14,
+  "status": "version 14. Versions 1 to 4 were approved by the owner. Since 7 Oct 2026 a field is added by the rules when it passes the four tests, and the digest of the run that added it says so. Version 14: the owner's ruling of 2026-11-29, \"musical instruments are not toys\". The game reads this file.",
   "about": "Every field a thing may carry, and the only values that field may take. A field that does not apply to a thing is left out of that thing; it is never written as 'not applicable'. The wording is what a child sees or hears; it is not data.",
   "rules": [
     "A field holds the everyday meaning, which is what the game sorts by.",
@@ -285,7 +285,8 @@
         "toy": "Toys",
         "household": "Things in the house",
         "tool": "Tools",
-        "building": "Buildings"
+        "building": "Buildings",
+        "instrument": "Musical instruments"
       },
       "expected_on": {
         "kind_of_thing": "made_by_people"
@@ -317,7 +318,15 @@
           "People go to these places to do something or to get something.",
           "Some are big and some are small, but people made them all."
         ]
-      }
+      },
+      "ruled": [
+        {
+          "on": "2026-11-29",
+          "by": "the owner",
+          "words": "musical instruments are not toys",
+          "what": "a value of its own, 'Musical instruments'; toy versions stay toys"
+        }
+      ]
     },
     "part_we_eat": {
       "wording": "Which part of the plant do we eat?",
@@ -763,7 +772,7 @@
       }
     },
     "how_it_makes_sound": {
-      "wording": "How does this toy make its sound?",
+      "wording": "How does it make its sound?",
       "meaning": "everyday",
       "values": {
         "hit_or_strike": "Hit it to make sound",
@@ -772,7 +781,7 @@
         "pluck_strings": "Pluck or strum strings"
       },
       "expected_on": {
-        "how_we_play_with_it": "music"
+        "kind_of_thing": "made_by_people"
       },
       "since": 13,
       "added_by": "the rules, job run 2026-11-24-11",
@@ -797,7 +806,20 @@
           "You move your fingers along tight lines to make the sound.",
           "Your fingers pull or sweep the tight lines, and they are not keys or holes."
         ]
-      }
+      },
+      "crossed": [
+        {
+          "on": "2026-11-29",
+          "now_asked_of": {
+            "kind_of_thing": "made_by_people"
+          },
+          "was_asked_of": {
+            "how_we_play_with_it": "music"
+          },
+          "why": "the owner, 2026-11-29: \"musical instruments are not toys\"; the real instruments left Toys, the toy versions stayed, and both keep their answer"
+        }
+      ],
+      "where_it_fits": true
     }
   }
 }

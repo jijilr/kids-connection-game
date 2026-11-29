@@ -118,7 +118,11 @@ void main() {
       if (!place.ready) expect(place.why.trim(), isNotEmpty, reason: '${place.id} is ${place.state}: why?');
     }
     expect(r.places.ready.map((p) => p.id),
-        containsAll(['animal', 'animal/wild_land', 'animal/mammal/wild_land', 'made_by_people/toy/music']));
+        containsAll(['animal', 'animal/wild_land', 'animal/mammal/wild_land', 'made_by_people']));
+    // the owner, 29 Nov 2026: "musical instruments are not toys". The real ones left Toys; "How does it make
+    // its sound?" is asked across Things people make, of real and toy instruments alike
+    expect([for (final a in r.places['made_by_people']!.asks) a.question],
+        ['kind_of_made_thing', 'how_it_makes_sound']);
   });
 
   test('without a map the first set can still be played, and nothing beyond it', () {

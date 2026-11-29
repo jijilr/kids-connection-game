@@ -1,6 +1,6 @@
 {
   "about": "The master record of every thing: what is known about it, where that came from, its picture and its voice clip, and (worked out, never set by hand) its circles and boards. Read and written only through tools/catalogue/catalogue.py. Assets/data/things.json is the game's copy of it, and tools/content/review_queue.json is its list of what is held.",
-  "dictionary_version": 13,
+  "dictionary_version": 14,
   "statuses": {
     "in the game": "The game shows it. It is in the game's copy.",
     "waiting for the owner": "A check had a doubt about it. The owner decides.",
@@ -21,7 +21,7 @@
         "part_we_eat": "fruit"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -118,7 +118,7 @@
         "part_we_eat": "fruit"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "notes": {
         "tree_academic": "A banana plant has no woody trunk. Its stem is made of tightly rolled leaves, so scientists call it a giant herb."
@@ -215,7 +215,7 @@
         "part_we_eat": "fruit"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "notes": {
         "tree_academic": "A palm has a tall woody trunk but does not grow wood in rings as other trees do, so botanists differ on whether to call it a true tree.",
@@ -315,7 +315,7 @@
         "kind_of_plant": "flower"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -410,7 +410,7 @@
         "part_we_eat": "seeds_or_pods"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -504,7 +504,7 @@
         "kind_of_plant": "flower"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -589,7 +589,7 @@
         "kind_of_plant": "flower"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -653,7 +653,7 @@
         "part_we_eat": "seeds_or_pods"
       },
       "familiar": 0.75,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -746,7 +746,7 @@
         "kind_of_plant": "grass_grain"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -841,7 +841,7 @@
         "tree_academic": true
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -939,7 +939,7 @@
         "kind_of_nature": "sky"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -1026,7 +1026,7 @@
         "kind_of_nature": "sky"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -1116,7 +1116,7 @@
         ]
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -1198,7 +1198,7 @@
         "what_happens_when_wet": "stays_hard"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -1284,7 +1284,7 @@
         "kind_of_nature": "sky"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -1373,7 +1373,7 @@
         "what_happens_when_wet": "washes_away"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -1459,7 +1459,7 @@
         "shape_of_the_land": "high"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -1549,7 +1549,7 @@
         "kind_of_nature": "sky"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -1634,7 +1634,7 @@
         "where_it_travels": "road"
       },
       "familiar": 0.98,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -1728,7 +1728,7 @@
         "kind_of_house_thing": "furniture"
       },
       "familiar": 0.97,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -1826,7 +1826,7 @@
         "what_people_do_there": "live"
       },
       "familiar": 0.97,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -1920,7 +1920,7 @@
         "how_we_play_with_it": "throw"
       },
       "familiar": 0.96,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -2009,7 +2009,7 @@
         "where_it_travels": "road"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -2107,7 +2107,7 @@
         "kind_of_house_thing": "eating"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -2196,7 +2196,7 @@
         "kind_of_house_thing": "eating"
       },
       "familiar": 0.94,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -2290,7 +2290,7 @@
         "where_it_travels": "road"
       },
       "familiar": 0.94,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -2384,7 +2384,7 @@
         "how_we_play_with_it": "pretend"
       },
       "familiar": 0.93,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -2481,7 +2481,7 @@
         "kind_of_made_thing": "tool"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -2567,7 +2567,7 @@
         "where_it_travels": "rails"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -2661,7 +2661,7 @@
         "how_we_play_with_it": "pretend"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -2760,7 +2760,7 @@
         "pet_farm_or_wild": "pet"
       },
       "familiar": 0.99,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -2864,7 +2864,7 @@
         "pet_farm_or_wild": "pet"
       },
       "familiar": 0.98,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -2968,7 +2968,7 @@
         "pet_farm_or_wild": "farm"
       },
       "familiar": 0.98,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -3073,7 +3073,7 @@
         "what_it_eats": "eats_plants"
       },
       "familiar": 0.97,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -3186,7 +3186,7 @@
         "what_it_eats": "eats_meat"
       },
       "familiar": 0.96,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -3299,7 +3299,7 @@
         "what_it_eats": "eats_meat"
       },
       "familiar": 0.96,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -3412,7 +3412,7 @@
         "what_it_eats": "eats_both"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -3523,7 +3523,7 @@
         "pet_farm_or_wild": "farm"
       },
       "familiar": 0.94,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -3626,7 +3626,7 @@
         "pet_farm_or_wild": "farm"
       },
       "familiar": 0.93,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -3721,7 +3721,7 @@
         "pet_farm_or_wild": "pet"
       },
       "familiar": 0.92,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -3826,7 +3826,7 @@
         "what_it_eats": "eats_both"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -3939,7 +3939,7 @@
         "what_it_eats": "eats_plants"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -4052,7 +4052,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -4156,7 +4156,7 @@
         ]
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "notes": {
@@ -4258,7 +4258,7 @@
         "pet_farm_or_wild": "pet"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -4356,7 +4356,7 @@
         "pet_farm_or_wild": "farm"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -4445,7 +4445,7 @@
         "pet_farm_or_wild": "farm"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -4543,7 +4543,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -4645,7 +4645,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -4734,7 +4734,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -4832,7 +4832,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -4930,7 +4930,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.75,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -5027,7 +5027,7 @@
         "pet_farm_or_wild": "pet"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -5125,7 +5125,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -5211,7 +5211,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.75,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -5297,7 +5297,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -5392,7 +5392,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.65,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -5487,7 +5487,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -5581,7 +5581,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -5676,7 +5676,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -5771,7 +5771,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -5866,7 +5866,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -5960,7 +5960,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -6055,7 +6055,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -6149,7 +6149,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.75,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -6244,7 +6244,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -6330,7 +6330,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -6425,7 +6425,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -6519,7 +6519,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -6614,7 +6614,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -6709,7 +6709,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -6804,7 +6804,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.6,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -6899,7 +6899,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.6,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -6994,7 +6994,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -7089,7 +7089,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -7179,7 +7179,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.6,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -7274,7 +7274,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "shown_as": "T. rex",
       "picture": {
@@ -7373,7 +7373,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_1_01_c2",
@@ -7472,7 +7472,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_1_01_c5",
@@ -7570,7 +7570,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_1_01_c3",
@@ -7668,7 +7668,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "notes": {
         "kind_of_dinosaur": "Scientists debate how much time Spinosaurus spent in water.",
@@ -7772,7 +7772,7 @@
         "dinosaur_group": "long_necked"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_2_01_c1",
@@ -7871,7 +7871,7 @@
         "dinosaur_group": "long_necked"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_4_01_c2",
@@ -7960,7 +7960,7 @@
         "dinosaur_group": "long_necked"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_2_01_c3",
@@ -8059,7 +8059,7 @@
         "dinosaur_group": "long_necked"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_2_01_c4",
@@ -8159,7 +8159,7 @@
         "dinosaur_group": "long_necked"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_2_01_c5",
@@ -8259,7 +8259,7 @@
         "dinosaur_group": "horned"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_1_01_c6",
@@ -8358,7 +8358,7 @@
         "dinosaur_group": "armoured"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_1_01_c8",
@@ -8458,7 +8458,7 @@
         "dinosaur_group": "armoured"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_1_01_c7",
@@ -8557,7 +8557,7 @@
         "dinosaur_group": "bone_headed"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_2_01_c6",
@@ -8657,7 +8657,7 @@
         "dinosaur_group": "bone_headed"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_1_01_c9",
@@ -8756,7 +8756,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_3_01_c1",
@@ -8835,7 +8835,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_3_01_c3",
@@ -8924,7 +8924,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_4_01_c5",
@@ -9012,7 +9012,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_3_01_c2",
@@ -9100,7 +9100,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_3_01_c4",
@@ -9189,7 +9189,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_3_01_c5",
@@ -9277,7 +9277,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "shown_as": "Pterodactyl",
       "picture": {
@@ -9366,7 +9366,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_2_01_c8",
@@ -9454,7 +9454,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_2_01_c9",
@@ -9542,7 +9542,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "animals_6_01_c1",
@@ -9636,7 +9636,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "animals_5_01_c9",
@@ -9720,7 +9720,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "notes": {
         "general": "Its picture is drawn like a giant boa or anaconda, its closest living relatives; what it really looked like is not known."
@@ -9804,7 +9804,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "notes": {
         "general": "Its length is estimated from fossil backbones, so it is uncertain. Its picture is drawn like a very large python, the living snake scientists model it on; what it really looked like is not known."
@@ -9879,7 +9879,7 @@
         "part_we_eat": "seeds_or_pods"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "plants_2_01_c5",
@@ -9972,7 +9972,7 @@
         "kind_of_plant": "grass_grain"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "size_test_plants_9_01_c7",
@@ -10065,7 +10065,7 @@
         "kind_of_plant": "grass_grain"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "plants_2_01_c6",
@@ -10158,7 +10158,7 @@
         "part_we_eat": "fruit"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "size_test_plants_9_01_c8",
@@ -10257,7 +10257,7 @@
         "part_we_eat": "fruit"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "size_test_plants_9_01_c9",
@@ -10351,7 +10351,7 @@
         "part_we_eat": "fruit"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "plants_2_01_c7",
@@ -10441,7 +10441,7 @@
         "part_we_eat": "fruit"
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "plants_2_01_c8",
@@ -10539,7 +10539,7 @@
         "how_we_play_with_it": "build"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -10623,7 +10623,7 @@
         "how_we_play_with_it": "wheel"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -10712,7 +10712,7 @@
         "kind_of_house_thing": "furniture"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -10810,7 +10810,7 @@
         "kind_of_house_thing": "furniture"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -10908,7 +10908,7 @@
         "kind_of_house_thing": "eating"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -10997,7 +10997,7 @@
         "kind_of_house_thing": "eating"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -11094,7 +11094,7 @@
         "kind_of_made_thing": "tool"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -11182,7 +11182,7 @@
         "kind_of_made_thing": "tool"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -11270,7 +11270,7 @@
         "kind_of_made_thing": "tool"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -11355,7 +11355,7 @@
         "kind_of_made_thing": "tool"
       },
       "familiar": 0.75,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -11440,7 +11440,7 @@
         "kind_of_nature": "water"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -11528,7 +11528,7 @@
         "kind_of_nature": "water"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -11616,7 +11616,7 @@
         "kind_of_nature": "water"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -11705,7 +11705,7 @@
         "shape_of_the_land": "high"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -11796,7 +11796,7 @@
         "shape_of_the_land": "by_water"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -11887,7 +11887,7 @@
         "what_happens_when_wet": "gets_mushy"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -11973,7 +11973,7 @@
         "what_happens_when_wet": "gets_sticky"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -12064,7 +12064,7 @@
         "what_happens_when_wet": "gets_mushy"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "made_and_nature",
       "picture": {
@@ -12154,7 +12154,7 @@
         "kind_of_nature": "water"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "seed_and_animals",
       "picture": {
@@ -12243,7 +12243,7 @@
         "how_we_play_with_it": "fly"
       },
       "familiar": 0.97,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "toys_top_up",
       "picture": {
@@ -12341,7 +12341,7 @@
         "how_we_play_with_it": "fly"
       },
       "familiar": 0.96,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked",
       "drafted_in": "toys_top_up",
       "picture": {
@@ -12439,7 +12439,7 @@
         "shape_of_the_land": "flat"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked, approved by the owner",
       "drafted_in": "made_and_nature",
       "notes": {
@@ -12533,7 +12533,7 @@
         "shape_of_the_land": "high"
       },
       "familiar": 0.75,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked, approved by the owner",
       "drafted_in": "land_top_up",
       "notes": {
@@ -12627,7 +12627,7 @@
         "shape_of_the_land": "hollow"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "deepseek:drafted+checked, approved by the owner",
       "drafted_in": "land_top_up",
       "notes": {
@@ -12828,7 +12828,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_4_01_c6",
@@ -12915,7 +12915,7 @@
         "extinct": true
       },
       "familiar": 1.0,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "owner:list",
       "picture": {
         "tile": "dinosaurs_4_01_c7",
@@ -13240,7 +13240,7 @@
         "what_people_do_there": "pray"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-03",
       "worked_out": {
@@ -13338,7 +13338,7 @@
         "what_people_do_there": "learn"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-02",
       "worked_out": {
@@ -13436,7 +13436,7 @@
         "what_people_do_there": "buy"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked, approved by the owner",
       "drafted_in": "2026-10-06-03",
       "notes": {
@@ -13526,7 +13526,7 @@
         "what_people_do_there": "heal"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-01",
       "worked_out": {
@@ -13624,7 +13624,7 @@
         "what_people_do_there": "cross"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked, approved by the owner",
       "drafted_in": "2026-10-06-03",
       "notes": {
@@ -13721,7 +13721,7 @@
         "what_people_do_there": "cross"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked, approved by the owner",
       "drafted_in": "2026-10-06-03",
       "notes": {
@@ -13849,7 +13849,7 @@
         "part_we_eat": "under_the_ground"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-06",
       "worked_out": {
@@ -13956,7 +13956,7 @@
         "part_we_eat": "under_the_ground"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-06",
       "worked_out": {
@@ -14062,7 +14062,7 @@
         "part_we_eat": "under_the_ground"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-06",
       "worked_out": {
@@ -14168,7 +14168,7 @@
         "part_we_eat": "under_the_ground"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-06",
       "worked_out": {
@@ -14274,7 +14274,7 @@
         "part_we_eat": "under_the_ground"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-06",
       "worked_out": {
@@ -14463,7 +14463,7 @@
         "part_we_eat": "leaves"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-06",
       "worked_out": {
@@ -14569,7 +14569,7 @@
         "part_we_eat": "leaves"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-06",
       "worked_out": {
@@ -14810,7 +14810,7 @@
         "part_we_eat": "leaves"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-06",
       "worked_out": {
@@ -14917,7 +14917,7 @@
         "part_we_eat": "leaves"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-06",
       "worked_out": {
@@ -15021,7 +15021,7 @@
         "part_we_eat": "leaves"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-06",
       "worked_out": {
@@ -15128,7 +15128,7 @@
         "part_we_eat": "seeds_or_pods"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-07",
       "sources": {
@@ -15235,7 +15235,7 @@
         "part_we_eat": "seeds_or_pods"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-06",
       "worked_out": {
@@ -15525,7 +15525,7 @@
         "part_we_eat": "fruit"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-06",
       "notes": {
@@ -15950,7 +15950,7 @@
         "part_we_eat": "seeds_or_pods"
       },
       "familiar": 0.6,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-08",
       "voice": {
@@ -16114,7 +16114,7 @@
         "kind_of_plant_academic": "grass_grain"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked, approved by the owner",
       "drafted_in": "2026-10-06-09",
       "notes": {
@@ -16218,7 +16218,7 @@
         "where_it_travels": "road"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -16309,7 +16309,7 @@
         "where_it_travels": "road"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -16409,7 +16409,7 @@
         "where_it_travels": "rails"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -16501,7 +16501,7 @@
         "where_it_travels": "rails"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -16593,7 +16593,7 @@
         "where_it_travels": "rails"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -16694,7 +16694,7 @@
         "where_it_travels": "rails"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -16793,7 +16793,7 @@
         "where_it_travels": "water"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -16894,7 +16894,7 @@
         "where_it_travels": "water"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -16995,7 +16995,7 @@
         "where_it_travels": "water"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -17096,7 +17096,7 @@
         "where_it_travels": "water"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -17197,7 +17197,7 @@
         "where_it_travels": "water"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -17298,7 +17298,7 @@
         "where_it_travels": "air"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -17398,7 +17398,7 @@
         "where_it_travels": "air"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -17499,7 +17499,7 @@
         "where_it_travels": "air"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -17600,7 +17600,7 @@
         "where_it_travels": "air"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -17701,7 +17701,7 @@
         "kind_of_house_thing": "furniture"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -17801,7 +17801,7 @@
         "kind_of_house_thing": "furniture"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -17902,7 +17902,7 @@
         "kind_of_house_thing": "cleaning"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -18001,7 +18001,7 @@
         "kind_of_house_thing": "cleaning"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -18102,7 +18102,7 @@
         "kind_of_house_thing": "cleaning"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -18203,7 +18203,7 @@
         "kind_of_house_thing": "cleaning"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -18304,7 +18304,7 @@
         "kind_of_house_thing": "cleaning"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -18395,7 +18395,7 @@
         "kind_of_house_thing": "electric"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -18496,7 +18496,7 @@
         "kind_of_house_thing": "electric"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -18596,7 +18596,7 @@
         "kind_of_house_thing": "electric"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -18696,7 +18696,7 @@
         "kind_of_house_thing": "electric"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -18796,7 +18796,7 @@
         "kind_of_house_thing": "electric"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-06-10",
       "worked_out": {
@@ -18895,7 +18895,7 @@
         "kind_of_house_thing": "cleaning"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked, approved by the owner",
       "drafted_in": "2026-10-06-10",
       "notes": {
@@ -18992,7 +18992,7 @@
         "kind_of_house_thing": "cleaning"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked, approved by the owner",
       "drafted_in": "2026-10-06-10",
       "notes": {
@@ -19089,7 +19089,7 @@
         "kind_of_house_thing": "cleaning"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked, approved by the owner",
       "drafted_in": "2026-10-06-10",
       "notes": {
@@ -19375,7 +19375,7 @@
         "what_happens_when_wet": "stays_hard"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-02",
       "worked_out": {
@@ -19468,7 +19468,7 @@
         "what_happens_when_wet": "stays_hard"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-02",
       "worked_out": {
@@ -19561,7 +19561,7 @@
         "what_happens_when_wet": "stays_hard"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-02",
       "worked_out": {
@@ -19652,7 +19652,7 @@
         "what_happens_when_wet": "stays_hard"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-02",
       "worked_out": {
@@ -20592,7 +20592,7 @@
         "shape_of_the_land": "flat"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -20764,7 +20764,7 @@
         "shape_of_the_land": "flat"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -20856,7 +20856,7 @@
         "shape_of_the_land": "hollow"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -20950,7 +20950,7 @@
         "shape_of_the_land": "hollow"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -21044,7 +21044,7 @@
         "shape_of_the_land": "hollow"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -21138,7 +21138,7 @@
         "shape_of_the_land": "hollow"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -21232,7 +21232,7 @@
         "shape_of_the_land": "high"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -21326,7 +21326,7 @@
         "pet_farm_or_wild": "pet"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -21424,7 +21424,7 @@
         "pet_farm_or_wild": "pet"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -21531,7 +21531,7 @@
         "pet_farm_or_wild": "farm"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -21638,7 +21638,7 @@
         "pet_farm_or_wild": "farm"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -21744,7 +21744,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -21851,7 +21851,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -21958,7 +21958,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -22065,7 +22065,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -22172,7 +22172,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -22280,7 +22280,7 @@
         "pet_farm_or_wild": "pet"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -22372,7 +22372,7 @@
         "pet_farm_or_wild": "pet"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -22560,7 +22560,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -22661,7 +22661,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -22762,7 +22762,7 @@
         "pet_farm_or_wild": "wild_water"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -22857,7 +22857,7 @@
         "what_people_do_there": "cross"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -22955,7 +22955,7 @@
         "what_people_do_there": "cross"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -23049,7 +23049,7 @@
         "what_people_do_there": "pray"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -23147,7 +23147,7 @@
         "what_people_do_there": "pray"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -23248,7 +23248,7 @@
         "what_people_do_there": "pray"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -23421,7 +23421,7 @@
         "what_people_do_there": "buy"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -23520,7 +23520,7 @@
         "what_people_do_there": "buy"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -23621,7 +23621,7 @@
         "what_people_do_there": "buy"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -23721,7 +23721,7 @@
         "what_people_do_there": "buy"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -23822,7 +23822,7 @@
         "what_people_do_there": "heal"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-03",
       "worked_out": {
@@ -24375,7 +24375,7 @@
         "pet_farm_or_wild": "farm"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-05",
       "notes": {
@@ -25160,7 +25160,7 @@
         "pet_farm_or_wild": "pet"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "notes": {
@@ -25260,7 +25260,7 @@
         "what_people_do_there": "travel"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "worked_out": {
@@ -25359,7 +25359,7 @@
         "what_people_do_there": "travel"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "worked_out": {
@@ -25460,7 +25460,7 @@
         "what_people_do_there": "travel"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "worked_out": {
@@ -25561,7 +25561,7 @@
         "what_people_do_there": "travel"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "worked_out": {
@@ -25727,7 +25727,7 @@
         "how_we_play_with_it": "pretend"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "worked_out": {
@@ -25806,7 +25806,7 @@
         "how_we_play_with_it": "pretend"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "worked_out": {
@@ -25885,7 +25885,7 @@
         "how_we_play_with_it": "pretend"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "worked_out": {
@@ -25965,7 +25965,7 @@
         "how_it_makes_sound": "hit_or_strike"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "shown_as": "Drum",
@@ -25977,8 +25977,7 @@
           "seed",
           "made_by_people",
           "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/hit_or_strike"
+          "made_by_people/toy/music"
         ],
         "boards": [
           {
@@ -25997,12 +25996,6 @@
             "circle": "made_by_people/toy",
             "sorted_by": "how_we_play_with_it",
             "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "hit_or_strike",
             "open_now": true
           }
         ]
@@ -26058,7 +26051,7 @@
         "how_it_makes_sound": "blow_into"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "shown_as": "Flute",
@@ -26070,8 +26063,7 @@
           "seed",
           "made_by_people",
           "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/blow_into"
+          "made_by_people/toy/music"
         ],
         "boards": [
           {
@@ -26090,12 +26082,6 @@
             "circle": "made_by_people/toy",
             "sorted_by": "how_we_play_with_it",
             "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "blow_into",
             "open_now": true
           }
         ]
@@ -26151,7 +26137,7 @@
         "how_it_makes_sound": "press_keys"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "shown_as": "Piano",
@@ -26163,8 +26149,7 @@
           "seed",
           "made_by_people",
           "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/press_keys"
+          "made_by_people/toy/music"
         ],
         "boards": [
           {
@@ -26183,12 +26168,6 @@
             "circle": "made_by_people/toy",
             "sorted_by": "how_we_play_with_it",
             "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "press_keys",
             "open_now": true
           }
         ]
@@ -26255,7 +26234,7 @@
         "how_it_makes_sound": "hit_or_strike"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "shown_as": "Xylophone",
@@ -26267,8 +26246,7 @@
           "seed",
           "made_by_people",
           "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/hit_or_strike"
+          "made_by_people/toy/music"
         ],
         "boards": [
           {
@@ -26287,12 +26265,6 @@
             "circle": "made_by_people/toy",
             "sorted_by": "how_we_play_with_it",
             "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "hit_or_strike",
             "open_now": true
           }
         ]
@@ -26348,7 +26320,7 @@
         "how_it_makes_sound": "pluck_strings"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "shown_as": "Guitar",
@@ -26360,8 +26332,7 @@
           "seed",
           "made_by_people",
           "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/pluck_strings"
+          "made_by_people/toy/music"
         ],
         "boards": [
           {
@@ -26380,12 +26351,6 @@
             "circle": "made_by_people/toy",
             "sorted_by": "how_we_play_with_it",
             "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "pluck_strings",
             "open_now": true
           }
         ]
@@ -26440,7 +26405,7 @@
         "how_we_play_with_it": "fly"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "notes": {
@@ -26541,7 +26506,7 @@
         "how_we_play_with_it": "fly"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "worked_out": {
@@ -26620,7 +26585,7 @@
         "how_we_play_with_it": "build"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "worked_out": {
@@ -26699,7 +26664,7 @@
         "how_we_play_with_it": "build"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "worked_out": {
@@ -26778,7 +26743,7 @@
         "how_we_play_with_it": "build"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-06",
       "worked_out": {
@@ -27031,7 +26996,7 @@
         "how_we_play_with_it": "throw"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-07",
       "worked_out": {
@@ -27200,7 +27165,7 @@
         "how_we_play_with_it": "throw"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-10-07-07",
       "worked_out": {
@@ -27739,7 +27704,7 @@
         "dinosaur_group": "horned"
       },
       "familiar": 0.6,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-02",
       "worked_out": {
@@ -27858,7 +27823,7 @@
         "dinosaur_group": "horned"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-02",
       "worked_out": {
@@ -27976,7 +27941,7 @@
         "dinosaur_group": "horned"
       },
       "familiar": 0.5,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-02",
       "worked_out": {
@@ -28897,7 +28862,7 @@
         "what_it_eats": "eats_meat"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-04",
       "worked_out": {
@@ -29016,7 +28981,7 @@
         "what_it_eats": "eats_meat"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-04",
       "worked_out": {
@@ -29136,7 +29101,7 @@
         "what_it_eats": "eats_meat"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-04",
       "worked_out": {
@@ -29256,7 +29221,7 @@
         "what_it_eats": "eats_insects"
       },
       "familiar": 0.6,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-04",
       "worked_out": {
@@ -29375,7 +29340,7 @@
         "what_it_eats": "eats_insects"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-04",
       "worked_out": {
@@ -29495,7 +29460,7 @@
         "what_it_eats": "eats_insects"
       },
       "familiar": 0.4,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-04",
       "worked_out": {
@@ -29614,7 +29579,7 @@
         "what_it_eats": "eats_insects"
       },
       "familiar": 0.6,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-04",
       "worked_out": {
@@ -29733,7 +29698,7 @@
         "what_it_eats": "eats_insects"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-04",
       "worked_out": {
@@ -29853,7 +29818,7 @@
         "what_it_eats": "eats_plants"
       },
       "familiar": 0.95,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-04",
       "worked_out": {
@@ -29973,7 +29938,7 @@
         "what_it_eats": "eats_plants"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-04",
       "worked_out": {
@@ -30091,7 +30056,7 @@
         "what_it_eats": "eats_both"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-04",
       "worked_out": {
@@ -30211,7 +30176,7 @@
         "what_it_eats": "eats_both"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-05",
       "sources": {
@@ -30324,21 +30289,18 @@
       "status": "in the game",
       "fields": {
         "kind_of_thing": "made_by_people",
-        "kind_of_made_thing": "toy",
-        "how_we_play_with_it": "music",
+        "kind_of_made_thing": "instrument",
         "how_it_makes_sound": "hit_or_strike"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-11",
       "worked_out": {
         "circles": [
           "seed",
           "made_by_people",
-          "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/hit_or_strike"
+          "made_by_people/instrument"
         ],
         "boards": [
           {
@@ -30350,19 +30312,7 @@
           {
             "circle": "made_by_people",
             "sorted_by": "kind_of_made_thing",
-            "group": "toy",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy",
-            "sorted_by": "how_we_play_with_it",
-            "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "hit_or_strike",
+            "group": "instrument",
             "open_now": true
           }
         ]
@@ -30428,6 +30378,9 @@
         "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-24",
         "cached": "tools/voice/clips/tambourine.mp3",
         "clip_sha256": "1feec5dc8b61f0da02e77065ac7e2322a13df186a343a62f853d8c28515ad83d"
+      },
+      "notes": {
+        "kind_of_made_thing": "The owner's word of 2026-11-29: \"musical instruments are not toys\". It was 'Toys', played with by 'Make music with it'."
       }
     },
     "triangle": {
@@ -30435,24 +30388,21 @@
       "status": "in the game",
       "fields": {
         "kind_of_thing": "made_by_people",
-        "kind_of_made_thing": "toy",
-        "how_we_play_with_it": "music",
+        "kind_of_made_thing": "instrument",
         "how_it_makes_sound": "hit_or_strike"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-11",
       "notes": {
-        "how_we_play_with_it": "The pages point to 'Build or make with it'. Two checks, sorting it as a parent would, both put it in 'Make music with it'."
+        "kind_of_made_thing": "The owner's word of 2026-11-29: \"musical instruments are not toys\". It was 'Toys', played with by 'Make music with it'."
       },
       "worked_out": {
         "circles": [
           "seed",
           "made_by_people",
-          "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/hit_or_strike"
+          "made_by_people/instrument"
         ],
         "boards": [
           {
@@ -30464,19 +30414,7 @@
           {
             "circle": "made_by_people",
             "sorted_by": "kind_of_made_thing",
-            "group": "toy",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy",
-            "sorted_by": "how_we_play_with_it",
-            "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "hit_or_strike",
+            "group": "instrument",
             "open_now": true
           }
         ]
@@ -30543,21 +30481,18 @@
       "status": "in the game",
       "fields": {
         "kind_of_thing": "made_by_people",
-        "kind_of_made_thing": "toy",
-        "how_we_play_with_it": "music",
+        "kind_of_made_thing": "instrument",
         "how_it_makes_sound": "hit_or_strike"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-11",
       "worked_out": {
         "circles": [
           "seed",
           "made_by_people",
-          "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/hit_or_strike"
+          "made_by_people/instrument"
         ],
         "boards": [
           {
@@ -30569,19 +30504,7 @@
           {
             "circle": "made_by_people",
             "sorted_by": "kind_of_made_thing",
-            "group": "toy",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy",
-            "sorted_by": "how_we_play_with_it",
-            "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "hit_or_strike",
+            "group": "instrument",
             "open_now": true
           }
         ]
@@ -30647,6 +30570,9 @@
         "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-24",
         "cached": "tools/voice/clips/cymbals.mp3",
         "clip_sha256": "61bd2da660aa9aac7a4b52923d0059b0e0de1aa802110f4534eed1001bc49a54"
+      },
+      "notes": {
+        "kind_of_made_thing": "The owner's word of 2026-11-29: \"musical instruments are not toys\". It was 'Toys', played with by 'Make music with it'."
       }
     },
     "recorder": {
@@ -30654,21 +30580,18 @@
       "status": "in the game",
       "fields": {
         "kind_of_thing": "made_by_people",
-        "kind_of_made_thing": "toy",
-        "how_we_play_with_it": "music",
+        "kind_of_made_thing": "instrument",
         "how_it_makes_sound": "blow_into"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-11",
       "worked_out": {
         "circles": [
           "seed",
           "made_by_people",
-          "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/blow_into"
+          "made_by_people/instrument"
         ],
         "boards": [
           {
@@ -30680,19 +30603,7 @@
           {
             "circle": "made_by_people",
             "sorted_by": "kind_of_made_thing",
-            "group": "toy",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy",
-            "sorted_by": "how_we_play_with_it",
-            "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "blow_into",
+            "group": "instrument",
             "open_now": true
           }
         ]
@@ -30760,6 +30671,9 @@
         "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-24",
         "cached": "tools/voice/clips/recorder.mp3",
         "clip_sha256": "988f02475bd4b6c96e440882a4b90d79a4ec85d7b720660274ce8f3ee7b8b663"
+      },
+      "notes": {
+        "kind_of_made_thing": "The owner's word of 2026-11-29: \"musical instruments are not toys\". It was 'Toys', played with by 'Make music with it'."
       }
     },
     "harmonica": {
@@ -30767,21 +30681,18 @@
       "status": "in the game",
       "fields": {
         "kind_of_thing": "made_by_people",
-        "kind_of_made_thing": "toy",
-        "how_we_play_with_it": "music",
+        "kind_of_made_thing": "instrument",
         "how_it_makes_sound": "blow_into"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-11",
       "worked_out": {
         "circles": [
           "seed",
           "made_by_people",
-          "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/blow_into"
+          "made_by_people/instrument"
         ],
         "boards": [
           {
@@ -30793,19 +30704,7 @@
           {
             "circle": "made_by_people",
             "sorted_by": "kind_of_made_thing",
-            "group": "toy",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy",
-            "sorted_by": "how_we_play_with_it",
-            "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "blow_into",
+            "group": "instrument",
             "open_now": true
           }
         ]
@@ -30873,6 +30772,9 @@
         "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-24",
         "cached": "tools/voice/clips/harmonica.mp3",
         "clip_sha256": "eaa84fdd16b6d1fb506bdfb1ba2627e95c426bc24099cb6122a5c146e80eeb43"
+      },
+      "notes": {
+        "kind_of_made_thing": "The owner's word of 2026-11-29: \"musical instruments are not toys\". It was 'Toys', played with by 'Make music with it'."
       }
     },
     "kazoo": {
@@ -30880,21 +30782,18 @@
       "status": "in the game",
       "fields": {
         "kind_of_thing": "made_by_people",
-        "kind_of_made_thing": "toy",
-        "how_we_play_with_it": "music",
+        "kind_of_made_thing": "instrument",
         "how_it_makes_sound": "blow_into"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-11",
       "worked_out": {
         "circles": [
           "seed",
           "made_by_people",
-          "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/blow_into"
+          "made_by_people/instrument"
         ],
         "boards": [
           {
@@ -30906,19 +30805,7 @@
           {
             "circle": "made_by_people",
             "sorted_by": "kind_of_made_thing",
-            "group": "toy",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy",
-            "sorted_by": "how_we_play_with_it",
-            "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "blow_into",
+            "group": "instrument",
             "open_now": true
           }
         ]
@@ -30977,6 +30864,9 @@
         "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-24",
         "cached": "tools/voice/clips/kazoo.mp3",
         "clip_sha256": "e4f83f103bbbc1b564284e6f3ba60866e4d5930d246febeae3be208121dffd72"
+      },
+      "notes": {
+        "kind_of_made_thing": "The owner's word of 2026-11-29: \"musical instruments are not toys\". It was 'Toys', played with by 'Make music with it'."
       }
     },
     "pan_pipes": {
@@ -30984,21 +30874,18 @@
       "status": "in the game",
       "fields": {
         "kind_of_thing": "made_by_people",
-        "kind_of_made_thing": "toy",
-        "how_we_play_with_it": "music",
+        "kind_of_made_thing": "instrument",
         "how_it_makes_sound": "blow_into"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-11",
       "worked_out": {
         "circles": [
           "seed",
           "made_by_people",
-          "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/blow_into"
+          "made_by_people/instrument"
         ],
         "boards": [
           {
@@ -31010,19 +30897,7 @@
           {
             "circle": "made_by_people",
             "sorted_by": "kind_of_made_thing",
-            "group": "toy",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy",
-            "sorted_by": "how_we_play_with_it",
-            "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "blow_into",
+            "group": "instrument",
             "open_now": true
           }
         ]
@@ -31080,6 +30955,9 @@
         "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-24",
         "cached": "tools/voice/clips/pan_pipes.mp3",
         "clip_sha256": "e7b13bef7cbb96bb088bbc2f26765dcdb6c8d16a221b760be2d29a4083ba192e"
+      },
+      "notes": {
+        "kind_of_made_thing": "The owner's word of 2026-11-29: \"musical instruments are not toys\". It was 'Toys', played with by 'Make music with it'."
       }
     },
     "toy_accordion": {
@@ -31092,7 +30970,7 @@
         "how_it_makes_sound": "press_keys"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-11",
       "worked_out": {
@@ -31100,8 +30978,7 @@
           "seed",
           "made_by_people",
           "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/press_keys"
+          "made_by_people/toy/music"
         ],
         "boards": [
           {
@@ -31120,12 +30997,6 @@
             "circle": "made_by_people/toy",
             "sorted_by": "how_we_play_with_it",
             "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "press_keys",
             "open_now": true
           }
         ]
@@ -31183,7 +31054,7 @@
         "how_it_makes_sound": "press_keys"
       },
       "familiar": 0.75,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-11",
       "worked_out": {
@@ -31191,8 +31062,7 @@
           "seed",
           "made_by_people",
           "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/press_keys"
+          "made_by_people/toy/music"
         ],
         "boards": [
           {
@@ -31211,12 +31081,6 @@
             "circle": "made_by_people/toy",
             "sorted_by": "how_we_play_with_it",
             "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "press_keys",
             "open_now": true
           }
         ]
@@ -31269,21 +31133,18 @@
       "status": "in the game",
       "fields": {
         "kind_of_thing": "made_by_people",
-        "kind_of_made_thing": "toy",
-        "how_we_play_with_it": "music",
+        "kind_of_made_thing": "instrument",
         "how_it_makes_sound": "pluck_strings"
       },
       "familiar": 0.9,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-11",
       "worked_out": {
         "circles": [
           "seed",
           "made_by_people",
-          "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/pluck_strings"
+          "made_by_people/instrument"
         ],
         "boards": [
           {
@@ -31295,19 +31156,7 @@
           {
             "circle": "made_by_people",
             "sorted_by": "kind_of_made_thing",
-            "group": "toy",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy",
-            "sorted_by": "how_we_play_with_it",
-            "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "pluck_strings",
+            "group": "instrument",
             "open_now": true
           }
         ]
@@ -31373,6 +31222,9 @@
         "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-24",
         "cached": "tools/voice/clips/harp.mp3",
         "clip_sha256": "b7d70d85c3724437db7968752205196f1e705504840c3156855883a74057ec43"
+      },
+      "notes": {
+        "kind_of_made_thing": "The owner's word of 2026-11-29: \"musical instruments are not toys\". It was 'Toys', played with by 'Make music with it'."
       }
     },
     "banjo": {
@@ -31380,21 +31232,18 @@
       "status": "in the game",
       "fields": {
         "kind_of_thing": "made_by_people",
-        "kind_of_made_thing": "toy",
-        "how_we_play_with_it": "music",
+        "kind_of_made_thing": "instrument",
         "how_it_makes_sound": "pluck_strings"
       },
       "familiar": 0.8,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-11",
       "worked_out": {
         "circles": [
           "seed",
           "made_by_people",
-          "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/pluck_strings"
+          "made_by_people/instrument"
         ],
         "boards": [
           {
@@ -31406,19 +31255,7 @@
           {
             "circle": "made_by_people",
             "sorted_by": "kind_of_made_thing",
-            "group": "toy",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy",
-            "sorted_by": "how_we_play_with_it",
-            "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "pluck_strings",
+            "group": "instrument",
             "open_now": true
           }
         ]
@@ -31486,6 +31323,9 @@
         "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-24",
         "cached": "tools/voice/clips/banjo.mp3",
         "clip_sha256": "004e9529a3b08eaa14587f9eca8668f129318b94bcef374d18c2b2e46510f538"
+      },
+      "notes": {
+        "kind_of_made_thing": "The owner's word of 2026-11-29: \"musical instruments are not toys\". It was 'Toys', played with by 'Make music with it'."
       }
     },
     "ukulele": {
@@ -31493,21 +31333,18 @@
       "status": "in the game",
       "fields": {
         "kind_of_thing": "made_by_people",
-        "kind_of_made_thing": "toy",
-        "how_we_play_with_it": "music",
+        "kind_of_made_thing": "instrument",
         "how_it_makes_sound": "pluck_strings"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-11",
       "worked_out": {
         "circles": [
           "seed",
           "made_by_people",
-          "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/pluck_strings"
+          "made_by_people/instrument"
         ],
         "boards": [
           {
@@ -31519,19 +31356,7 @@
           {
             "circle": "made_by_people",
             "sorted_by": "kind_of_made_thing",
-            "group": "toy",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy",
-            "sorted_by": "how_we_play_with_it",
-            "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "pluck_strings",
+            "group": "instrument",
             "open_now": true
           }
         ]
@@ -31599,6 +31424,9 @@
         "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-24",
         "cached": "tools/voice/clips/ukulele.mp3",
         "clip_sha256": "f5e303d6e103cb30a2d6f367a8f32a4a1c0def29dd8717ca4b608dcee7c95f26"
+      },
+      "notes": {
+        "kind_of_made_thing": "The owner's word of 2026-11-29: \"musical instruments are not toys\". It was 'Toys', played with by 'Make music with it'."
       }
     },
     "lute": {
@@ -31606,21 +31434,18 @@
       "status": "in the game",
       "fields": {
         "kind_of_thing": "made_by_people",
-        "kind_of_made_thing": "toy",
-        "how_we_play_with_it": "music",
+        "kind_of_made_thing": "instrument",
         "how_it_makes_sound": "pluck_strings"
       },
       "familiar": 0.5,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-11",
       "worked_out": {
         "circles": [
           "seed",
           "made_by_people",
-          "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/pluck_strings"
+          "made_by_people/instrument"
         ],
         "boards": [
           {
@@ -31632,19 +31457,7 @@
           {
             "circle": "made_by_people",
             "sorted_by": "kind_of_made_thing",
-            "group": "toy",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy",
-            "sorted_by": "how_we_play_with_it",
-            "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "pluck_strings",
+            "group": "instrument",
             "open_now": true
           }
         ]
@@ -31712,6 +31525,9 @@
         "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-24",
         "cached": "tools/voice/clips/lute.mp3",
         "clip_sha256": "bb217db8890c3712cbc4c07a8f5631baf1c081a63302cee024f662fb25da6534"
+      },
+      "notes": {
+        "kind_of_made_thing": "The owner's word of 2026-11-29: \"musical instruments are not toys\". It was 'Toys', played with by 'Make music with it'."
       }
     },
     "whistle": {
@@ -31733,8 +31549,7 @@
           "seed",
           "made_by_people",
           "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/blow_into"
+          "made_by_people/toy/music"
         ]
       },
       "sources": {
@@ -31788,8 +31603,7 @@
       "held_from": "job:2026-11-24-11",
       "fields": {
         "kind_of_thing": "made_by_people",
-        "kind_of_made_thing": "toy",
-        "how_we_play_with_it": "music",
+        "kind_of_made_thing": "instrument",
         "how_it_makes_sound": "blow_into"
       },
       "familiar": 0.95,
@@ -31797,9 +31611,7 @@
         "would_join": [
           "seed",
           "made_by_people",
-          "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/blow_into"
+          "made_by_people/instrument"
         ]
       },
       "sources": {
@@ -31842,6 +31654,9 @@
         "checked_by_ear": false,
         "clip": null,
         "cached": "tools/voice/clips/trumpet.mp3"
+      },
+      "notes": {
+        "kind_of_made_thing": "The owner's word of 2026-11-29: \"musical instruments are not toys\". It was 'Toys', played with by 'Make music with it'."
       }
     },
     "organ": {
@@ -31853,8 +31668,7 @@
       "held_from": "job:2026-11-24-12",
       "fields": {
         "kind_of_thing": "made_by_people",
-        "kind_of_made_thing": "toy",
-        "how_we_play_with_it": "music",
+        "kind_of_made_thing": "instrument",
         "how_it_makes_sound": "press_keys"
       },
       "familiar": 0.8,
@@ -31903,10 +31717,11 @@
         "would_join": [
           "seed",
           "made_by_people",
-          "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/press_keys"
+          "made_by_people/instrument"
         ]
+      },
+      "notes": {
+        "kind_of_made_thing": "The owner's word of 2026-11-29: \"musical instruments are not toys\". It was 'Toys', played with by 'Make music with it'."
       }
     },
     "keyboard": {
@@ -31928,8 +31743,7 @@
           "seed",
           "made_by_people",
           "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/press_keys"
+          "made_by_people/toy/music"
         ]
       },
       "sources": {
@@ -31984,7 +31798,7 @@
         "how_it_makes_sound": "press_keys"
       },
       "familiar": 0.6,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-12",
       "worked_out": {
@@ -31992,8 +31806,7 @@
           "seed",
           "made_by_people",
           "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/press_keys"
+          "made_by_people/toy/music"
         ],
         "boards": [
           {
@@ -32012,12 +31825,6 @@
             "circle": "made_by_people/toy",
             "sorted_by": "how_we_play_with_it",
             "group": "music",
-            "open_now": true
-          },
-          {
-            "circle": "made_by_people/toy/music",
-            "sorted_by": "how_it_makes_sound",
-            "group": "press_keys",
             "open_now": true
           }
         ]
@@ -32111,8 +31918,7 @@
           "seed",
           "made_by_people",
           "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/press_keys"
+          "made_by_people/toy/music"
         ]
       }
     },
@@ -32125,8 +31931,7 @@
       "held_from": "job:2026-11-24-11",
       "fields": {
         "kind_of_thing": "made_by_people",
-        "kind_of_made_thing": "toy",
-        "how_we_play_with_it": "music",
+        "kind_of_made_thing": "instrument",
         "how_it_makes_sound": "pluck_strings"
       },
       "familiar": 0.95,
@@ -32134,9 +31939,7 @@
         "would_join": [
           "seed",
           "made_by_people",
-          "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/pluck_strings"
+          "made_by_people/instrument"
         ]
       },
       "sources": {
@@ -32179,6 +31982,9 @@
         "checked_by_ear": false,
         "clip": null,
         "cached": "tools/voice/clips/violin.mp3"
+      },
+      "notes": {
+        "kind_of_made_thing": "The owner's word of 2026-11-29: \"musical instruments are not toys\". It was 'Toys', played with by 'Make music with it'."
       }
     },
     "sitar": {
@@ -32190,8 +31996,7 @@
       "held_from": "job:2026-11-24-11",
       "fields": {
         "kind_of_thing": "made_by_people",
-        "kind_of_made_thing": "toy",
-        "how_we_play_with_it": "music",
+        "kind_of_made_thing": "instrument",
         "how_it_makes_sound": "pluck_strings"
       },
       "familiar": 0.6,
@@ -32199,9 +32004,7 @@
         "would_join": [
           "seed",
           "made_by_people",
-          "made_by_people/toy",
-          "made_by_people/toy/music",
-          "made_by_people/toy/music/pluck_strings"
+          "made_by_people/instrument"
         ]
       },
       "sources": {
@@ -32244,6 +32047,9 @@
         "checked_by_ear": false,
         "clip": null,
         "cached": "tools/voice/clips/sitar.mp3"
+      },
+      "notes": {
+        "kind_of_made_thing": "The owner's word of 2026-11-29: \"musical instruments are not toys\". It was 'Toys', played with by 'Make music with it'."
       }
     },
     "scorpion": {
@@ -32256,7 +32062,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.85,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-23",
       "worked_out": {
@@ -32351,7 +32157,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.7,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-23",
       "worked_out": {
@@ -32446,7 +32252,7 @@
         "pet_farm_or_wild": "wild_land"
       },
       "familiar": 0.6,
-      "reviewed": 13,
+      "reviewed": 14,
       "source": "job:grounded+checked",
       "drafted_in": "2026-11-24-23",
       "worked_out": {
@@ -32659,6 +32465,12 @@
       },
       "notes": {
         "general": "'Which part of the plant do we eat?': Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'The leaves' wrong and gave 'does not apply'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+      },
+      "voice": {
+        "say": "Banyan tree",
+        "checked_by_ear": false,
+        "cached": "tools/voice/clips/banyan_tree.mp3",
+        "clip": null
       }
     },
     "peepal_tree": {
@@ -32683,6 +32495,12 @@
       },
       "notes": {
         "general": "'Which part of the plant do we eat?': Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'The leaves' wrong and gave 'does not apply'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+      },
+      "voice": {
+        "say": "Peepal tree",
+        "checked_by_ear": false,
+        "cached": "tools/voice/clips/peepal_tree.mp3",
+        "clip": null
       }
     },
     "gulmohar_tree": {
@@ -32707,6 +32525,12 @@
       },
       "notes": {
         "general": "'Which part of the plant do we eat?': Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'The leaves' wrong and gave 'does not apply'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+      },
+      "voice": {
+        "say": "Gulmohar tree",
+        "checked_by_ear": false,
+        "cached": "tools/voice/clips/gulmohar_tree.mp3",
+        "clip": null
       }
     },
     "ashoka_tree": {
@@ -32731,6 +32555,12 @@
       },
       "notes": {
         "general": "'Which part of the plant do we eat?': Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'The leaves' wrong and gave 'does not apply'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+      },
+      "voice": {
+        "say": "Ashoka tree",
+        "checked_by_ear": false,
+        "cached": "tools/voice/clips/ashoka_tree.mp3",
+        "clip": null
       }
     },
     "teak_tree": {
@@ -32756,6 +32586,12 @@
       },
       "notes": {
         "general": "'Which part of the plant do we eat?': Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'The leaves' wrong and gave 'does not apply'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+      },
+      "voice": {
+        "say": "Teak tree",
+        "checked_by_ear": false,
+        "cached": "tools/voice/clips/teak_tree.mp3",
+        "clip": null
       }
     },
     "silk_cotton_tree": {
@@ -32780,6 +32616,12 @@
       },
       "notes": {
         "general": "'Which part of the plant do we eat?': Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'The leaves' wrong and gave 'does not apply'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+      },
+      "voice": {
+        "say": "Silk cotton tree",
+        "checked_by_ear": false,
+        "cached": "tools/voice/clips/silk_cotton_tree.mp3",
+        "clip": null
       }
     },
     "marigold_plant": {
@@ -32804,6 +32646,12 @@
       },
       "notes": {
         "general": "'Which part of the plant do we eat?': Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'The leaves' wrong and gave 'does not apply'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+      },
+      "voice": {
+        "say": "Marigold plant",
+        "checked_by_ear": false,
+        "cached": "tools/voice/clips/marigold_plant.mp3",
+        "clip": null
       }
     },
     "jasmine_plant": {
@@ -32826,6 +32674,12 @@
           "plant",
           "plant/flower"
         ]
+      },
+      "voice": {
+        "say": "Jasmine plant",
+        "checked_by_ear": false,
+        "cached": "tools/voice/clips/jasmine_plant.mp3",
+        "clip": null
       }
     },
     "hibiscus_plant": {
@@ -32850,6 +32704,12 @@
       },
       "notes": {
         "general": "'Which part of the plant do we eat?': Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'The leaves' wrong and gave 'does not apply'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+      },
+      "voice": {
+        "say": "Hibiscus plant",
+        "checked_by_ear": false,
+        "cached": "tools/voice/clips/hibiscus_plant.mp3",
+        "clip": null
       }
     },
     "bougainvillea_plant": {
@@ -32874,6 +32734,12 @@
       },
       "notes": {
         "general": "'Which part of the plant do we eat?': Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'The leaves' wrong and gave 'does not apply'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+      },
+      "voice": {
+        "say": "Bougainvillea plant",
+        "checked_by_ear": false,
+        "cached": "tools/voice/clips/bougainvillea_plant.mp3",
+        "clip": null
       }
     },
     "dahlia_plant": {
@@ -32898,6 +32764,12 @@
       },
       "notes": {
         "general": "'Which part of the plant do we eat?': Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'The leaves' wrong and gave 'does not apply'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+      },
+      "voice": {
+        "say": "Dahlia plant",
+        "checked_by_ear": false,
+        "cached": "tools/voice/clips/dahlia_plant.mp3",
+        "clip": null
       }
     },
     "lemon_grass": {
@@ -32920,6 +32792,12 @@
           "plant",
           "plant/grass_grain"
         ]
+      },
+      "voice": {
+        "say": "Lemon grass",
+        "checked_by_ear": false,
+        "cached": "tools/voice/clips/lemon_grass.mp3",
+        "clip": null
       }
     },
     "reed": {
@@ -32944,6 +32822,12 @@
       },
       "notes": {
         "general": "'Which part of the plant do we eat?': Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'The leaves' wrong and gave 'does not apply'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+      },
+      "voice": {
+        "say": "Reed",
+        "checked_by_ear": false,
+        "cached": "tools/voice/clips/reed.mp3",
+        "clip": null
       }
     },
     "khus_grass": {
@@ -32968,6 +32852,12 @@
       },
       "notes": {
         "part_we_eat": "Fixed on 29 Nov 2026: both checkers of the text simulation (OpenAI gpt-4.1 and DeepSeek v4 pro) found 'The leaves' wrong and gave 'What grows under the ground'; the owner said to fix the facts both agree on. (tools/sim, round 0)"
+      },
+      "voice": {
+        "say": "Khus grass",
+        "checked_by_ear": false,
+        "cached": "tools/voice/clips/khus_grass.mp3",
+        "clip": null
       }
     }
   },
@@ -32991,7 +32881,6 @@
       "made_by_people",
       "made_by_people/vehicle",
       "made_by_people/toy",
-      "made_by_people/toy/music",
       "made_by_people/household",
       "made_by_people/building"
     ],
@@ -34006,8 +33895,8 @@
           },
           "toy": {
             "label": "Toys",
-            "things": 36,
-            "with_picture": 36
+            "things": 25,
+            "with_picture": 25
           },
           "household": {
             "label": "Things in the house",
@@ -34023,6 +33912,11 @@
             "label": "Buildings",
             "things": 21,
             "with_picture": 21
+          },
+          "instrument": {
+            "label": "Musical instruments",
+            "things": 11,
+            "with_picture": 11
           }
         },
         "open_by_its_things": true,
@@ -34102,7 +33996,7 @@
       },
       "made_by_people/toy": {
         "label": "Toys",
-        "things": 36,
+        "things": 25,
         "steps_from_seed": 2,
         "sorted_by": "how_we_play_with_it",
         "groups": {
@@ -34133,8 +34027,8 @@
           },
           "music": {
             "label": "Make music with it",
-            "things": 19,
-            "with_picture": 19
+            "things": 8,
+            "with_picture": 8
           }
         },
         "open_by_its_things": true,
@@ -34213,19 +34107,19 @@
       },
       "made_by_people/toy/music": {
         "label": "Make music with it",
-        "things": 19,
+        "things": 8,
         "steps_from_seed": 3,
         "sorted_by": "how_it_makes_sound",
         "groups": {
           "hit_or_strike": {
             "label": "Hit it to make sound",
-            "things": 5,
-            "with_picture": 5
+            "things": 2,
+            "with_picture": 2
           },
           "blow_into": {
             "label": "Blow into it",
-            "things": 5,
-            "with_picture": 5
+            "things": 1,
+            "with_picture": 1
           },
           "press_keys": {
             "label": "Press keys to play",
@@ -34234,82 +34128,28 @@
           },
           "pluck_strings": {
             "label": "Pluck or strum strings",
-            "things": 5,
-            "with_picture": 5
+            "things": 1,
+            "with_picture": 1
           }
         },
-        "open_by_its_things": true,
-        "can_open_now": true,
-        "needs": []
-      },
-      "made_by_people/toy/music/hit_or_strike": {
-        "label": "Hit it to make sound",
-        "things": 5,
-        "steps_from_seed": 4,
-        "open_by_its_things": false,
-        "can_open_now": false,
-        "needs": [
-          "a field to sort it by: no field in the dictionary splits it four ways, and about 11 more things"
-        ]
-      },
-      "made_by_people/toy/music/blow_into": {
-        "label": "Blow into it",
-        "things": 5,
-        "steps_from_seed": 4,
         "could_be_filled_by": [
           {
             "name": "Whistle",
-            "status": "held by the rules"
-          },
-          {
-            "name": "Trumpet",
-            "status": "held by the rules"
-          }
-        ],
-        "open_by_its_things": false,
-        "can_open_now": false,
-        "needs": [
-          "a field to sort it by: no field in the dictionary splits it four ways, and about 11 more things"
-        ]
-      },
-      "made_by_people/toy/music/press_keys": {
-        "label": "Press keys to play",
-        "things": 4,
-        "steps_from_seed": 4,
-        "could_be_filled_by": [
-          {
-            "name": "Organ",
-            "status": "held by the rules"
+            "status": "held by the rules",
+            "group": "blow_into"
           },
           {
             "name": "Toy concertina",
-            "status": "held by the rules"
+            "status": "held by the rules",
+            "group": "press_keys"
           }
         ],
         "open_by_its_things": false,
         "can_open_now": false,
         "needs": [
-          "a field to sort it by: no field in the dictionary splits it four ways, and about 12 more things"
-        ]
-      },
-      "made_by_people/toy/music/pluck_strings": {
-        "label": "Pluck or strum strings",
-        "things": 5,
-        "steps_from_seed": 4,
-        "could_be_filled_by": [
-          {
-            "name": "Violin",
-            "status": "held by the rules"
-          },
-          {
-            "name": "Sitar",
-            "status": "held by the rules"
-          }
-        ],
-        "open_by_its_things": false,
-        "can_open_now": false,
-        "needs": [
-          "a field to sort it by: no field in the dictionary splits it four ways, and about 11 more things"
+          "2 more thing(s) in 'Hit it to make sound'",
+          "3 more thing(s) in 'Blow into it'",
+          "3 more thing(s) in 'Pluck or strum strings'"
         ]
       },
       "made_by_people/household": {
@@ -34530,6 +34370,57 @@
         "needs": [
           "a field to sort it by: no field in the dictionary splits it four ways, and about 12 more things"
         ]
+      },
+      "made_by_people/instrument": {
+        "label": "Musical instruments",
+        "things": 11,
+        "steps_from_seed": 2,
+        "sorted_by": "how_it_makes_sound",
+        "groups": {
+          "hit_or_strike": {
+            "label": "Hit it to make sound",
+            "things": 3,
+            "with_picture": 3
+          },
+          "blow_into": {
+            "label": "Blow into it",
+            "things": 4,
+            "with_picture": 4
+          },
+          "pluck_strings": {
+            "label": "Pluck or strum strings",
+            "things": 4,
+            "with_picture": 4
+          }
+        },
+        "could_be_filled_by": [
+          {
+            "name": "Trumpet",
+            "status": "held by the rules",
+            "group": "blow_into"
+          },
+          {
+            "name": "Organ",
+            "status": "held by the rules",
+            "group": "press_keys"
+          },
+          {
+            "name": "Violin",
+            "status": "held by the rules",
+            "group": "pluck_strings"
+          },
+          {
+            "name": "Sitar",
+            "status": "held by the rules",
+            "group": "pluck_strings"
+          }
+        ],
+        "open_by_its_things": false,
+        "can_open_now": false,
+        "needs": [
+          "1 more thing(s) in 'Hit it to make sound'",
+          "4 more thing(s) in 'Press keys to play'"
+        ]
       }
     }
   },
@@ -34538,7 +34429,7 @@
     "from": "things.json, the review queue, the owner's lists, the tile records, the pronunciation list and the research results"
   },
   "last_change": {
-    "by": "restore the owner's decisions (29 Nov 2026)",
+    "by": "record_names.py",
     "on": "2026-11-29"
   },
   "groups": {
@@ -34593,7 +34484,7 @@
       "clues_from": "the dictionary"
     },
     "part_we_eat=leaves": {
-      "written_for": "b2bc8c985be8",
+      "written_for": "39576db8435e",
       "field": "part_we_eat",
       "value": "leaves",
       "label": "The leaves",
@@ -34637,7 +34528,7 @@
       "written_on": "2026-11-24",
       "checks": "no thing of the group is named in a clue; the quoted sentence is in the saved page; a second reading agreed",
       "clues_from": "the dictionary",
-      "checked_again_on": "2026-11-24"
+      "checked_again_on": "2026-11-29"
     },
     "where_it_travels=rails": {
       "written_for": "44510f12734b",
@@ -35750,7 +35641,7 @@
       "clues_from": "the dictionary"
     },
     "kind_of_made_thing=vehicle": {
-      "written_for": "99b1066293bd",
+      "written_for": "90233ffa584e",
       "field": "kind_of_made_thing",
       "value": "vehicle",
       "label": "Vehicles",
@@ -35793,10 +35684,11 @@
       "written_by": "deepseek-flash",
       "written_on": "2026-11-24",
       "checks": "no thing of the group is named in a clue; the quoted sentence is in the saved page; a second reading agreed",
-      "clues_from": "the dictionary"
+      "clues_from": "the dictionary",
+      "checked_again_on": "2026-11-29"
     },
     "kind_of_made_thing=toy": {
-      "written_for": "15cd5bd53d9f",
+      "written_for": "b7c9be17cb53",
       "field": "kind_of_made_thing",
       "value": "toy",
       "label": "Toys",
@@ -35843,10 +35735,11 @@
         "on": "2026-11-24",
         "why": "clue 2 would fit a thing of another group as well"
       },
-      "clues_from": "the dictionary"
+      "clues_from": "the dictionary",
+      "checked_again_on": "2026-11-29"
     },
     "kind_of_made_thing=household": {
-      "written_for": "d9f018cbc48f",
+      "written_for": "597e30d1c5fd",
       "field": "kind_of_made_thing",
       "value": "household",
       "label": "Things in the house",
@@ -35875,24 +35768,24 @@
         }
       ],
       "explanation": {
-        "text": "These all belong inside a house, and we use them every day to live and keep things clean. A sponge is full of tiny holes, and when you rub it on something dirty, the dirt comes off.",
-        "together": "These all belong inside a house, and we use them every day to live and keep things clean.",
-        "fact": "A sponge is full of tiny holes, and when you rub it on something dirty, the dirt comes off.",
+        "text": "These are the things you find inside a home. You use them every day, and they stay in one place to help you live there. A sponge is full of little holes, and when you rub it on something dirty, the dirt comes off.",
+        "together": "These are the things you find inside a home. You use them every day, and they stay in one place to help you live there.",
+        "fact": "A sponge is full of little holes, and when you rub it on something dirty, the dirt comes off.",
         "quote": "The sponge is made of a special material, with many holes.",
         "source": "sponge:wikipedia_simple",
         "source_url": "https://simple.wikipedia.org/wiki/Sponge_(tool)",
         "cached": "tools/voice/clips/groups/kind_of_made_thing__household__explanation.mp3",
         "clip": "Assets/audio/groups/kind_of_made_thing__household__explanation.mp3",
-        "clip_sha256": "faf5b7b288b9de427ea3598d43ad3b286c85a3356f450c5e09fcd40a376e517e",
-        "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-24"
+        "clip_sha256": "702b5dc47e13848352025756f1f67f05443ae336acc603e29b8c72189281205b",
+        "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-29"
       },
       "written_by": "deepseek-flash",
-      "written_on": "2026-11-24",
+      "written_on": "2026-11-29",
       "checks": "no thing of the group is named in a clue; the quoted sentence is in the saved page; a second reading agreed",
       "clues_from": "the dictionary"
     },
     "kind_of_made_thing=tool": {
-      "written_for": "6a0fe6a4de94",
+      "written_for": "2b553c732376",
       "field": "kind_of_made_thing",
       "value": "tool",
       "label": "Tools",
@@ -35935,10 +35828,11 @@
       "written_by": "deepseek-flash",
       "written_on": "2026-11-24",
       "checks": "no thing of the group is named in a clue; the quoted sentence is in the saved page; a second reading agreed",
-      "clues_from": "the dictionary"
+      "clues_from": "the dictionary",
+      "checked_again_on": "2026-11-29"
     },
     "kind_of_made_thing=building": {
-      "written_for": "484be0eb630f",
+      "written_for": "2a1b17493608",
       "field": "kind_of_made_thing",
       "value": "building",
       "label": "Buildings",
@@ -35985,10 +35879,11 @@
         "on": "2026-11-24",
         "why": "clue 1 is not true of every thing in the group; clue 2 is not true of every thing in the group; clue 2 would fit a thing of another group as well; clue 3 is not true of every thing in the group; clue 3 would fit a thing of another group as well; the clues do not grow more helpful one after another"
       },
-      "clues_from": "the dictionary"
+      "clues_from": "the dictionary",
+      "checked_again_on": "2026-11-29"
     },
     "part_we_eat=fruit": {
-      "written_for": "efbf9b89ef67",
+      "written_for": "bc624b06bc39",
       "field": "part_we_eat",
       "value": "fruit",
       "label": "The fruit",
@@ -36036,10 +35931,11 @@
         "on": "2026-11-24",
         "why": "it no longer says truly why these belong together",
         "was": "We eat these soft, ripe parts that grow from flowers. They hold the seeds inside them. A pumpkin is a fruit, and it can be orange, red, blue, or white."
-      }
+      },
+      "checked_again_on": "2026-11-29"
     },
     "part_we_eat=under_the_ground": {
-      "written_for": "5e8ba81e229c",
+      "written_for": "9b03a9123cd1",
       "field": "part_we_eat",
       "value": "under_the_ground",
       "label": "What grows under the ground",
@@ -36083,7 +35979,7 @@
       "written_on": "2026-11-24",
       "checks": "no thing of the group is named in a clue; the quoted sentence is in the saved page; a second reading agreed",
       "clues_from": "the dictionary",
-      "checked_again_on": "2026-11-24"
+      "checked_again_on": "2026-11-29"
     },
     "part_we_eat=seeds_or_pods": {
       "field": "part_we_eat",
@@ -36128,8 +36024,8 @@
       "written_by": "deepseek-flash",
       "written_on": "2026-11-24",
       "checks": "no thing of the group is named in a clue; the quoted sentence is in the saved page; a second reading agreed",
-      "written_for": "1497fddcedf4",
-      "checked_again_on": "2026-11-24",
+      "written_for": "50450ba94c7a",
+      "checked_again_on": "2026-11-29",
       "clues_from": "the dictionary"
     },
     "where_it_travels=road": {
@@ -36551,7 +36447,7 @@
       "clues_from": "the dictionary"
     },
     "pet_farm_or_wild=pet": {
-      "written_for": "8a07020a4167",
+      "written_for": "bb8121fea627",
       "field": "pet_farm_or_wild",
       "value": "pet",
       "label": "Pets at home",
@@ -36594,11 +36490,11 @@
       "written_by": "deepseek-flash",
       "written_on": "2026-11-24",
       "checks": "no thing of the group is named in a clue; the quoted sentence is in the saved page; a second reading agreed",
-      "checked_again_on": "2026-11-24",
+      "checked_again_on": "2026-11-29",
       "clues_from": "the dictionary"
     },
     "pet_farm_or_wild=farm": {
-      "written_for": "f950d75ddfd6",
+      "written_for": "0f86b5ef5a58",
       "field": "pet_farm_or_wild",
       "value": "farm",
       "label": "Farm animals",
@@ -36641,10 +36537,11 @@
       "written_by": "deepseek-flash",
       "written_on": "2026-11-24",
       "checks": "no thing of the group is named in a clue; the quoted sentence is in the saved page; a second reading agreed",
-      "clues_from": "the dictionary"
+      "clues_from": "the dictionary",
+      "checked_again_on": "2026-11-29"
     },
     "pet_farm_or_wild=wild_land": {
-      "written_for": "88f6ec33547a",
+      "written_for": "3ec367d8bcaf",
       "field": "pet_farm_or_wild",
       "value": "wild_land",
       "label": "Wild animals on land",
@@ -36673,20 +36570,19 @@
         }
       ],
       "explanation": {
-        "text": "Nobody owns these animals, and nobody feeds them. They find their own food, and they live on land. An elephant is the biggest animal that lives on land.",
-        "together": "Nobody owns these animals, and nobody feeds them. They find their own food, and they live on land.",
-        "fact": "An elephant is the biggest animal that lives on land.",
-        "quote": "Elephants are the largest living land animals.",
-        "source": "elephant:wikipedia_en",
-        "source_url": "https://en.wikipedia.org/wiki/Elephant",
-        "written_by": "the assistant, by hand, from the kind's own definition (the owner's word of 24 Nov 2026)",
+        "text": "These animals belong together because nobody owns them or feeds them. They live free on land and find their own food. A lion can live about 10 to 14 years out in the wild.",
+        "together": "These animals belong together because nobody owns them or feeds them. They live free on land and find their own food.",
+        "fact": "A lion can live about 10 to 14 years out in the wild.",
+        "quote": "Lions live for 10 to 14 years in the wild.",
+        "source": "lion:wikipedia_simple",
+        "source_url": "https://simple.wikipedia.org/wiki/Lion",
         "cached": "tools/voice/clips/groups/pet_farm_or_wild__wild_land__explanation.mp3",
         "clip": "Assets/audio/groups/pet_farm_or_wild__wild_land__explanation.mp3",
-        "clip_sha256": "41d96ca096607e633b23342901e0cfeb4bdc971a4bd3d7cbadcb025cc8cd6453",
-        "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-24"
+        "clip_sha256": "4ee9ea15d6ca4c0824baaabfe10230af9cbaaf759be7c13c8dd742681b73f6bc",
+        "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-29"
       },
       "written_by": "deepseek-flash",
-      "written_on": "2026-11-24",
+      "written_on": "2026-11-29",
       "checks": "no thing of the group is named in a clue; the quoted sentence is in the saved page; a second reading agreed",
       "clues_from": "the dictionary",
       "clues_set_aside": {
@@ -36706,7 +36602,7 @@
       }
     },
     "pet_farm_or_wild=wild_water": {
-      "written_for": "48674bf60ee6",
+      "written_for": "576a07ef6890",
       "field": "pet_farm_or_wild",
       "value": "wild_water",
       "label": "Wild animals in water",
@@ -36765,7 +36661,8 @@
         "by": "the assistant, by hand",
         "why": "it says they all live in water; the seagull, the pelican and the crane live beside it",
         "was": "These animals all live in water — in rivers, seas or the sea. That is why they go together in one group. A penguin uses its flippers to swim under the water, but it cannot fly in the air."
-      }
+      },
+      "checked_again_on": "2026-11-29"
     },
     "pet_farm_or_wild_of_bird=pet": {
       "written_for": "49f9cbe722bb",
@@ -37087,7 +36984,7 @@
       "clues_from": "the dictionary"
     },
     "how_we_play_with_it=build": {
-      "written_for": "29c289c027d0",
+      "written_for": "e38379fbd252",
       "field": "how_we_play_with_it",
       "value": "build",
       "label": "Build or make with it",
@@ -37116,28 +37013,29 @@
         }
       ],
       "explanation": {
-        "text": "These toys are for making things. You put the pieces together to build something. You can press the blocks together and they stick, so you can build big things.",
-        "together": "These toys are for making things. You put the pieces together to build something.",
-        "fact": "You can press the blocks together and they stick, so you can build big things.",
+        "text": "You use your hands to put the pieces one on top of another. When you finish, you have made a new shape or thing. You can press the blocks together, and they stay stuck to each other.",
+        "together": "You use your hands to put the pieces one on top of another. When you finish, you have made a new shape or thing.",
+        "fact": "You can press the blocks together, and they stay stuck to each other.",
         "quote": "The design allows the parts to be connected with compressive force and the blocks to be clamped with plastic pins.",
         "source": "building_blocks:wikipedia_en",
         "source_url": "https://en.wikipedia.org/wiki/Building_blocks_(toy)",
         "cached": "tools/voice/clips/groups/how_we_play_with_it__build__explanation.mp3",
         "clip": "Assets/audio/groups/how_we_play_with_it__build__explanation.mp3",
-        "clip_sha256": "052b1539288215bb9f8d54b5f240672cc72770fa4246c95eb772a302bf163f56",
-        "clip_from": "Kokoro, voice bf_emma, recorded 2026-10-07"
+        "clip_sha256": "a801f6db950887a8e43421c5e97a83b60cdeae8a2ca2db69cb707391984d42d2",
+        "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-29"
       },
       "written_by": "deepseek-flash",
-      "written_on": "2026-11-24",
+      "written_on": "2026-11-29",
       "checks": "no thing of the group is named in a clue; the quoted sentence is in the saved page; a second reading agreed",
-      "new_clues_refused": {
-        "on": "2026-11-24",
-        "why": "clue 1 is not true of every thing in the group; clue 2 is not true of every thing in the group; clue 3 is not true of every thing in the group"
-      },
-      "clues_from": "the dictionary"
+      "clues_from": "the dictionary",
+      "explanation_set_aside": {
+        "on": "2026-11-29",
+        "why": "it no longer says truly why these belong together",
+        "was": "These toys are for making things. You put the pieces together to build something. You can press the blocks together and they stick, so you can build big things."
+      }
     },
     "how_we_play_with_it=pretend": {
-      "written_for": "a021010fb6cb",
+      "written_for": "c9e2c88d5985",
       "field": "how_we_play_with_it",
       "value": "pretend",
       "label": "Cuddle it or play pretend",
@@ -37184,10 +37082,11 @@
         "on": "2026-11-24",
         "why": "clue 1 is not true of every thing in the group; clue 2 is not true of every thing in the group; clue 2 would fit a thing of another group as well; clue 3 is not true of every thing in the group; clue 3 would fit a thing of another group as well; the clues do not grow more helpful one after another"
       },
-      "clues_from": "the dictionary"
+      "clues_from": "the dictionary",
+      "checked_again_on": "2026-11-29"
     },
     "how_we_play_with_it=fly": {
-      "written_for": "5bd916686fc4",
+      "written_for": "98fc609759bb",
       "field": "how_we_play_with_it",
       "value": "fly",
       "label": "Fly it in the wind",
@@ -37230,10 +37129,11 @@
       "written_by": "deepseek-flash",
       "written_on": "2026-11-24",
       "checks": "no thing of the group is named in a clue; the quoted sentence is in the saved page; a second reading agreed",
-      "clues_from": "the dictionary"
+      "clues_from": "the dictionary",
+      "checked_again_on": "2026-11-29"
     },
     "how_we_play_with_it=music": {
-      "written_for": "dfef8d2aa4ab",
+      "written_for": "797b69b18992",
       "field": "how_we_play_with_it",
       "value": "music",
       "label": "Make music with it",
@@ -37261,22 +37161,19 @@
           "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-24"
         }
       ],
-      "explanation": {
-        "text": "All of these make music when you play them. You can shake, blow or tap them to hear a sound. A recorder is a tube you blow into, and it sounds a bit like a bird singing.",
-        "together": "All of these make music when you play them. You can shake, blow or tap them to hear a sound.",
-        "fact": "A recorder is a tube you blow into, and it sounds a bit like a bird singing.",
-        "quote": "The recorder was often used by musicians to sound like bird songs.",
-        "source": "recorder:wikipedia_simple",
-        "source_url": "https://simple.wikipedia.org/wiki/Recorder",
-        "cached": "tools/voice/clips/groups/how_we_play_with_it__music__explanation.mp3",
-        "clip": "Assets/audio/groups/how_we_play_with_it__music__explanation.mp3",
-        "clip_sha256": "ff012f8b6c5fc436d2c2fe22fae1fbd9130ba4195c91df843622f48f7156ba0d",
-        "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-24"
-      },
+      "explanation": null,
       "written_by": "deepseek-flash",
-      "written_on": "2026-11-24",
+      "written_on": "2026-11-29",
       "checks": "no thing of the group is named in a clue; the quoted sentence is in the saved page; a second reading agreed",
-      "clues_from": "the dictionary"
+      "held": [
+        "no explanation was kept: the explanation uses words too hard for a four-year-old, or its fact is dull"
+      ],
+      "clues_from": "the dictionary",
+      "explanation_set_aside": {
+        "on": "2026-11-29",
+        "why": "it no longer says truly why these belong together",
+        "was": "All of these make music when you play them. You can shake, blow or tap them to hear a sound. A recorder is a tube you blow into, and it sounds a bit like a bird singing."
+      }
     },
     "dinosaur_group=long_necked": {
       "field": "dinosaur_group",
@@ -37651,7 +37548,7 @@
       "field": "how_it_makes_sound",
       "value": "pluck_strings",
       "label": "Pluck or strum strings",
-      "question": "How does this toy make its sound?",
+      "question": "How does it make its sound?",
       "clues": [
         {
           "text": "Think about how your fingers touch the toy to start the sound.",
@@ -37676,21 +37573,22 @@
         }
       ],
       "explanation": {
-        "text": "You make music on all of these by pulling or sweeping your fingers over tight strings. A small one of these has just four strings to pull and play.",
-        "together": "You make music on all of these by pulling or sweeping your fingers over tight strings.",
-        "fact": "A small one of these has just four strings to pull and play.",
+        "text": "You start the sound with your fingers on tight lines. Your fingers pull or sweep the lines, and they are not keys or holes. A ukulele has four strings.",
+        "together": "You start the sound with your fingers on tight lines. Your fingers pull or sweep the lines, and they are not keys or holes.",
+        "fact": "A ukulele has four strings.",
         "quote": "The ukulele (pronounced /ˌjʉːkəˈlɛɪli/ from the Hawaiian ʻukulele, pronounced /ˈʔukuˈlɛlɛ/) is a musical instrument with four strings.",
         "source": "ukulele:wikipedia_simple",
         "source_url": "https://simple.wikipedia.org/wiki/Ukulele",
         "cached": "tools/voice/clips/groups/how_it_makes_sound__pluck_strings__explanation.mp3",
         "clip": "Assets/audio/groups/how_it_makes_sound__pluck_strings__explanation.mp3",
-        "clip_sha256": "3ccd7154dcd6c2002296c4a5e6b1783319ba4df07a000a3264f44c20eb05e1d5",
-        "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-24"
+        "clip_sha256": "64f678d240c0d5f2e41813a478c1bebda075e3d0efd67d09b25792a2d38ce91c",
+        "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-29"
       },
       "written_by": "deepseek-flash",
-      "written_on": "2026-11-24",
+      "written_on": "2026-11-29",
       "checks": "no thing of the group is named in a clue; the quoted sentence is in the saved page; a second reading agreed",
-      "clues_from": "the dictionary"
+      "clues_from": "the dictionary",
+      "held": []
     },
     "how_it_makes_sound=press_keys": {
       "written_for": "c93b4dc98435",
@@ -37737,6 +37635,51 @@
       "written_on": "2026-11-24",
       "checks": "no thing of the group is named in a clue; the quoted sentence is in the saved page; a second reading agreed",
       "clues_from": "the dictionary"
+    },
+    "kind_of_made_thing=instrument": {
+      "written_for": "f3fce5c7f495",
+      "field": "kind_of_made_thing",
+      "value": "instrument",
+      "label": "Musical instruments",
+      "question": "What do we use it for?",
+      "clues": [
+        {
+          "text": "Think of things that make sounds you can sing along to.",
+          "cached": "tools/voice/clips/groups/kind_of_made_thing__instrument__clue1.mp3",
+          "clip": "Assets/audio/groups/kind_of_made_thing__instrument__clue1.mp3",
+          "clip_sha256": "40b6ecdd3b98c7b00e33fa77ee942ac8144fdb6a1287068a260d07e8a4fdc837",
+          "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-29"
+        },
+        {
+          "text": "You can tap it, blow it, or pluck it to make music.",
+          "cached": "tools/voice/clips/groups/kind_of_made_thing__instrument__clue2.mp3",
+          "clip": "Assets/audio/groups/kind_of_made_thing__instrument__clue2.mp3",
+          "clip_sha256": "1dfa90ef8feb563fca7eaf90dd179570a83f27f877134d853231e8d38bca34fc",
+          "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-29"
+        },
+        {
+          "text": "People play these to make music for others to hear.",
+          "cached": "tools/voice/clips/groups/kind_of_made_thing__instrument__clue3.mp3",
+          "clip": "Assets/audio/groups/kind_of_made_thing__instrument__clue3.mp3",
+          "clip_sha256": "90775a9c99d8d389e695bbde0a29eecbef8f80c7252f4047149dd7aad63a19b9",
+          "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-29"
+        }
+      ],
+      "explanation": {
+        "text": "All of these make music. You can tap, blow, or pluck them to hear lovely sounds. A harmonica is small and you play it by blowing into holes in its side.",
+        "together": "All of these make music. You can tap, blow, or pluck them to hear lovely sounds.",
+        "fact": "A harmonica is small and you play it by blowing into holes in its side.",
+        "quote": "A harmonica is small musical instrument that is played with the mouth by blowing into holes in its side.",
+        "source": "harmonica:wikipedia_simple",
+        "source_url": "https://simple.wikipedia.org/wiki/Harmonica",
+        "cached": "tools/voice/clips/groups/kind_of_made_thing__instrument__explanation.mp3",
+        "clip": "Assets/audio/groups/kind_of_made_thing__instrument__explanation.mp3",
+        "clip_sha256": "7e4b8edfba2fed06aed23c55ebe0e13e629c1fe1f19f215b688f0084572e9f18",
+        "clip_from": "Kokoro, voice bf_emma, recorded 2026-11-29"
+      },
+      "written_by": "deepseek-flash",
+      "written_on": "2026-11-29",
+      "checks": "no thing of the group is named in a clue; the quoted sentence is in the saved page; a second reading agreed"
     }
   },
   "places": {

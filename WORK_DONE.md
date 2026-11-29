@@ -391,6 +391,23 @@ of it is in `DESIGN.md`, section 8c.
   the banana plant join the tomato under "the fruit".
 - The helper now runs in the owner's Terminal panel, where the app does not stop it.
 
+### Musical instruments are not toys (29 Nov)
+The owner: "musical instruments are not toys"; asked about the toy versions: "They stay toys".
+`tools/content/rule_instruments.py`, through the catalogue's guard; dictionary version 14.
+- A new kind under Things people make, "Musical instruments": Banjo, Cymbals, Harmonica, Harp, Kazoo, Lute,
+  Pan pipes, Recorder, Tambourine, Triangle, Ukulele (in the game), and Organ, Sitar, Trumpet, Violin (held).
+  Each keeps a note of what it was. The toy versions (toy piano, toy drum, toy flute, toy guitar, toy organ,
+  toy accordion, toy synthesizer, toy xylophone) and the Whistle stay toys.
+- "How does this toy make its sound?" became "How does it make its sound?", asked of any made thing it fits:
+  real and toy instruments keep their answers, and the set by it now plays at Things people make, across
+  both. "Musical instruments" can be made: five more real ones would give it a set of its own.
+- Words: the new group's clues and explanation written; a re-check rewrote "Build" and "Pluck strings"; one
+  clue no longer true ("touch the toy") mended by hand to "touch it"; a rewrite that had dropped two
+  explanations was undone; "Make music with it" (the toys) has no explanation for now, its old one no longer
+  true and two new ones refused. Spoken again with Kokoro. Rs 2.5 in all.
+- The ruling is in tools/content/rulings.json for every check. Two tests that named the old toys' music set
+  were brought up to date; all tests pass. Committed, not pushed: a push now puts it live, and waits for his yes.
+
 ### Two of the fixes put back: they were the owner's own decisions (29 Nov)
 Found while switching on the weekly job: two of the 23 facts fixed that day had been the owner's own
 decisions, which no checker overturns. Maize is a vegetable plant whose seeds we eat (his ruling of 6 Oct;

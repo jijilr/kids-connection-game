@@ -557,7 +557,7 @@
         }
       ],
       "explanation": {
-        "text": "These all belong inside a house, and we use them every day to live and keep things clean. A sponge is full of tiny holes, and when you rub it on something dirty, the dirt comes off.",
+        "text": "These are the things you find inside a home. You use them every day, and they stay in one place to help you live there. A sponge is full of little holes, and when you rub it on something dirty, the dirt comes off.",
         "audio": "Assets/audio/groups/kind_of_made_thing__household__explanation.mp3"
       }
     },
@@ -897,7 +897,7 @@
         }
       ],
       "explanation": {
-        "text": "Nobody owns these animals, and nobody feeds them. They find their own food, and they live on land. An elephant is the biggest animal that lives on land.",
+        "text": "These animals belong together because nobody owns them or feeds them. They live free on land and find their own food. A lion can live about 10 to 14 years out in the wild.",
         "audio": "Assets/audio/groups/pet_farm_or_wild__wild_land__explanation.mp3"
       }
     },
@@ -1074,7 +1074,7 @@
         }
       ],
       "explanation": {
-        "text": "These toys are for making things. You put the pieces together to build something. You can press the blocks together and they stick, so you can build big things.",
+        "text": "You use your hands to put the pieces one on top of another. When you finish, you have made a new shape or thing. You can press the blocks together, and they stay stuck to each other.",
         "audio": "Assets/audio/groups/how_we_play_with_it__build__explanation.mp3"
       }
     },
@@ -1133,10 +1133,7 @@
           "audio": "Assets/audio/groups/how_we_play_with_it__music__clue3.mp3"
         }
       ],
-      "explanation": {
-        "text": "All of these make music when you play them. You can shake, blow or tap them to hear a sound. A recorder is a tube you blow into, and it sounds a bit like a bird singing.",
-        "audio": "Assets/audio/groups/how_we_play_with_it__music__explanation.mp3"
-      }
+      "explanation": null
     },
     "dinosaur_group=long_necked": {
       "clues": [
@@ -1314,7 +1311,7 @@
         }
       ],
       "explanation": {
-        "text": "You make music on all of these by pulling or sweeping your fingers over tight strings. A small one of these has just four strings to pull and play.",
+        "text": "You start the sound with your fingers on tight lines. Your fingers pull or sweep the lines, and they are not keys or holes. A ukulele has four strings.",
         "audio": "Assets/audio/groups/how_it_makes_sound__pluck_strings__explanation.mp3"
       }
     },
@@ -1336,6 +1333,26 @@
       "explanation": {
         "text": "You play all of these with your fingers on little parts. When you touch them, music comes out. A toy piano makes its sound from little round metal rods inside, not from strings.",
         "audio": "Assets/audio/groups/how_it_makes_sound__press_keys__explanation.mp3"
+      }
+    },
+    "kind_of_made_thing=instrument": {
+      "clues": [
+        {
+          "text": "Think of things that make sounds you can sing along to.",
+          "audio": "Assets/audio/groups/kind_of_made_thing__instrument__clue1.mp3"
+        },
+        {
+          "text": "You can tap it, blow it, or pluck it to make music.",
+          "audio": "Assets/audio/groups/kind_of_made_thing__instrument__clue2.mp3"
+        },
+        {
+          "text": "People play these to make music for others to hear.",
+          "audio": "Assets/audio/groups/kind_of_made_thing__instrument__clue3.mp3"
+        }
+      ],
+      "explanation": {
+        "text": "All of these make music. You can tap, blow, or pluck them to hear lovely sounds. A harmonica is small and you play it by blowing into holes in its side.",
+        "audio": "Assets/audio/groups/kind_of_made_thing__instrument__explanation.mp3"
       }
     }
   }

@@ -1,14 +1,14 @@
 {
- "stamp": "d363c5b03fba",
+ "stamp": "18b126cd6823",
  "about": "The map: one record for each place of the game. Built by tools/catalogue/places.py from the things, the dictionary, the settings and the decisions on record, whenever any of them changes. Nobody edits it. A place is where circles overlap; its name is the answers that define it, in the dictionary's order.",
  "built_on": "2026-11-29",
- "dictionary_version": 13,
+ "dictionary_version": 14,
  "things": 276,
  "start": "seed",
  "places_by_state": {
-  "ready": 15,
-  "can be made": 13,
-  "held": 50,
+  "ready": 14,
+  "can be made": 19,
+  "held": 46,
   "a group only": 4
  },
  "places": {
@@ -482,8 +482,8 @@
       },
       "toy": {
        "name": "Toys",
-       "things": 36,
-       "with_pictures": 36,
+       "things": 25,
+       "with_pictures": 25,
        "ready": true,
        "place": "made_by_people/toy",
        "clues": 3,
@@ -513,6 +513,62 @@
        "with_pictures": 21,
        "ready": true,
        "place": "made_by_people/building",
+       "clues": 3,
+       "explanation": true
+      },
+      "instrument": {
+       "name": "Musical instruments",
+       "things": 11,
+       "with_pictures": 11,
+       "ready": true,
+       "place": "made_by_people/instrument",
+       "clues": 3,
+       "explanation": true
+      }
+     },
+     "in_between": 0,
+     "in_between_ready": false,
+     "in_between_place": "made_by_people/in_between"
+    },
+    {
+     "question": "how_it_makes_sound",
+     "wording": "How does it make its sound?",
+     "asked_because": "its home is here",
+     "makes_a_set": true,
+     "kinds": {
+      "hit_or_strike": {
+       "name": "Hit it to make sound",
+       "things": 5,
+       "with_pictures": 5,
+       "ready": true,
+       "place": "made_by_people/hit_or_strike",
+       "clues": 3,
+       "explanation": true
+      },
+      "blow_into": {
+       "name": "Blow into it",
+       "things": 5,
+       "with_pictures": 5,
+       "ready": true,
+       "place": "made_by_people/blow_into",
+       "clues": 3,
+       "explanation": true
+      },
+      "press_keys": {
+       "name": "Press keys to play",
+       "things": 4,
+       "with_pictures": 4,
+       "ready": true,
+       "place": "made_by_people/press_keys",
+       "clues": 3,
+       "explanation": true
+      },
+      "pluck_strings": {
+       "name": "Pluck or strum strings",
+       "things": 5,
+       "with_pictures": 5,
+       "ready": true,
+       "place": "made_by_people/pluck_strings",
        "clues": 3,
        "explanation": true
       }
@@ -2519,8 +2575,8 @@
    "reached_from": [
     "made_by_people"
    ],
-   "things": 36,
-   "with_pictures": 36,
+   "things": 25,
+   "with_pictures": 25,
    "asks": [
     {
      "question": "how_we_play_with_it",
@@ -2584,12 +2640,12 @@
       },
       "music": {
        "name": "Make music with it",
-       "things": 19,
-       "with_pictures": 19,
+       "things": 8,
+       "with_pictures": 8,
        "ready": true,
        "place": "made_by_people/toy/music",
        "clues": 3,
-       "explanation": true
+       "explanation": false
       }
      },
      "in_between": 0,
@@ -2977,6 +3033,231 @@
    ],
    "picture": "house",
    "things_file": "places/made_by_people__building.json"
+  },
+  "made_by_people/instrument": {
+   "name": "Musical instruments",
+   "circles": [
+    [
+     "kind_of_thing",
+     "made_by_people"
+    ],
+    [
+     "kind_of_made_thing",
+     "instrument"
+    ]
+   ],
+   "depth": 2,
+   "lies_in": {
+    "made_by_people": [
+     "kind_of_made_thing",
+     "instrument"
+    ]
+   },
+   "reached_from": [
+    "made_by_people"
+   ],
+   "things": 11,
+   "with_pictures": 11,
+   "asks": [],
+   "could_ask": [
+    {
+     "question": "how_it_makes_sound",
+     "wording": "How does it make its sound?",
+     "fill": {
+      "hit_or_strike": 1,
+      "press_keys": 4
+     },
+     "more_things_needed": 5
+    }
+   ],
+   "state": "can be made",
+   "why": "5 more thing(s) would let it be sorted by \"How does it make its sound?\"",
+   "known_to_the_job": false,
+   "history": [],
+   "picture": "tambourine"
+  },
+  "made_by_people/hit_or_strike": {
+   "name": "Hit it to make sound",
+   "circles": [
+    [
+     "kind_of_thing",
+     "made_by_people"
+    ],
+    [
+     "how_it_makes_sound",
+     "hit_or_strike"
+    ]
+   ],
+   "depth": 2,
+   "lies_in": {
+    "made_by_people": [
+     "how_it_makes_sound",
+     "hit_or_strike"
+    ]
+   },
+   "reached_from": [
+    "made_by_people"
+   ],
+   "things": 5,
+   "with_pictures": 5,
+   "asks": [],
+   "could_ask": [
+    {
+     "question": "kind_of_made_thing",
+     "wording": "What do we use it for?",
+     "fill": {
+      "instrument": 1,
+      "toy": 2,
+      "vehicle": 4,
+      "household": 4
+     },
+     "more_things_needed": 11
+    }
+   ],
+   "state": "can be made",
+   "why": "11 more thing(s) would let it be sorted by \"What do we use it for?\"",
+   "known_to_the_job": false,
+   "history": [],
+   "picture": "toy_drum"
+  },
+  "made_by_people/blow_into": {
+   "name": "Blow into it",
+   "circles": [
+    [
+     "kind_of_thing",
+     "made_by_people"
+    ],
+    [
+     "how_it_makes_sound",
+     "blow_into"
+    ]
+   ],
+   "depth": 2,
+   "lies_in": {
+    "made_by_people": [
+     "how_it_makes_sound",
+     "blow_into"
+    ]
+   },
+   "reached_from": [
+    "made_by_people"
+   ],
+   "things": 5,
+   "with_pictures": 5,
+   "asks": [],
+   "could_ask": [
+    {
+     "question": "kind_of_made_thing",
+     "wording": "What do we use it for?",
+     "fill": {
+      "toy": 3,
+      "vehicle": 4,
+      "household": 4
+     },
+     "more_things_needed": 11
+    }
+   ],
+   "state": "can be made",
+   "why": "11 more thing(s) would let it be sorted by \"What do we use it for?\"",
+   "known_to_the_job": false,
+   "history": [],
+   "picture": "toy_flute"
+  },
+  "made_by_people/press_keys": {
+   "name": "Press keys to play",
+   "circles": [
+    [
+     "kind_of_thing",
+     "made_by_people"
+    ],
+    [
+     "how_it_makes_sound",
+     "press_keys"
+    ]
+   ],
+   "depth": 2,
+   "lies_in": {
+    "made_by_people": [
+     "how_it_makes_sound",
+     "press_keys"
+    ]
+   },
+   "reached_from": [
+    "made_by_people"
+   ],
+   "things": 4,
+   "with_pictures": 4,
+   "asks": [],
+   "could_ask": [
+    {
+     "question": "kind_of_made_thing",
+     "wording": "What do we use it for?",
+     "fill": {
+      "vehicle": 4,
+      "household": 4,
+      "tool": 4
+     },
+     "more_things_needed": 12
+    },
+    {
+     "question": "how_we_play_with_it",
+     "wording": "How do we mostly play with it?",
+     "fill": {
+      "throw": 4,
+      "ride": 4,
+      "build": 4
+     },
+     "more_things_needed": 12
+    }
+   ],
+   "state": "can be made",
+   "why": "12 more thing(s) would let it be sorted by \"What do we use it for?\"",
+   "known_to_the_job": false,
+   "history": [],
+   "picture": "toy_piano"
+  },
+  "made_by_people/pluck_strings": {
+   "name": "Pluck or strum strings",
+   "circles": [
+    [
+     "kind_of_thing",
+     "made_by_people"
+    ],
+    [
+     "how_it_makes_sound",
+     "pluck_strings"
+    ]
+   ],
+   "depth": 2,
+   "lies_in": {
+    "made_by_people": [
+     "how_it_makes_sound",
+     "pluck_strings"
+    ]
+   },
+   "reached_from": [
+    "made_by_people"
+   ],
+   "things": 5,
+   "with_pictures": 5,
+   "asks": [],
+   "could_ask": [
+    {
+     "question": "kind_of_made_thing",
+     "wording": "What do we use it for?",
+     "fill": {
+      "toy": 3,
+      "vehicle": 4,
+      "household": 4
+     },
+     "more_things_needed": 11
+    }
+   ],
+   "state": "can be made",
+   "why": "11 more thing(s) would let it be sorted by \"What do we use it for?\"",
+   "known_to_the_job": false,
+   "history": [],
+   "picture": "toy_guitar"
   },
   "animal/mammal/pet": {
    "name": "Pets at home",
@@ -4090,60 +4371,23 @@
    "reached_from": [
     "made_by_people/toy"
    ],
-   "things": 19,
-   "with_pictures": 19,
-   "asks": [
+   "things": 8,
+   "with_pictures": 8,
+   "asks": [],
+   "could_ask": [
     {
      "question": "how_it_makes_sound",
-     "wording": "How does this toy make its sound?",
-     "asked_because": "every thing here answers it",
-     "makes_a_set": true,
-     "kinds": {
-      "hit_or_strike": {
-       "name": "Hit it to make sound",
-       "things": 5,
-       "with_pictures": 5,
-       "ready": true,
-       "place": "made_by_people/toy/music/hit_or_strike",
-       "clues": 3,
-       "explanation": true
-      },
-      "blow_into": {
-       "name": "Blow into it",
-       "things": 5,
-       "with_pictures": 5,
-       "ready": true,
-       "place": "made_by_people/toy/music/blow_into",
-       "clues": 3,
-       "explanation": true
-      },
-      "press_keys": {
-       "name": "Press keys to play",
-       "things": 4,
-       "with_pictures": 4,
-       "ready": true,
-       "place": "made_by_people/toy/music/press_keys",
-       "clues": 3,
-       "explanation": true
-      },
-      "pluck_strings": {
-       "name": "Pluck or strum strings",
-       "things": 5,
-       "with_pictures": 5,
-       "ready": true,
-       "place": "made_by_people/toy/music/pluck_strings",
-       "clues": 3,
-       "explanation": true
-      }
+     "wording": "How does it make its sound?",
+     "fill": {
+      "hit_or_strike": 2,
+      "blow_into": 3,
+      "pluck_strings": 3
      },
-     "in_between": 0,
-     "in_between_ready": false,
-     "in_between_place": "made_by_people/toy/music/in_between"
+     "more_things_needed": 8
     }
    ],
-   "could_ask": [],
-   "state": "ready",
-   "why": "",
+   "state": "can be made",
+   "why": "the job may prepare it: open",
    "known_to_the_job": true,
    "history": [
     {
@@ -4153,8 +4397,7 @@
      "status": "added by the rules"
     }
    ],
-   "picture": "toy_drum",
-   "things_file": "places/made_by_people__toy__music.json"
+   "picture": "toy_drum"
   },
   "made_by_people/household/furniture": {
    "name": "Furniture",
@@ -4727,166 +4970,6 @@
    "known_to_the_job": true,
    "history": [],
    "picture": "hedgehog"
-  },
-  "made_by_people/toy/music/hit_or_strike": {
-   "name": "Hit it to make sound",
-   "circles": [
-    [
-     "kind_of_thing",
-     "made_by_people"
-    ],
-    [
-     "kind_of_made_thing",
-     "toy"
-    ],
-    [
-     "how_we_play_with_it",
-     "music"
-    ],
-    [
-     "how_it_makes_sound",
-     "hit_or_strike"
-    ]
-   ],
-   "depth": 4,
-   "lies_in": {
-    "made_by_people/toy/music": [
-     "how_it_makes_sound",
-     "hit_or_strike"
-    ]
-   },
-   "reached_from": [
-    "made_by_people/toy/music"
-   ],
-   "things": 5,
-   "with_pictures": 5,
-   "asks": [],
-   "could_ask": [],
-   "state": "held",
-   "why": "depth gap: its branch would be 4 levels deep while the shallowest branch is at 1",
-   "known_to_the_job": true,
-   "history": [],
-   "picture": "toy_drum"
-  },
-  "made_by_people/toy/music/blow_into": {
-   "name": "Blow into it",
-   "circles": [
-    [
-     "kind_of_thing",
-     "made_by_people"
-    ],
-    [
-     "kind_of_made_thing",
-     "toy"
-    ],
-    [
-     "how_we_play_with_it",
-     "music"
-    ],
-    [
-     "how_it_makes_sound",
-     "blow_into"
-    ]
-   ],
-   "depth": 4,
-   "lies_in": {
-    "made_by_people/toy/music": [
-     "how_it_makes_sound",
-     "blow_into"
-    ]
-   },
-   "reached_from": [
-    "made_by_people/toy/music"
-   ],
-   "things": 5,
-   "with_pictures": 5,
-   "asks": [],
-   "could_ask": [],
-   "state": "held",
-   "why": "depth gap: its branch would be 4 levels deep while the shallowest branch is at 1",
-   "known_to_the_job": true,
-   "history": [],
-   "picture": "toy_flute"
-  },
-  "made_by_people/toy/music/press_keys": {
-   "name": "Press keys to play",
-   "circles": [
-    [
-     "kind_of_thing",
-     "made_by_people"
-    ],
-    [
-     "kind_of_made_thing",
-     "toy"
-    ],
-    [
-     "how_we_play_with_it",
-     "music"
-    ],
-    [
-     "how_it_makes_sound",
-     "press_keys"
-    ]
-   ],
-   "depth": 4,
-   "lies_in": {
-    "made_by_people/toy/music": [
-     "how_it_makes_sound",
-     "press_keys"
-    ]
-   },
-   "reached_from": [
-    "made_by_people/toy/music"
-   ],
-   "things": 4,
-   "with_pictures": 4,
-   "asks": [],
-   "could_ask": [],
-   "state": "held",
-   "why": "depth gap: its branch would be 4 levels deep while the shallowest branch is at 1",
-   "known_to_the_job": true,
-   "history": [],
-   "picture": "toy_piano"
-  },
-  "made_by_people/toy/music/pluck_strings": {
-   "name": "Pluck or strum strings",
-   "circles": [
-    [
-     "kind_of_thing",
-     "made_by_people"
-    ],
-    [
-     "kind_of_made_thing",
-     "toy"
-    ],
-    [
-     "how_we_play_with_it",
-     "music"
-    ],
-    [
-     "how_it_makes_sound",
-     "pluck_strings"
-    ]
-   ],
-   "depth": 4,
-   "lies_in": {
-    "made_by_people/toy/music": [
-     "how_it_makes_sound",
-     "pluck_strings"
-    ]
-   },
-   "reached_from": [
-    "made_by_people/toy/music"
-   ],
-   "things": 5,
-   "with_pictures": 5,
-   "asks": [],
-   "could_ask": [],
-   "state": "held",
-   "why": "depth gap: its branch would be 4 levels deep while the shallowest branch is at 1",
-   "known_to_the_job": true,
-   "history": [],
-   "picture": "toy_guitar"
   }
  }
 }

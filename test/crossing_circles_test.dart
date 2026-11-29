@@ -328,8 +328,10 @@ void main() {
       final r = real(3);
       final ids = [for (final place in r.places.ready) place.id];
       expect(ids.toSet(), hasLength(ids.length), reason: 'no two places share a name');
+      // 'made_by_people/toy/music' was here until 29 Nov 2026, when the real instruments left Toys (the owner:
+      // "musical instruments are not toys"); its question is asked across Things people make now
       expect(ids, containsAll(['animal', 'animal/mammal', 'animal/dinosaur', 'animal/mammal/wild_land',
-        'made_by_people/toy/music', 'plant/vegetable']));
+        'made_by_people', 'plant/vegetable']));
       // a place reached by the new road has the name the old road gave it
       expect(r.places.idOf(const [...animals, ('pet_farm_or_wild', 'wild_land'), ('kind_of_animal', 'mammal')]),
           'animal/mammal/wild_land');

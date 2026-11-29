@@ -4752,6 +4752,174 @@
       "sha256": "fa9b237b59d6b9af6b68056d2b0f0160a8f974dd442effa54d24ccff0ee33fd2",
       "recorded_on": "2026-11-24",
       "made_on": "NVIDIA GeForce RTX 4070 Laptop GPU"
+    },
+    "banyan_tree": {
+      "say": "Banyan tree",
+      "text": "Banyan tree",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "sounds": "bˈanjan tɹˈiː",
+      "seconds": 1.99,
+      "cache": "tools/voice/clips/banyan_tree.mp3",
+      "sha256": "279c8c2f56d96373913be01a3a284839f5737676de209a2d3e9391856d6813e2",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "peepal_tree": {
+      "say": "Peepal tree",
+      "text": "Peepal tree",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "sounds": "pˈiːpᵊl tɹˈiː",
+      "seconds": 1.94,
+      "cache": "tools/voice/clips/peepal_tree.mp3",
+      "sha256": "3d6ec67f054fc6edb5bb8a9924378d3a9697981a5c176713792c1a8b15a2770e",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "gulmohar_tree": {
+      "say": "Gulmohar tree",
+      "text": "Gulmohar tree",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "sounds": "ɡˈʌlmQhˌɑː tɹˈiː",
+      "seconds": 2.09,
+      "cache": "tools/voice/clips/gulmohar_tree.mp3",
+      "sha256": "49d14842c054eacc6e9168c7b1682b58531066b14f28d22d069fe73307acd65a",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "ashoka_tree": {
+      "say": "Ashoka tree",
+      "text": "Ashoka tree",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "sounds": "əʃˈQkə tɹˈiː",
+      "seconds": 2.19,
+      "cache": "tools/voice/clips/ashoka_tree.mp3",
+      "sha256": "230cf57200b8db65045aea59011fd2c74bbfa639a89f29f6493666fc0979766f",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "teak_tree": {
+      "say": "Teak tree",
+      "text": "Teak tree",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "sounds": "tˈiːk tɹˈiː",
+      "seconds": 1.64,
+      "cache": "tools/voice/clips/teak_tree.mp3",
+      "sha256": "57735332fd3874036d0870b15296cc43cb122f32b60ac1635152603a013aa46f",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "silk_cotton_tree": {
+      "say": "Silk cotton tree",
+      "text": "Silk cotton tree",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "sounds": "sˈɪlk kˈɒtᵊn tɹˈiː",
+      "seconds": 2.06,
+      "cache": "tools/voice/clips/silk_cotton_tree.mp3",
+      "sha256": "e3d953568b8ab8667ed9b1472ad6ef7e2246e59fc9460a1ee3d29786f2a46ce7",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "marigold_plant": {
+      "say": "Marigold plant",
+      "text": "Marigold plant",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "sounds": "mˈaɹɪɡQld plˈɑːnt",
+      "seconds": 2.19,
+      "cache": "tools/voice/clips/marigold_plant.mp3",
+      "sha256": "b4119a2bd6ff4a0ee8c18b59e3e572500acfdbddb38547263f2fafe78bb6347c",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "jasmine_plant": {
+      "say": "Jasmine plant",
+      "text": "Jasmine plant",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "sounds": "ʤˈazmɪn plˈɑːnt",
+      "seconds": 2.17,
+      "cache": "tools/voice/clips/jasmine_plant.mp3",
+      "sha256": "eb2021869d3ba57670b923d2fa4cd5ef7992f3bdc6984baeae6438b6962ba083",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "hibiscus_plant": {
+      "say": "Hibiscus plant",
+      "text": "Hibiscus plant",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "sounds": "hɪbˈɪskəs plˈɑːnt",
+      "seconds": 2.24,
+      "cache": "tools/voice/clips/hibiscus_plant.mp3",
+      "sha256": "57739bd09c3554cfe10b5319b3839b31555b8c14844567d168b850e1cbb5c3b2",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "bougainvillea_plant": {
+      "say": "Bougainvillea plant",
+      "text": "Bougainvillea plant",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "sounds": "bˌuːɡᵊnvˈɪlɪə plˈɑːnt",
+      "seconds": 2.49,
+      "cache": "tools/voice/clips/bougainvillea_plant.mp3",
+      "sha256": "c6b8f4bc036027d742363af7ba5ccbb447f95378a874905bab47e4a829fdcb9d",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "dahlia_plant": {
+      "say": "Dahlia plant",
+      "text": "Dahlia plant",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "sounds": "dˈAlɪə plˈɑːnt",
+      "seconds": 2.02,
+      "cache": "tools/voice/clips/dahlia_plant.mp3",
+      "sha256": "bab8fc46f1ee62c528e57f079be424d70aea696019919bd8e2e1eedeb08447c9",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "lemon_grass": {
+      "say": "Lemon grass",
+      "text": "Lemon grass",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "sounds": "lˈɛmən ɡɹˈɑːs",
+      "seconds": 2.04,
+      "cache": "tools/voice/clips/lemon_grass.mp3",
+      "sha256": "5a5fa5ac80aeca123d557e412ebb24909ea04f1a6b56b42e20a57d953a9f0396",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "reed": {
+      "say": "Reed",
+      "text": "Reed",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "sounds": "ɹˈiːd",
+      "seconds": 1.01,
+      "cache": "tools/voice/clips/reed.mp3",
+      "sha256": "8a6b3173699de912744f049937b92cf2c12c22196d93fac00fc76df6f0e1fb39",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "khus_grass": {
+      "say": "Khus grass",
+      "text": "Khus grass",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "sounds": "kˈuːz ɡɹˈɑːs",
+      "seconds": 1.69,
+      "cache": "tools/voice/clips/khus_grass.mp3",
+      "sha256": "de41311a707729556581c74cccbab089d415708828328627eec56c2b8afcbf55",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
     }
   },
   "groups": {
@@ -5757,15 +5925,15 @@
       "made_on": "NVIDIA GeForce RTX 4070 Laptop GPU"
     },
     "kind_of_made_thing=household:explanation": {
-      "text": "These all belong inside a house, and we use them every day to live and keep things clean. A sponge is full of tiny holes, and when you rub it on something dirty, the dirt comes off.",
+      "text": "These are the things you find inside a home. You use them every day, and they stay in one place to help you live there. A sponge is full of little holes, and when you rub it on something dirty, the dirt comes off.",
       "voice": "bf_emma",
       "speed": 0.9,
-      "seconds": 11.77,
+      "seconds": 12.96,
       "cache": "tools/voice/clips/groups/kind_of_made_thing__household__explanation.mp3",
-      "sha256": "faf5b7b288b9de427ea3598d43ad3b286c85a3356f450c5e09fcd40a376e517e",
+      "sha256": "702b5dc47e13848352025756f1f67f05443ae336acc603e29b8c72189281205b",
       "game_file": "Assets/audio/groups/kind_of_made_thing__household__explanation.mp3",
-      "recorded_on": "2026-11-24",
-      "made_on": "NVIDIA GeForce RTX 4070 Laptop GPU"
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
     },
     "kind_of_made_thing=tool:clue1": {
       "text": "Think about something you hold in your hand to help you do a job.",
@@ -6450,15 +6618,15 @@
       "made_on": "NVIDIA GeForce RTX 4070 Laptop GPU"
     },
     "pet_farm_or_wild=wild_land:explanation": {
-      "text": "Nobody owns these animals, and nobody feeds them. They find their own food, and they live on land. An elephant is the biggest animal that lives on land.",
+      "text": "These animals belong together because nobody owns them or feeds them. They live free on land and find their own food. A lion can live about 10 to 14 years out in the wild.",
       "voice": "bf_emma",
       "speed": 0.9,
-      "seconds": 10.06,
+      "seconds": 11.66,
       "cache": "tools/voice/clips/groups/pet_farm_or_wild__wild_land__explanation.mp3",
-      "sha256": "41d96ca096607e633b23342901e0cfeb4bdc971a4bd3d7cbadcb025cc8cd6453",
+      "sha256": "4ee9ea15d6ca4c0824baaabfe10230af9cbaaf759be7c13c8dd742681b73f6bc",
       "game_file": "Assets/audio/groups/pet_farm_or_wild__wild_land__explanation.mp3",
-      "recorded_on": "2026-11-24",
-      "made_on": "NVIDIA GeForce RTX 4070 Laptop GPU"
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
     },
     "pet_farm_or_wild=wild_water:clue1": {
       "text": "Think about an animal that is at home where it is wet.",
@@ -6835,15 +7003,15 @@
       "made_on": "NVIDIA GeForce RTX 4070 Laptop GPU"
     },
     "how_we_play_with_it=build:explanation": {
-      "text": "These toys are for making things. You put the pieces together to build something. You can press the blocks together and they stick, so you can build big things.",
+      "text": "You use your hands to put the pieces one on top of another. When you finish, you have made a new shape or thing. You can press the blocks together, and they stay stuck to each other.",
       "voice": "bf_emma",
       "speed": 0.9,
-      "seconds": 9.81,
+      "seconds": 10.49,
       "cache": "tools/voice/clips/groups/how_we_play_with_it__build__explanation.mp3",
-      "sha256": "052b1539288215bb9f8d54b5f240672cc72770fa4246c95eb772a302bf163f56",
+      "sha256": "a801f6db950887a8e43421c5e97a83b60cdeae8a2ca2db69cb707391984d42d2",
       "game_file": "Assets/audio/groups/how_we_play_with_it__build__explanation.mp3",
-      "recorded_on": "2026-10-07",
-      "made_on": "NVIDIA GeForce RTX 4070 Laptop GPU"
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
     },
     "how_we_play_with_it=pretend:clue1": {
       "text": "Think about a toy you hold close and love.",
@@ -7660,15 +7828,15 @@
       "made_on": "NVIDIA GeForce RTX 4070 Laptop GPU"
     },
     "how_it_makes_sound=pluck_strings:explanation": {
-      "text": "You make music on all of these by pulling or sweeping your fingers over tight strings. A small one of these has just four strings to pull and play.",
+      "text": "You start the sound with your fingers on tight lines. Your fingers pull or sweep the lines, and they are not keys or holes. A ukulele has four strings.",
       "voice": "bf_emma",
       "speed": 0.9,
-      "seconds": 9.09,
+      "seconds": 9.89,
       "cache": "tools/voice/clips/groups/how_it_makes_sound__pluck_strings__explanation.mp3",
-      "sha256": "3ccd7154dcd6c2002296c4a5e6b1783319ba4df07a000a3264f44c20eb05e1d5",
+      "sha256": "64f678d240c0d5f2e41813a478c1bebda075e3d0efd67d09b25792a2d38ce91c",
       "game_file": "Assets/audio/groups/how_it_makes_sound__pluck_strings__explanation.mp3",
-      "recorded_on": "2026-11-24",
-      "made_on": "NVIDIA GeForce RTX 4070 Laptop GPU"
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
     },
     "how_it_makes_sound=press_keys:explanation": {
       "text": "You play all of these with your fingers on little parts. When you touch them, music comes out. A toy piano makes its sound from little round metal rods inside, not from strings.",
@@ -7691,6 +7859,50 @@
       "game_file": "Assets/audio/groups/how_we_play_with_it__music__explanation.mp3",
       "recorded_on": "2026-11-24",
       "made_on": "NVIDIA GeForce RTX 4070 Laptop GPU"
+    },
+    "kind_of_made_thing=instrument:clue1": {
+      "text": "Think of things that make sounds you can sing along to.",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "seconds": 3.94,
+      "cache": "tools/voice/clips/groups/kind_of_made_thing__instrument__clue1.mp3",
+      "sha256": "40b6ecdd3b98c7b00e33fa77ee942ac8144fdb6a1287068a260d07e8a4fdc837",
+      "game_file": "Assets/audio/groups/kind_of_made_thing__instrument__clue1.mp3",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "kind_of_made_thing=instrument:clue2": {
+      "text": "You can tap it, blow it, or pluck it to make music.",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "seconds": 4.01,
+      "cache": "tools/voice/clips/groups/kind_of_made_thing__instrument__clue2.mp3",
+      "sha256": "1dfa90ef8feb563fca7eaf90dd179570a83f27f877134d853231e8d38bca34fc",
+      "game_file": "Assets/audio/groups/kind_of_made_thing__instrument__clue2.mp3",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "kind_of_made_thing=instrument:clue3": {
+      "text": "People play these to make music for others to hear.",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "seconds": 3.92,
+      "cache": "tools/voice/clips/groups/kind_of_made_thing__instrument__clue3.mp3",
+      "sha256": "90775a9c99d8d389e695bbde0a29eecbef8f80c7252f4047149dd7aad63a19b9",
+      "game_file": "Assets/audio/groups/kind_of_made_thing__instrument__clue3.mp3",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
+    },
+    "kind_of_made_thing=instrument:explanation": {
+      "text": "All of these make music. You can tap, blow, or pluck them to hear lovely sounds. A harmonica is small and you play it by blowing into holes in its side.",
+      "voice": "bf_emma",
+      "speed": 0.9,
+      "seconds": 10.21,
+      "cache": "tools/voice/clips/groups/kind_of_made_thing__instrument__explanation.mp3",
+      "sha256": "7e4b8edfba2fed06aed23c55ebe0e13e629c1fe1f19f215b688f0084572e9f18",
+      "game_file": "Assets/audio/groups/kind_of_made_thing__instrument__explanation.mp3",
+      "recorded_on": "2026-11-29",
+      "made_on": "CPU"
     }
   }
 }
