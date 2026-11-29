@@ -1,8 +1,11 @@
 name: Deploy to GitHub Pages
 
+# fresh-start, not main. main is the June seed app, and Pages had been serving
+# that for five months while the engine was rebuilt on this branch - so the one
+# public, playable thing was the oldest version of it.
 on:
   push:
-    branches: [ main ]
+    branches: [ fresh-start ]
   workflow_dispatch:
 
 permissions:
