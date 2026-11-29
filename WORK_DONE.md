@@ -391,6 +391,23 @@ of it is in `DESIGN.md`, section 8c.
   the banana plant join the tomato under "the fruit".
 - The helper now runs in the owner's Terminal panel, where the app does not stop it.
 
+### The text simulation, round 0 (29 Nov)
+The owner: "Can we run it without images (some lite version) such that we can test the underlying assumptions
+like peacock among domestic animals etc... let another ai check... re-run to see how accurate the second
+iteration compared to the first". Cap: "go with openai, cap Rs 50 per round". `tools/sim/` (see its README):
+the game's own code deals sets in text (free); OpenAI answers each of the 1,332 facts again without seeing the
+stored answer and settles where they differ; its small model plays a sample of sets from the names alone.
+- Round 0: 57 facts flagged wrong (4.3%), 17 unclear; 31% of dealt sets hold a flagged member (small groups
+  carry their one wrong member into every set); the solver sorted 32 of 49. Report:
+  `tools/sim/rounds/round_0/report.md`.
+- Read by hand, the flags are of three kinds: plain data mistakes (inedible trees stored as "we eat the
+  leaves", Peacock a farm animal, Maize a vegetable plant, Bay a place on land); choices that are the owner's
+  (instruments as toys, sea reptiles as everyday "dinosaurs"); and the checker's own mistakes (Gumbo read as
+  the stew; Crane and Stork judged without the game's meaning of "wild animals in water").
+- Spent Rs 48.0 at the prices counted (about Rs 39 at list), Rs 20 of it lost to the checker looping in plain
+  JSON mode before answers were made strict. Fifty facts wait for the owner to mark
+  (`tools/sim/rounds/round_0/to_mark_by_hand.md`). Nothing in the game was changed.
+
 ### One voice: the sound overlap fixed (26 Nov)
 The owner: "fix the sound overlap please... when a set moves on nothing from that set must be playing...
 when a new audio starts playing all the previous one must shut up and go away.... you can add more".

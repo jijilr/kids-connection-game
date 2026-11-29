@@ -1,0 +1,19 @@
+{
+ "round": "0",
+ "checker": "gpt-4.1",
+ "solver": "gpt-4.1-mini",
+ "facts_checked": 1332,
+ "facts_agreed_blind": 1253,
+ "facts_wrong": 57,
+ "facts_unclear": 17,
+ "facts_wrong_share": 0.0428,
+ "sets_dealt": 680,
+ "sets_different": 569,
+ "sets_with_a_wrong_member": 213,
+ "sets_with_a_wrong_member_share": 0.3132,
+ "sets_played_by_solver": 49,
+ "sets_solved": 32,
+ "sets_solved_share": 0.6531,
+ "spent_inr_at_most": 47.97,
+ "cap_inr": 50.0
+}
