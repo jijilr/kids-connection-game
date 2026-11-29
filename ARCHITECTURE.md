@@ -1,5 +1,19 @@
 # Epistemological Classification Engine — Architecture Document
 
+> ## ⚠ Superseded. Kept for history.
+>
+> **`PRD.md` replaces this document**, and says so in its own header. What is written below
+> was the thinking of June 2026, before the engine was built. Parts of it were not built and
+> were not meant to be: the three named agents, the Firestore collections and the
+> serendipity model are not how the system works. For what the system actually does, read
+> **[`PRD.md`](PRD.md)** (what and why), **[`DESIGN.md`](DESIGN.md)** (how it decides, and
+> what each rule cost to prove) and **[`WORK_DONE.md`](WORK_DONE.md)** (what exists, dated).
+>
+> It is kept because the ideas it names — tags as data rather than schema, retroactive
+> enrichment when a new field arrives, and the multi-dimensional grouping problem — did
+> survive, in a different shape. Read it as a record of where they came from, not as a
+> description of the code.
+
 > **Date**: June 19, 2026  
 > **Project evolution from**: `Ishans_games_4` (Flutter Connections-style puzzle game)  
 > **For**: Sharing with another AI / future reference
